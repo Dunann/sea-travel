@@ -20,9 +20,13 @@ DOCS = ROOT / "docs"
 OUT_IMG = DOCS / "images"
 MAX_WIDTH = 1100
 
+# ideas that no longer fit the dates, so they are left out of the backup list
+NOT_POSSIBLE = {"kl-nye-countdown"}
+
 # itinerary stop id -> ratings id, where they differ
 SCORE_ALIASES = {
     "kl-nye": "kl-nye-countdown",
+    "bkk-nye": "bkk-countdown-iconsiam",
     "bkk-sky-park": "bkk-chao-phraya-sky-park",
     "bkk-phra-sumen": "bkk-phra-sumen-fort",
     "bkk-royal-barges": "bkk-royal-barges-museum",
@@ -139,7 +143,7 @@ def main():
     items = {i["id"]: i for i in load("ratings-page/items.json")}
     backup = []
     for rid, r in ratings.items():
-        if (r.get("score") or 0) >= 6 and rid not in used and rid in items:
+        if (r.get("score") or 0) >= 6 and rid not in used and rid in items and rid not in NOT_POSSIBLE:
             it = items[rid]
             backup.append({"name": it["name"], "region": it["region"], "score": r["score"], "note": r.get("note", ""), "blurb": it.get("blurb", "")})
     backup.sort(key=lambda b: -b["score"])

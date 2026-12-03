@@ -1,7 +1,9 @@
 # Current plan (transcribed from SEA.pdf)
 
 Trip: Southeast Asia, December–January, most likely 15–16 nights total.
-Base split: 2–3 KL · 5 Bangkok · 4 Chiang Mai · 4 Siem Reap (Chiang Rai dropped) = 15–16 nights. The day-by-day sections below are the most accurate version of the plan.
+Dates (fixed 3 Dec 2026): arrive KL morning Thu 24 Dec; fly KL → Bangkok morning Sun 27 Dec; leave for Bhutan Sat 9 Jan (likely) or Fri 8 Jan, flying Siem Reap → Bangkok → Paro on a booking made by the Bhutan operator.
+Split: 3 KL (24–26 Dec) · 5 Bangkok (27–31 Dec, New Year's Eve at ICONSIAM) · 4 Chiang Mai (1–4 Jan) · 4 Siem Reap (5–8 Jan) = 16 nights. 15-night version: 3 nights in Siem Reap (the traveler prefers keeping 5 Bangkok nights). Chiang Rai dropped.
+The day-by-day sections below are the traveler's original plan; the dated day plans now live in research/details-<city>.json.
 
 Traveler preferences: peaceful vibes, a sense of adventure, historical & cultural marvels,
 impressive skylines and historical sights, soaking up the vibes of a place. Has done a lot of

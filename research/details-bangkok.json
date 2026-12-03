@@ -1,10 +1,22 @@
 {
  "city": "Bangkok",
- "intro": "Bangkok is a river city first: the Chao Phraya, its canals and the gilded temples of the old royal island (Rattanakosin) sit a short boat ride from a skyline of glass towers and elevated parks. This five-day leg mixes the big royal sights on New Year's Day with quieter Thonburi canals, a slow Sunday of markets, parks and a 314 m sky deck, a full day cycling the ruins of Ayutthaya, and a last day out to the Ancient City and the gulls of Bang Pu before riding a commuter canal boat back to the old town's temples. January is the coolest, driest month, which makes long days on foot and by bike pleasant.",
+ "intro": "Bangkok is a river city first: the Chao Phraya, its canals and the gilded temples of the old royal island (Rattanakosin) sit a short boat ride from a skyline of glass towers and elevated parks. This five-day leg starts on a Sunday with the Chatuchak weekend market, two linked parks and a 314 m sky deck; then a full day cycling the ruins of Ayutthaya; a day out to the Ancient City and the gulls of Bang Pu with a commuter canal boat back to the old town's temples; the Grand Palace, Wat Pho and the National Museum; and finally New Year's Eve - sunrise at Wat Arun, the quiet Thonburi canals, and the midnight fireworks over the river at ICONSIAM. Late December is the cool, dry season, which makes long days on foot and by bike pleasant.",
  "stay": [
   {
+   "area": "Riverside around ICONSIAM, Charoen Krung and Saphan Taksin (best for New Year's Eve)",
+   "why": "The countdown fireworks run along the river at ICONSIAM, and after midnight taxis, Grab and boats jam for 1-2 hours, so the best base is one you can walk back to - or a river-view room on the ICONSIAM stretch where you can watch from the window or the hotel's rooftop. The Charoen Krung bank also has BTS Saphan Taksin (Silom Line) for Mahanakhon and the Sukhumvit side, river boats to the Old Town piers (Tha Tien ~20-25 min) and Chinatown and Talat Noi within walking distance. Book now: river-view rooms for 31 Dec sell out, and some hotels add a compulsory gala dinner or a minimum stay for that night.",
+   "example_hotels": [
+    "Millennium Hilton Bangkok (Thonburi bank, next door to ICONSIAM; rooftop bar)",
+    "The Peninsula Bangkok (Thonburi bank, ~20 min walk to ICONSIAM)",
+    "Royal Orchid Sheraton (Charoen Krung bank, faces ICONSIAM across the river)",
+    "Mandarin Oriental / Shangri-La / Capella Bangkok (Charoen Krung riverside)",
+    "Hotel Ordinary / Baan 2459 (small, Talat Noi)",
+    "Prince Theatre Heritage Stay (budget, Charoen Krung)"
+   ]
+  },
+  {
    "area": "Old Town riverside (Rattanakosin / Tha Tien / Phra Athit)",
-   "why": "Walk to the Grand Palace, Wat Pho, the National Museum and the river piers; rooms on the river face Wat Arun, which is the best sunrise and sunset spot on BKK2. MRT Sanam Chai (Blue Line) connects to Krung Thep Aphiwat station for the Ayutthaya train and to Sukhumvit for the BTS.",
+   "why": "Walk to the Grand Palace, Wat Pho and the National Museum (BKK4), and rooms on the river face Wat Arun for the New Year's Eve sunrise (BKK5). MRT Sanam Chai (Blue Line) connects to Krung Thep Aphiwat for the Ayutthaya train. The catch: it is ~4-5 km upriver from ICONSIAM, so getting home after the fireworks means a long walk or a long wait.",
    "example_hotels": [
     "Sala Rattanakosin (Wat Arun-view rooms, rooftop)",
     "Riva Arun",
@@ -15,20 +27,8 @@
    ]
   },
   {
-   "area": "Charoen Krung / Talat Noi riverside (near BTS Saphan Taksin)",
-   "why": "Quieter creative riverside quarter between Chinatown and Sathorn: river boats to the Old Town, BTS Silom Line for Mahanakhon and the Sukhumvit side, MRT Hua Lamphong for Chinatown. Good compromise if you want both old and new Bangkok.",
-   "example_hotels": [
-    "Capella Bangkok",
-    "Mandarin Oriental",
-    "Shangri-La Bangkok",
-    "Chatrium Riverside",
-    "Hotel Ordinary / Baan 2459 (small, Talat Noi)",
-    "Prince Theatre Heritage Stay (budget)"
-   ]
-  },
-  {
    "area": "Sukhumvit (Asok / Phrom Phong)",
-   "why": "Best transit hub (BTS + MRT interchange at Asok), easiest for Chatuchak, Benjakitti Park, BTS Kheha (Ancient City/Bang Pu) and the Saen Saep canal boat (Asok pier). Further from the old town (30-45 min).",
+   "why": "Best transit hub (BTS + MRT interchange at Asok), easiest for Chatuchak, Benjakitti Park, BTS Kheha (Ancient City/Bang Pu) and the Saen Saep canal boat (Asok pier). Furthest from the old town (30-45 min) and from the river on New Year's Eve.",
    "example_hotels": [
     "Bangkok Marriott Marquis Queen's Park",
     "The Westin Grande Sukhumvit",
@@ -37,41 +37,42 @@
    ]
   }
  ],
- "arrival": "Fri 1 Jan from KL. Malaysia Airlines, Thai Airways, Thai AirAsia X/Batik Air land at Suvarnabhumi (BKK); AirAsia (FD/AK) mostly uses Don Mueang (DMK). Fill in the Thailand Digital Arrival Card (TDAC, tdac.immigration.go.th) within the 3 days before arrival; it is free. From BKK: Airport Rail Link to Phaya Thai (26 min, 45 THB / ~US$1.40, runs ~05:30-24:00), then taxi/Grab to the Old Town (20-30 min, ~150 THB); or a metered taxi from the official queue on level 1 straight to the Old Town (45-60 min, ~350-450 THB plus ~75 THB tolls and the 50 THB airport surcharge, ~US$15). From DMK: SRT Red Line to Krung Thep Aphiwat then MRT Blue Line to Sanam Chai (Old Town) (~1 h, ~60 THB), or a taxi (35-50 min, ~300 THB plus tolls and 50 THB surcharge). New Year's Day roads are usually light, but immigration queues can be long; allow 2.5-3 h from landing to bags dropped at the hotel. Buy a local SIM/eSIM (AIS, True, dtac) at arrivals (~300-600 THB for 15 days).",
+ "arrival": "Sun 27 Dec, morning flight from KL (about 2 h 05; Thailand is 1 hour behind Malaysia, so a 08:00 departure lands about 09:05). AirAsia (FD/AK) and Batik Air mostly use Don Mueang (DMK); Malaysia Airlines and Thai Airways use Suvarnabhumi (BKK). Fill in the Thailand Digital Arrival Card (TDAC, tdac.immigration.go.th) within the 3 days before arrival; it is free. From DMK: Chatuchak is on the way in - SRT Red Line to Krung Thep Aphiwat (Bang Sue), then one MRT Blue Line stop to Kamphaeng Phet (exit 2 opens into the market), ~40 min, ~60 THB; or a Grab/taxi ~20-30 min. To riverside hotels from DMK: taxi 40-60 min (~350-450 THB plus tolls and the 50 THB airport surcharge). From BKK: Airport Rail Link to Phaya Thai (26 min, 45 THB), then BTS via Siam to Saphan Taksin (~30 min) for the riverside; or a metered taxi from the official queue on level 1 (40-60 min, ~400-500 THB plus ~75 THB tolls and the 50 THB surcharge, ~US$15). Allow 2-2.5 h from landing to bags dropped at the hotel. Buy a local SIM/eSIM (AIS, True, dtac) at arrivals (~300-600 THB for 15 days).",
  "getting_around": "MRT (Blue/Purple/Yellow/Pink lines) now takes contactless Visa/Mastercard directly at the gates (old MRT cards were withdrawn on 1 Jun 2026), 17-45 THB a ride. BTS Skytrain still needs a Rabbit card or single tickets from machines/counters (17-65 THB; Kheha trip ~60-70 THB). Chao Phraya Express boats (orange flag ~16-20 THB flat after 2026 fuel rises; Tourist boat ~30-60 THB) link the Old Town piers (Tha Tien, Tha Chang, Phra Athit) with Sathorn/Saphan Taksin; cross-river ferries cost 4-5 THB. Khlong Saen Saep canal boats ~16-26 THB. Grab and Bolt are cheap and avoid taxi meter arguments (city hops 60-150 THB; Bolt is usually cheapest). Metered taxis are fine if the driver uses the meter; tuk-tuks are for fun, agree the price first and refuse 'special tours'. Carry cash for temples, ferries, markets and street food.",
- "weather": "Cool, dry season: typically 22-24 C at dawn and 31-33 C in the afternoon, low humidity, rain very unlikely. Mornings can be hazy (PM2.5 air pollution often rises in January; check AirVisual/IQAir and carry a mask on bad days). Sunrise ~06:41-06:43, sunset ~18:01-18:03 on 1-5 Jan (Ayutthaya the same). Sun is strong at midday: hat, sunscreen, water.",
- "etiquette": "Temples (and especially the Grand Palace) need shoulders and knees covered: no sleeveless tops, shorts, short skirts, ripped or very tight trousers; sarongs can be rented/borrowed at gates. Shoes off in every hall; don't point feet at Buddha images, don't touch monks (women), never climb on statues or ruins, and crouch below the Buddha head at Ayutthaya's Wat Mahathat. Stand for the royal anthem in cinemas and the national anthem at 08:00/18:00 in public places; criticising the monarchy is a serious crime. Thailand is in a year of mourning for Queen Sirikit (died Oct 2025, cremated 16 Dec 2026): expect black-and-white bunting and many Thais in dark clothes; dressing soberly at royal sites is appreciated. Classic scams: a friendly stranger near the Grand Palace saying 'it is closed today' and offering a cheap tuk-tuk tour (it ends at a gem/tailor shop) - ignore and walk to the gate; taxis refusing the meter; 'tuk-tuk 20 baht' tours. Cash is king for small purchases; cards work in malls, hotels and big attractions. ATMs charge a 220-250 THB fee per withdrawal, so take out larger amounts. Tipping is optional (round up; 20-50 THB for massage/porters).",
+ "weather": "Cool, dry season: typically 22-24 C at dawn and 31-32 C in the afternoon, low humidity, rain very unlikely. Mornings can be hazy (PM2.5 air pollution often rises from late December; check AirVisual/IQAir and carry a mask on bad days). Sunrise ~06:39-06:41, sunset ~17:58-18:00 on 27-31 Dec (Ayutthaya about the same). Sun is strong at midday: hat, sunscreen, water. New Year's Eve night is mild, ~24-26 C at midnight.",
+ "etiquette": "Temples (and especially the Grand Palace) need shoulders and knees covered: no sleeveless tops, shorts, short skirts, ripped or very tight trousers; sarongs can be rented/borrowed at gates. Shoes off in every hall; don't point feet at Buddha images, don't touch monks (women), never climb on statues or ruins, and crouch below the Buddha head at Ayutthaya's Wat Mahathat. Stand for the royal anthem in cinemas and the national anthem at 08:00/18:00 in public places; criticising the monarchy is a serious crime. Queen Sirikit, the Queen Mother (died Oct 2025), was cremated on 16 Dec 2026, less than two weeks before you arrive: expect black-and-white bunting and some Thais in dark clothes; dressing soberly at royal sites is appreciated. Classic scams: a friendly stranger near the Grand Palace saying 'it is closed today' and offering a cheap tuk-tuk tour (it ends at a gem/tailor shop) - ignore and walk to the gate; taxis refusing the meter; 'tuk-tuk 20 baht' tours. Cash is king for small purchases; cards work in malls, hotels and big attractions. ATMs charge a 220-250 THB fee per withdrawal, so take out larger amounts. Tipping is optional (round up; 20-50 THB for massage/porters).",
  "days": [
   {
    "id": "BKK1",
-   "date": "2027-01-01",
-   "title": "New Year's Day in Rattanakosin",
-   "summary": "Land mid-morning, drop bags in the Old Town and go straight to the Grand Palace before its 15:30 ticket cut-off, then the Reclining Buddha at Wat Pho in the softer late light. Walk south through the flower market to catch sunset from a park built on an abandoned skytrain bridge, and end the first day of 2027 in Chinatown's neon street-food crush.",
+   "date": "2026-12-27",
+   "title": "Arrival Sunday: Chatuchak, parks and the skyline",
+   "summary": "Land from KL and head for the giant Chatuchak weekend market - your only weekend day in Bangkok. Ride the MRT down to Lumphini Park's lakes and monitor lizards, walk the elevated Green Bridge into Benjakitti's wetland skywalks, then watch sunset 314 m up on the Mahanakhon glass deck before an evening visit to a lamp-lit Hindu temple in Silom.",
    "notes": [
-    "Changed: National Museum moved to BKK2 (Sat 2 Jan). With a mid-morning landing you reach the Old Town around 12:30-13:00, and the Grand Palace stops selling tickets at 15:30 while the museum closes at 16:00 - both can't fit, and the museum is open Wed-Sun so Saturday works.",
-    "New Year's Day: Thais come to the Grand Palace to sign a New Year well-wishing book for the King at the Sala Sahathai Samakhom (08:00-17:00), and many make merit at temples, so expect queues at the palace gate and busy temples. On 1 Jan 2026 the palace cancelled full tourist tickets for the day (because of the Queen Mother's lying-in-state); that reason no longer applies in 2027, but check royalgrandpalace.th / its Facebook page on 30-31 Dec for any New Year notice.",
-    "Plan B if the Grand Palace is closed or the queue is huge: Wat Pho first (open to 18:30), then Wat Ratchabophit and Wat Suthat (from BKK5) or Museum Siam, and keep the Grand Palace for the BKK2 morning instead of the National Museum.",
-    "Likely bonus, unconfirmed: after Queen Sirikit's cremation (16 Dec 2026) the royal crematorium on Sanam Luang, between the palace and the National Museum, is expected to open to the public for some weeks (as King Rama IX's did in 2017). If open, it's free but queues are long; dress soberly.",
-    "If tired: drop Talat Noi and Khao San first; Chinatown is the better evening."
+    "Chatuchak is a weekend-only daytime market (Sat-Sun ~09:00-18:00), and Sun 27 Dec is the only weekend day of your Bangkok stay, so it goes on arrival day. If you land at Don Mueang it's on the way into the city.",
+    "Book the Mahanakhon sunset slot online a few days ahead (sunset ~17:58; the top time band sells out at weekends and in New Year week).",
+    "The Amazing Thailand Countdown festival at ICONSIAM runs every evening from 27 Dec (concerts and drone shows, with the big fireworks only at midnight on 31 Dec). Any evening on 27-30 Dec is an optional add-on: from Mahanakhon take the BTS to Krung Thon Buri and the Gold Line 3 stops (~25 min), or the ICONSIAM shuttle boat from Sathorn pier.",
+    "Christmas-to-New-Year light-ups are still on when you arrive: CentralWorld and the Ratchaprasong area (to 3 Jan, with a giant LED tree), Siam Paragon's Magical Celebration (to 10 Jan) and One Bangkok's 'Onederous Christmas' on Rama IV, opposite Lumphini Park (to 3 Jan). ICONSIAM's own light festival ends on 25 Dec. Check show times closer to the date.",
+    "If tired after the flight: cut Benjakitti or CentralWorld; Chatuchak and the Mahanakhon sunset are the heart of the day."
    ],
    "stops": [
     {
      "id": "bkk-arrive",
      "name": "Arrive from KL, drop bags in the Old Town",
-     "time": "10:30-12:45",
+     "time": "09:30-12:00",
      "description": "Mid-morning flight from Kuala Lumpur (about 2 h; Bangkok is 1 h behind KL). From Suvarnabhumi take the Airport Rail Link to Phaya Thai and a short taxi, or a metered taxi straight to the Old Town; from Don Mueang take the Red Line to Krung Thep Aphiwat and the MRT Blue Line to Sanam Chai, the station right by Wat Pho. Hotels hold bags before check-in.",
      "tips": [
       "Fill in the TDAC arrival card online within 3 days before landing; immigration asks for the QR code.",
       "Change only a little money at the airport; rates are better at SuperRich or Vasu exchange in town, or use an ATM (220 THB fee).",
-      "Dress for the palace from the start (long trousers/skirt, sleeves) so you can go straight there."
+      "Landing at DMK: go straight to Chatuchak with a daypack (Red Line + one MRT stop, ~40 min) and check in after the market; leave big bags at your hotel if it allows early drop-off on the way, or at a luggage-storage drop point (apps such as Bounce or Radical Storage list them).",
+      "Landing at BKK: drop bags at the hotel first (Airport Rail Link + BTS, ~1 h), then BTS to Mo Chit for Chatuchak (~30-40 min from Saphan Taksin)."
      ],
-     "hours": "Airport Rail Link ~05:30-24:00; MRT ~06:00-24:00",
-     "cost": "ARL 45 THB + taxi ~150 THB (~US$6) or taxi ~450-550 THB all-in (~US$15)",
+     "hours": "Airport Rail Link ~05:30-24:00; SRT Red Line ~05:30-24:00; MRT ~06:00-24:00",
+     "cost": "DMK: Red Line + MRT ~60 THB; BKK: ARL 45 THB + BTS ~50 THB; taxi ~400-550 THB all-in (~US$12-16)",
      "coords": [
       13.74404,
       100.49152
      ],
-     "from_previous": "Flight KUL-BKK/DMK ~2 h 5 min",
+     "from_previous": "Flight KUL-DMK/BKK ~2 h 05 min",
      "optional": false,
      "image": null,
      "image_credit": null,
@@ -81,539 +82,27 @@
       "https://www.srtet.co.th/en/",
       "https://suvarnabhumi.airportthai.co.th/"
      ],
-     "warning": "Allow 2.5-3 h from landing to the Old Town; a flight later than ~11:00 means the Grand Palace becomes tight (last ticket 15:30)."
+     "warning": "Your flight time decides how much of Chatuchak you get: it closes ~18:00 and is weekend-only, so a landing after ~13:00 means trimming the parks rather than the market."
     },
-    {
-     "id": "bkk-grand-palace",
-     "name": "Grand Palace & Wat Phra Kaew (Temple of the Emerald Buddha)",
-     "time": "13:00-15:20",
-     "description": "The walled royal city founded by King Rama I in 1782, when the capital moved across the river from Thonburi. The first half is Wat Phra Kaew, the kingdom's holiest temple: a gold-mosaic chedi, a model of Angkor Wat, mythical yaksha giants guarding the gates and the small jade Emerald Buddha in its ordination hall, dressed by the King in seasonal robes. The 178 Ramakien murals around the cloister tell the Thai Ramayana. The second half is the palace itself: the Chakri Maha Prasat throne hall (a European building with Thai spired roofs) and the white Dusit Maha Prasat, where the Queen Mother's urn lay in state until December 2026.",
-     "tips": [
-      "Enter by the Wiset Chaiyasi gate on Na Phra Lan Road; buy tickets only at the official counter inside (or online), never from people outside.",
-      "Do Wat Phra Kaew first, clockwise round the cloister murals, then the palace buildings; no photos inside the Emerald Buddha hall.",
-      "Ticket includes the Queen Sirikit Museum of Textiles (worth 20 min if you're not rushing to Wat Pho).",
-      "On 1 Jan Thais queue at the Sala Sahathai Samakhom to sign the King's New Year book; tourist entry is separate."
-     ],
-     "hours": "Daily 08:30-15:30 ticket sales (grounds to ~16:30); closures for royal ceremonies can be announced at short notice",
-     "cost": "500 THB (~US$15)",
-     "coords": [
-      13.75018,
-      100.49127
-     ],
-     "from_previous": "Taxi/Grab 5-10 min from Old Town hotels or walk; MRT Sanam Chai is 15 min on foot",
-     "optional": false,
-     "image": "images/bkk-grand-palace.jpg",
-     "image_credit": "Nawit science, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_Buddha.jpg",
-     "video": {
-      "id": "IA1Fz1GPuNo",
-      "title": "Temple of Emerald Buddha and the Grand Palace | 4K HDR Immersive Bangkok Walking Tour with Captions",
-      "channel": "Wattokun Walks"
-     },
-     "links": [
-      "https://www.royalgrandpalace.th/en/home",
-      "https://en.wikipedia.org/wiki/Grand_Palace"
-     ],
-     "warning": "Strict dress code (no shorts, sleeveless or tight/ripped trousers). New Year's Day: check royalgrandpalace.th for any changed hours; on 1 Jan 2026 tourist tickets were cancelled."
-    },
-    {
-     "id": "bkk-wat-pho",
-     "name": "Wat Pho (Temple of the Reclining Buddha)",
-     "time": "15:30-17:00",
-     "description": "Bangkok's oldest and largest temple complex, rebuilt by Rama I and expanded by Rama III as Thailand's first public university, with medical and massage diagrams carved into its walls. The 46 m gold Reclining Buddha, showing the Buddha passing into nirvana, fills its hall, with 108 mother-of-pearl symbols on the soles of its feet. Outside are four great tiled chedis for the first kings, galleries holding hundreds of gilded Buddhas, Chinese stone guardians brought as ship ballast, and quiet courtyards that most visitors skip. It is also the home of traditional Thai massage; the school still runs massage pavilions on site.",
-     "tips": [
-      "Enter by the south gate on Chetuphon Road (quieter) and see the Reclining Buddha first, then wander the back courtyards and the four royal chedis.",
-      "Buy a bowl of 108 coins (~20 THB) to drop in the bronze pots along the hall for good luck - a nice New Year ritual locals do too.",
-      "A 30-60 min Thai massage at the Wat Pho school pavilion (~420-680 THB) is a great reset after the flight; queue early."
-     ],
-     "hours": "Daily 08:00-18:30",
-     "cost": "300 THB (~US$9), includes a bottle of water",
-     "coords": [
-      13.74635,
-      100.49274
-     ],
-     "from_previous": "Walk 5-10 min south from the Grand Palace exit along Sanam Chai Road",
-     "optional": false,
-     "image": "images/bkk-wat-pho.jpg",
-     "image_credit": "Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_02.jpg",
-     "video": {
-      "id": "04JsbuXYT4E",
-      "title": "[BANGKOK] Wat Pho \"Temple of the Reclining Buddha Walking Tour\" | Thailand [4K HDR]",
-      "channel": "Walkzilla Journey"
-     },
-     "links": [
-      "https://www.watpho.com/en",
-      "https://en.wikipedia.org/wiki/Wat_Pho"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-pak-khlong-talat",
-     "name": "Pak Khlong Talat flower market",
-     "time": "17:10-17:40",
-     "description": "Bangkok's wholesale flower market, open 24 hours along Chakkraphet Road and the Yodpiman riverside building. Mountains of marigolds, jasmine and roses arrive by truck and are threaded into temple garlands on the spot, and on New Year's Day the offering stalls are especially busy. It's sensory, unpolished and very local, with vegetable wholesalers mixed in.",
-     "tips": [
-      "Walk the lanes off Chakkraphet Road rather than the tidier Yodpiman mall; watch out for porters with trolleys.",
-      "A bag of jasmine garlands costs 20-50 THB - nice to offer at a shrine.",
-      "Peak trading is after midnight; at dusk you see the garland-makers at work."
-     ],
-     "hours": "24 hours (busiest late evening to dawn)",
-     "cost": "Free",
-     "coords": [
-      13.74171,
-      100.49633
-     ],
-     "from_previous": "Walk 10 min south from Wat Pho down Maharat/Sanam Chai Road",
-     "optional": false,
-     "image": "images/bkk-pak-khlong-talat.jpg",
-     "image_credit": "Deror Avi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bangkok_Pak_Khlong_Talat_P1100391.JPG",
-     "video": null,
-     "links": [
-      "https://en.wikipedia.org/wiki/Pak_Khlong_Talat"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-sky-park",
-     "name": "Chao Phraya Sky Park (sunset)",
-     "time": "17:40-18:20",
-     "description": "A 280 m garden walkway built on the abandoned concrete deck of the Lavalin skytrain, a 1980s rail project that was never finished. It crosses the river beside Memorial Bridge, the first Chao Phraya bridge (1932), and gives a wide, uncrowded view upriver and down: Wat Arun's spire, the Thonburi bank, Chinatown's towers and the glowing ICONSIAM to the south. Sunset is 18:01 on 1 Jan, and the bridges light up afterwards.",
-     "tips": [
-      "Enter from the Phra Nakhon (east) end by the Phra Pok Klao bridge steps/lift near Pak Khlong Talat.",
-      "Stand at the middle and look north-west for the sun dropping behind Thonburi with the river in front.",
-      "Gates close at 20:00, so don't linger past ~19:30."
-     ],
-     "hours": "Daily ~05:00-20:00",
-     "cost": "Free",
-     "coords": [
-      13.73937,
-      100.49855
-     ],
-     "from_previous": "Walk 5 min from the flower market",
-     "optional": false,
-     "image": "images/bkk-chao-phraya-sky-park.jpg",
-     "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chao_Phraya_Sky_Park_%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%84_%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%A5%E0%B8%AD%E0%B8%A2%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B2_%28October_2021%29_-_img_11.jpg",
-     "video": {
-      "id": "iP_nQ28yLts",
-      "title": "Park in the Sky: Discovering Chao Phraya's Urban Retreat",
-      "channel": "Baldy Brian"
-     },
-     "links": [
-      "https://en.wikipedia.org/wiki/Chao_Phraya_Sky_Park"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-chinatown",
-     "name": "Yaowarat (Chinatown) by night",
-     "time": "18:45-21:00",
-     "description": "Yaowarat Road, laid out in the 1890s, is the spine of one of the world's largest Chinatowns, home to Teochew traders since Rama I moved them here. After dark the road becomes a blaze of vertical neon signs for gold shops and shark-fin restaurants, and the pavements fill with street-food carts: crispy pork, rolled-noodle soup (guay jub), grilled seafood, toast with custard and bird's-nest drinks. Side alleys such as Sampeng Lane and Soi Itsaranuphap hide shrines and wholesale markets. New Year's night is extra lively.",
-     "tips": [
-      "Start at the Odeon Gate / Wat Traimit end (the Golden Buddha temple is open until 17:00 if you're early).",
-      "Michelin-listed stalls: Nai Ek Roll Noodles, Guay Jub Ouan Pochana (queue), Jok Prince near Bang Rak if you go south; T&K / Lek & Rut seafood on the Soi Texas corner.",
-      "Most stalls close on Mondays - you're here on a Friday, which is fine."
-     ],
-     "hours": "Street food ~17:00-24:00 (most stalls closed Mondays)",
-     "cost": "Food 50-300 THB per dish (~US$1.50-9)",
-     "coords": [
-      13.74056,
-      100.50925
-     ],
-     "from_previous": "Walk 15-20 min east along Chakkraphet/Yaowarat, or MRT Sanam Chai to Wat Mangkon (1 stop, ~5 min)",
-     "optional": false,
-     "image": "images/bkk-chinatown.jpg",
-     "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yaowarat_Road_at_night.jpg",
-     "video": {
-      "id": "5qFNjtO8kzc",
-      "title": "Yaowarat Night Market Bangkok: Chinatown Street Food Walking Tour 4K | Raw Asia Uncut | RAU 021",
-      "channel": "Raw Asia Uncut"
-     },
-     "links": [
-      "https://en.wikipedia.org/wiki/Yaowarat_Road",
-      "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurants"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-talat-noi",
-     "name": "Talat Noi & Song Wat Road",
-     "time": "21:00-22:00 (or 16:30-17:30 on another day)",
-     "description": "The riverside edge of Chinatown, settled by Hokkien and Portuguese traders, where old shophouses full of car-part workshops meet street art, cafés and the 200-year-old So Heng Tai courtyard mansion. Song Wat Road, the 19th-century trading street behind the river, has been reborn with galleries, roasteries and spice warehouses. After dark it's quiet and atmospheric rather than busy.",
-     "tips": [
-      "Look for the Rong Kueak shrine and the Holy Rosary Church on the river.",
-      "Song Wat's shops and cafés mostly close by 18:00-19:00; at night just walk the lanes and the riverside.",
-      "If you skip it tonight, it fits the BKK2 evening from Saphan Taksin (2 stops by boat)."
-     ],
-     "hours": "Streets always open; shops ~09:00-18:00",
-     "cost": "Free",
-     "coords": [
-      13.7333,
-      100.5129
-     ],
-     "from_previous": "Walk 10-15 min south-west from Yaowarat via Soi Wanit 1 or Song Wat",
-     "optional": true,
-     "image": "images/bkk-talat-noi.jpg",
-     "image_credit": "Phoebus 28, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Talat_Noi_Street_Art.jpg",
-     "video": {
-      "id": "C2KXR1XJ2jY",
-      "title": "Bangkok, THAILAND - Bangkok's Best Kept Secret, Talat Noi & Chinatown 4K Walking Tour",
-      "channel": "Walking Expedition"
-     },
-     "links": [
-      "https://en.wikipedia.org/wiki/Talat_Noi"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-khao-san",
-     "name": "Khao San Road (late)",
-     "time": "22:00-23:00",
-     "description": "The famous backpacker strip: bars blasting music, street tattooists, scorpion-on-a-stick stalls and buckets of cocktails. It's more spectacle than culture, but on New Year's night it's a giant street party. Parallel Rambuttri Road and Soi Rambuttri are calmer, with tree-lined bars around Wat Chana Songkhram.",
-     "tips": [
-      "Watch your phone and wallet in the crush.",
-      "For a quieter drink, walk 5 min to Phra Athit Road's bars by the river.",
-      "Taxi or Grab from Chinatown, ~15 min, 80-120 THB."
-     ],
-     "hours": "Bars until ~02:00",
-     "cost": "Drinks 80-200 THB",
-     "coords": [
-      13.75891,
-      100.49727
-     ],
-     "from_previous": "Grab/taxi 15 min from Chinatown (~100 THB)",
-     "optional": true,
-     "image": "images/bkk-khao-san.jpg",
-     "image_credit": "Michal Dokoupil - User: TypeC, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Khaosan_Road_at_night_in_2012.jpg",
-     "video": null,
-     "links": [
-      "https://en.wikipedia.org/wiki/Khaosan_Road"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-phra-sumen",
-     "name": "Phra Sumen Fort & Phra Athit Road",
-     "time": "23:00-23:30",
-     "description": "One of the two surviving forts of the 14 that guarded Rama I's city wall (1783), a whitewashed octagonal bastion at the river end of Banglamphu. It sits in little Santi Chai Prakan Park with a riverside promenade, and Phra Athit Road beside it has small bars and live-music spots in old shophouses.",
-     "tips": [
-      "The fort is floodlit at night; the park closes around 22:00, but the riverside walkway and road are open.",
-      "Better in daylight if you're passing on BKK5."
-     ],
-     "hours": "Park ~05:00-22:00",
-     "cost": "Free",
-     "coords": [
-      13.76401,
-      100.49575
-     ],
-     "from_previous": "Walk 5 min from Khao San",
-     "optional": true,
-     "image": "images/bkk-phra-sumen-fort.jpg",
-     "image_credit": "Supanut Arunoprayote, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Phra_Sumen_Fort_Bangkok_-_Day.jpg",
-     "video": null,
-     "links": [
-      "https://en.wikipedia.org/wiki/Phra_Sumen_Fort"
-     ],
-     "warning": null
-    }
-   ]
-  },
-  {
-   "id": "BKK2",
-   "date": "2027-01-02",
-   "title": "Thonburi: Wat Arun, royal barges and the canals",
-   "summary": "Watch first light hit Wat Arun from the Tha Tien bank, then cross on the 5-baht ferry as it opens. The late morning is for Thailand's best collection of art and history at the National Museum and the gilded royal barges; the afternoon slows down in the Thonburi canals with a puppet show at the Artist's House and the giant Buddha of Wat Paknam, before the BTS carries you across the river to Saphan Taksin and a sunset boat to Asiatique.",
-   "notes": [
-    "Changed: National Museum added here (moved from BKK1; open Wed-Sun, so Saturday is fine).",
-    "Wat Arun sunrise: the temple faces east, so at sunrise (06:41) the sun rises behind you on the Tha Tien bank and lights the prang's front gold-pink; the silhouette shot is a sunset view. Wat Arun's grounds open at 08:00, so watch from the east bank, then cross at opening.",
-    "Taling Chan / Lat Mayom floating markets (weekends only) don't fit with the museums; swap them in for the National Museum if you prefer markets.",
-    "Long day: if tired, drop the National Museum (it can go on Sun BKK3 morning instead of an early Chatuchak start) or Asiatique."
-   ],
-   "stops": [
-    {
-     "id": "bkk-wat-arun",
-     "name": "Wat Arun (Temple of Dawn) - sunrise from the river, then inside",
-     "time": "06:20-09:00",
-     "description": "The 70-80 m Khmer-style prang of Wat Arun has marked the Thonburi bank since King Taksin made it his royal temple after Ayutthaya fell in 1767; it once housed the Emerald Buddha. Rama II and III raised the central tower and covered it with broken Chinese porcelain that glitters in low sun, forming flowers, demons and Hindu gods. You can climb the steep first terraces for a view over the river to the Grand Palace. Early morning is the only calm time before tour groups arrive.",
-     "tips": [
-      "06:20-07:00: watch from the Tha Tien bank - the public riverfront at Tha Tien pier, or the terraces/rooms of Sala Rattanakosin, Arun Residence or Riva Arun if you stay there.",
-      "Breakfast at Tha Tien market (khao tom rice soup, coffee), then take the cross-river ferry (5 THB, frequent from ~06:00) to be at the gate for 08:00.",
-      "Inside, walk round the back of the prang (west side) for the porcelain detail without crowds; the ordination hall has a Buddha image whose base holds Rama II's ashes.",
-      "Skip the costume rental photo shoots that flood the site from 09:00."
-     ],
-     "hours": "Grounds daily 08:00-18:00",
-     "cost": "200 THB (~US$6); ferry 5 THB",
-     "coords": [
-      13.7439,
-      100.48851
-     ],
-     "from_previous": "Walk to Tha Tien pier (13.74404, 100.49152), then cross-river ferry 3 min",
-     "optional": false,
-     "image": "images/bkk-wat-arun.jpg",
-     "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Phra_Prang_Wat_Arun_during_day.jpg",
-     "video": {
-      "id": "WlhjtWD-hMU",
-      "title": "Walking tour | Wat Arun, Bangkok : Thailand's Temple Of Dawn [4K]",
-      "channel": "TodsaGun All Around"
-     },
-     "links": [
-      "https://en.wikipedia.org/wiki/Wat_Arun"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-national-museum",
-     "name": "National Museum Bangkok",
-     "time": "09:30-11:30",
-     "description": "Southeast Asia's largest museum, set inside the Front Palace (Wang Na) of the deputy kings of early Bangkok. The Gallery of Thai History and the archaeology halls run from Ban Chiang pottery through Dvaravati, Srivijaya and Khmer sculpture to Sukhothai bronzes and Ayutthaya gold - good preparation for Ayutthaya on Monday and Angkor later. The original palace buildings hold royal palanquins, theatre masks and the gilded royal funeral chariots; the Buddhaisawan Chapel has some of Bangkok's finest early murals and the revered Phra Buddha Sihing image.",
-     "tips": [
-      "Start in the Siwamokhaphiman Hall (history overview), then the Buddhaisawan Chapel, then the funeral chariot hall.",
-      "Volunteer-led English tours run on some weekday mornings (not Saturdays); the free audio/QR labels cover the main halls.",
-      "Over New Year the museum has hosted merit-making at the Buddhaisawan Chapel (28 Dec-8 Jan in past years), so expect Thai visitors there."
-     ],
-     "hours": "Wed-Sun 09:00-16:00 (last ticket ~15:30); closed Mon-Tue",
-     "cost": "200 THB (~US$6)",
-     "coords": [
-      13.75718,
-      100.49237
-     ],
-     "from_previous": "Ferry back to Tha Tien, then walk 15-20 min north up Maharat Road (or Chao Phraya Express Tha Tien -> Tha Chang, 5 min, then walk 10 min)",
-     "optional": false,
-     "image": "images/bkk-national-museum.jpg",
-     "image_credit": "Masgatotkaca, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:National_Museum_Bangkok.JPG",
-     "video": {
-      "id": "cqaeSMeYiUU",
-      "title": "[BANGKOK] Bangkok National Museum \"A Passage To Wisdom Night At Museum 2024\" | Thailand [4K HDR]",
-      "channel": "Walkzilla Journey"
-     },
-     "links": [
-      "https://www.finearts.go.th/main",
-      "https://en.wikipedia.org/wiki/Bangkok_National_Museum"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-royal-barges",
-     "name": "Royal Barges National Museum",
-     "time": "12:15-13:00",
-     "description": "A boat shed on Khlong Bangkok Noi housing eight of the 52 gilded royal barges used in the Royal Barge Procession, which now happens only a few times a reign (most recently in late 2026). The star is Suphannahong, a 46 m barge carved from a single teak trunk with a swan-head prow, rowed by 50 oarsmen. Getting there through a lane of stilt houses beside the canal is part of the charm.",
-     "tips": [
-      "Cross on the 4 THB ferry from Tha Phra Chan (behind Thammasat) to Wang Lang, eat at Wang Lang market, then Grab 5 min (or walk 15 min).",
-      "Allow 30-45 min; the info boards explain each barge's figurehead (naga, garuda, Hanuman).",
-      "Phone photos may carry a small camera fee."
-     ],
-     "hours": "Daily 09:00-17:00 (closed 1 Jan and Songkran)",
-     "cost": "100 THB (~US$3); camera ~100 THB",
-     "coords": [
-      13.762,
-      100.48457
-     ],
-     "from_previous": "Walk to Tha Phra Chan pier (5 min), ferry to Wang Lang (3 min), then Grab 5 min or walk 15 min",
-     "optional": false,
-     "image": "images/bkk-royal-barges-museum.jpg",
-     "image_credit": "Kathy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Royal_Barges_National_Museum_-_2014-02-25_-_001.jpg",
-     "video": {
-      "id": "nV5TAByKaIU",
-      "title": "[BANGKOK] Royal Barges National Museum \"The Beauty and Majesty of Thailand's Royal Barges\" [4K HDR]",
-      "channel": "Walkzilla Journey"
-     },
-     "links": [
-      "https://en.wikipedia.org/wiki/Royal_Barges_National_Museum"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-bang-luang",
-     "name": "Khlong Bang Luang & the Artist's House (Baan Silapin)",
-     "time": "13:30-15:00",
-     "description": "A 200-year-old wooden canal-side house turned artists' collective, beside the chedi of Wat Kampaeng on Khlong Bang Luang. It hosts small galleries, a café over the water and a free traditional Thai puppet show (hun lakhon lek) by the Kam Nai troupe. The 'floating market' here is now a small walk-through market on the canal walkways rather than boats, but the old community, cats and canal views are peaceful and real.",
-     "tips": [
-      "The puppet show is usually at 14:00 daily except Wednesday (~30 min, free; leave a donation).",
-      "Grab a seat on the canal-side deck for Thai iced tea before the show.",
-      "Longtail boat rides from the canal (~200-500 THB per boat) can take you on to Wat Paknam if you'd rather go by water."
-     ],
-     "hours": "Daily ~09:00-18:00; puppet show ~14:00 (not Wed)",
-     "cost": "Free (donation for the show); drinks 60-120 THB",
-     "coords": [
-      13.7398,
-      100.4718
-     ],
-     "from_previous": "Grab 15-20 min from the Royal Barges museum (~120 THB)",
-     "optional": false,
-     "image": "images/bkk-bang-luang.jpg",
-     "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Khlong_Bang_Luang_Floating_Market.jpg",
-     "video": {
-      "id": "qFrBH8UbbDI",
-      "title": "[BANGKOK] Klong Bang Luang \"Hidden Gem Community & Artist's House Tour\" | Thailand [4K HDR]",
-      "channel": "Walkzilla Journey"
-     },
-     "links": [
-      "https://www.timeout.com/bangkok/things-to-do/baan-silapin"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-wat-paknam",
-     "name": "Wat Paknam Phasi Charoen (canal-side walk)",
-     "time": "15:20-16:20",
-     "description": "A big working temple on Khlong Bangkok Yai, famous as the birthplace of Dhammakaya meditation. Since 2021 a 69 m gold seated Buddha (Phra Buddha Dhammakaya Thep Mongkhon) towers over the canal, and the white 80 m Maha Ratchamongkhon chedi next to it hides a top-floor hall where an emerald-green glass stupa stands under a ceiling painted with the cosmos. It's one of Bangkok's most photogenic interiors and still not on most itineraries.",
-     "tips": [
-      "Walk the canal path from Bang Luang (~1.5 km, 20 min) or take a Grab (5 min).",
-      "Take the lift in the white chedi to the 5th floor for the glass stupa; shoes off; quiet please - monks meditate here.",
-      "Floors 2-4 hold an eclectic museum of donated objects."
-     ],
-     "hours": "Daily ~08:00-18:00",
-     "cost": "Free",
-     "coords": [
-      13.72167,
-      100.47043
-     ],
-     "from_previous": "Walk 20 min along the canal or Grab 5 min (~60 THB)",
-     "optional": false,
-     "image": "images/bkk-wat-paknam.jpg",
-     "image_credit": "Don Ramey Logan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Big_Buddha_at_Wat_Pak_Nam_Phasi_Charoen_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
-     "video": {
-      "id": "wS-YiX_Uz_I",
-      "title": "Bangkok's Biggest Buddha Statue - Wat Paknam Temple Walk [4K HDR]",
-      "channel": "Walkzilla Journey"
-     },
-     "links": [
-      "https://en.wikipedia.org/wiki/Wat_Paknam_Bhasicharoen"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-saphan-taksin",
-     "name": "BTS across the river to Saphan Taksin",
-     "time": "16:20-17:00",
-     "description": "Ride the Skytrain's Silom Line from the Thonburi side over the Chao Phraya on the Taksin Bridge - a 30-second elevated view up and down the river - to Saphan Taksin station, right above Sathorn pier. The riverside around the pier has the old Assumption Cathedral quarter and the Shangri-La/Mandarin Oriental hotel lawns a short walk north.",
-     "tips": [
-      "Grab from Wat Paknam to BTS Talat Phlu or Wutthakat (~10 min, ~80 THB), then BTS 4-5 stops to Saphan Taksin (~10 min).",
-      "Sit/stand on the left (north) side of the train for the view towards the old town.",
-      "BTS needs a Rabbit card or a paper ticket, not contactless cards."
-     ],
-     "hours": "BTS ~06:00-24:00",
-     "cost": "BTS ~30-40 THB (~US$1)",
-     "coords": [
-      13.71878,
-      100.51421
-     ],
-     "from_previous": "Grab 10 min to BTS Talat Phlu, then BTS 10 min",
-     "optional": false,
-     "image": "images/bkk-saphan-taksin.jpg",
-     "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Chao_Phraya_River_-_Bangkok_-_northwards_-_from_King_Taksin_Bridge_-_2021.jpg",
-     "video": null,
-     "links": [
-      "https://www.bts.co.th/eng/"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-asiatique",
-     "name": "Asiatique The Riverfront (sunset & evening)",
-     "time": "17:15-20:00",
-     "description": "A riverside night market and mall built in the restored warehouses and dock of the Danish East Asiatic Company (1907). It's touristy, but the riverfront boardwalk at sunset, the 60 m Asiatique Sky ferris wheel and the boat ride there are a relaxed end to a long day. Restaurants line the water, and the Calypso cabaret and Muay Thai shows run in the evenings.",
-     "tips": [
-      "Take the free Asiatique shuttle boat from Sathorn pier (queue near the express-boat piers, ~every 15-30 min from 16:00), ~10 min downriver.",
-      "Sunset is 18:01: be on the waterfront boardwalk or on the ferris wheel (~400 THB) around 17:45.",
-      "Eat at the riverside restaurants or go back to Charoen Krung for better street food (e.g. Jok Prince, Michelin Bib)."
-     ],
-     "hours": "Daily ~16:00-24:00",
-     "cost": "Free entry; ferris wheel ~400 THB (~US$12)",
-     "coords": [
-      13.70416,
-      100.50271
-     ],
-     "from_previous": "Free shuttle boat from Sathorn pier, ~10 min",
-     "optional": false,
-     "image": "images/bkk-asiatique.jpg",
-     "image_credit": "Boonlert, CC0, https://commons.wikimedia.org/wiki/File:Asiatique_The_Riverfront_08.jpg",
-     "video": null,
-     "links": [
-      "https://www.asiatiquethailand.com/en"
-     ],
-     "warning": null
-    },
-    {
-     "id": "bkk-taling-chan",
-     "name": "Taling Chan Floating Market (alternative morning)",
-     "time": "08:30-10:30",
-     "description": "A weekend market where locals eat grilled river prawns and fish on floating pontoons on Khlong Chak Phra, with longtail canal tours leaving from the pier to orchid farms and Wat Champa. Smaller and much more local than Damnoen Saduak.",
-     "tips": [
-      "Swap it in for the National Museum if you prefer markets; it's 4 km west of the Royal Barges museum.",
-      "Go before 11:00 for the best stalls; cash only."
-     ],
-     "hours": "Sat-Sun ~08:00-16:00",
-     "cost": "Free; food 50-200 THB; canal tour ~100-150 THB",
-     "coords": [
-      13.7764,
-      100.45657
-     ],
-     "from_previous": "Grab ~20 min from Tha Tien/Wat Arun (~150 THB)",
-     "optional": true,
-     "image": "images/bkk-taling-chan.jpg",
-     "image_credit": "Sry85, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Talking_Chan_floating_market_2019-02-23.jpg",
-     "video": null,
-     "links": [
-      "https://en.wikipedia.org/wiki/Taling_Chan_floating_market"
-     ],
-     "warning": "Weekends only - fine on Sat 2 Jan."
-    },
-    {
-     "id": "bkk-lat-mayom",
-     "name": "Khlong Lat Mayom Floating Market (alternative)",
-     "time": "09:00-11:00",
-     "description": "A larger, more rural weekend market on Bang Ramat Road, with canal-side stalls of Thai desserts, noodles and fruit, and longtail trips through orchards and stilt-house villages. Popular with Bangkok families, rarely with foreigners.",
-     "tips": [
-      "Combine with Taling Chan (4 km apart) as a market morning instead of the museums.",
-      "Longtail tours ~100 THB for an hour through the orchards."
-     ],
-     "hours": "Sat-Sun ~08:00-17:00",
-     "cost": "Free; food 30-150 THB",
-     "coords": [
-      13.76108,
-      100.4157
-     ],
-     "from_previous": "Grab ~10 min from Taling Chan",
-     "optional": true,
-     "image": "images/bkk-lat-mayom.jpg",
-     "image_credit": "Dharmadana, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1_01.jpg",
-     "video": null,
-     "links": [
-      "https://www.timeout.com/bangkok/things-to-do/khlong-lat-mayom-floating-market"
-     ],
-     "warning": "Weekends only."
-    }
-   ]
-  },
-  {
-   "id": "BKK3",
-   "date": "2027-01-03",
-   "title": "Slow Sunday: Chatuchak, parks and the skyline",
-   "summary": "A gentler day on the modern side of the city. Browse the giant Chatuchak weekend market in the cooler morning, ride the MRT down to Lumphini Park's lakes and monitor lizards, and walk the elevated Green Bridge into Benjakitti's wetland skywalks. Finish with a quiet Hindu temple in Silom and sunset 314 m up on the Mahanakhon glass deck.",
-   "notes": [
-    "Chatuchak is a weekend-only daytime market (Sat-Sun ~09:00-18:00), so Sunday is the last chance on this trip; the Friday night session is wholesale.",
-    "Book the Mahanakhon sunset slot online a few days ahead (sunset 18:02; the most expensive time band sells out on weekends).",
-    "Heat peaks 13:00-15:00: that's when you're in Lumphini's shade; carry water for the Benjakitti skywalk, which has little shade.",
-    "If tired, cut Sri Maha Mariamman or CentralWorld; the parks and the SkyWalk are the heart of the day."
-   ],
-   "stops": [
     {
      "id": "bkk-chatuchak",
      "name": "Chatuchak Weekend Market",
-     "time": "09:00-12:00",
+     "time": "12:00-14:30",
      "description": "More than 15,000 stalls in 27 numbered sections on 14 hectares: vintage clothes, ceramics, Thai crafts, antiques, plants, art, pets and endless food. It began in 1942 at Sanam Luang and moved here in 1982. Morning is the coolest and least crowded time; by early afternoon the narrow covered lanes are packed. The clock tower in the middle is the meeting point and the easiest landmark.",
      "tips": [
       "Get the free map at the info booth by the clock tower, or use the Nearbuy/Chatuchak Guide map online; Sections 1 and 26 are antiques/crafts, 7-8 art, 2-4 home decor.",
       "Food: coconut ice cream in Section 1, paella at Viva 8 (Section 8), Thai iced tea everywhere; Or Tor Kor market across the road (open daily) has Bangkok's best fresh fruit and a clean food court.",
       "Bargain gently (10-20%); many stalls take QR payments only from Thai banks, so bring cash in small notes.",
-      "Chatuchak Park next door is a quiet escape with lakes and shade."
+      "Chatuchak Park next door is a quiet escape with lakes and shade.",
+      "Afternoons are hotter and busier than mornings; the covered inner sections (art, decor) are cooler than the outer lanes."
      ],
-     "hours": "Sat-Sun ~09:00-18:00 (some stalls from 07:00-08:00)",
+     "hours": "Sat-Sun ~09:00-18:00 (some stalls from 07:00-08:00); you are here Sunday 27 Dec",
      "cost": "Free entry; budget as you like",
      "coords": [
       13.80027,
       100.55112
      ],
-     "from_previous": "MRT Blue Line from Sanam Chai (Old Town) to Kamphaeng Phet, ~30 min, ~40 THB (exit 2 opens into the market); or BTS Mo Chit",
+     "from_previous": "From DMK: SRT Red Line to Krung Thep Aphiwat, then MRT Blue Line one stop to Kamphaeng Phet (~40 min); from the riverside: BTS Saphan Taksin -> Mo Chit via Siam (~40 min) or MRT to Kamphaeng Phet",
      "optional": false,
      "image": "images/bkk-chatuchak.jpg",
      "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chatuchak_Weekend_Market_2.jpg",
@@ -631,10 +120,10 @@
     {
      "id": "bkk-lumphini",
      "name": "Lumphini Park",
-     "time": "12:45-14:00",
+     "time": "15:00-16:00",
      "description": "Bangkok's first public park (1925), laid out by King Rama VI on royal land and named after the Buddha's birthplace in Nepal. Around its lake, families picnic, people rent swan pedal boats and large water monitor lizards (up to 2 m) swim and sun themselves on the banks, quite unbothered by people. The skyline of Silom and Sathorn rises over the trees, which makes it one of the classic views of the city.",
      "tips": [
-      "Lunch first around Silom/Sala Daeng (e.g. Somboon or soi food stalls) or the food carts at the park's Rama IV gate.",
+      "Late lunch around Silom/Sala Daeng (e.g. Somboon or soi food stalls) or the food carts at the park's Rama IV gate, if Chatuchak's snacks weren't enough.",
       "The monitor lizards are commonest along the lake edges on the north side; don't feed or touch them.",
       "Pedal boats ~40 THB for 30 min; shade under the big rain trees near the Chinese pavilion."
      ],
@@ -661,7 +150,7 @@
     {
      "id": "bkk-benjakitti",
      "name": "Green Bridge skywalk to Benjakitti Forest Park",
-     "time": "14:00-15:30",
+     "time": "16:00-17:00",
      "description": "From Lumphini's north-east corner at the Sarasin intersection, the elevated Green Bridge (the 'Green Mile', about 1.3-1.6 km, reopened after a revamp in May 2026) carries you over the traffic and canal to Benjakitti Forest Park. The park is a former tobacco-factory site turned into a 'sponge' wetland forest in 2022, crossed by about 1.7 km of raised skywalks that loop over marshes and reed beds with the Sukhumvit towers as a backdrop. It's one of the best new public spaces in Asia and feels surprisingly wild.",
      "tips": [
       "Start at the Sarasin Road gate of Lumphini (north-east corner, lifts available).",
@@ -690,37 +179,12 @@
      "warning": null
     },
     {
-     "id": "bkk-mariamman",
-     "name": "Sri Maha Mariamman Temple (Wat Khaek), Silom",
-     "time": "16:00-16:30",
-     "description": "Bangkok's main Hindu temple, built in 1879 by Tamil migrants, with a 6 m gopuram tower crowded with painted deities on Silom Road. Inside, Thai and Indian worshippers offer marigolds and coconuts to the goddess Mariamman, Ganesha and Krishna, and Thai Buddhists come too - a lively mix in a small space. Evening puja around 18:00 brings bells and lamps if you pass by later.",
-     "tips": [
-      "No photos inside; shoes off at the entrance (shoe rack 10 THB).",
-      "Garland and offering stalls outside on Soi Pan; Indian sweets and dosa in the nearby lanes."
-     ],
-     "hours": "Daily ~06:00-20:00",
-     "cost": "Free",
-     "coords": [
-      13.72419,
-      100.5229
-     ],
-     "from_previous": "MRT Queen Sirikit National Convention Centre -> Silom (2 stops), then walk 15 min west along Silom Road (or Grab 10 min)",
-     "optional": false,
-     "image": "images/bkk-mariamman.jpg",
-     "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sri_Maha_Mariamman_Koyil_Bangkok_%28Wat_Khaek_Silom%29_2019_01.jpg",
-     "video": null,
-     "links": [
-      "https://en.wikipedia.org/wiki/Sri_Maha_Mariamman_Temple,_Bangkok"
-     ],
-     "warning": null
-    },
-    {
      "id": "bkk-mahanakhon",
      "name": "King Power Mahanakhon SkyWalk at sunset",
-     "time": "16:45-19:00",
+     "time": "17:15-18:45",
      "description": "Bangkok's tallest viewpoint at 314 m, on the roof of the pixelated MahaNakhon tower designed by Ole Scheeren. The indoor deck on floor 74 has a 360-degree view; the open-air roof on 78 has a glass tray floor you walk out on, hovering over Silom, with a bar. At sunset the Chao Phraya turns gold to the west and the city lights come on below - the skyline highlight of the trip.",
      "tips": [
-      "Book a timed sunset ticket on kingpowermahanakhon.co.th (or Klook/KKday) a few days ahead; arrive 30-45 min before sunset (18:02).",
+      "Book a timed sunset ticket on kingpowermahanakhon.co.th (or Klook/KKday) a few days ahead; arrive 30-45 min before sunset (~17:58).",
       "Shoe covers are given for the glass tray; no bags/tripods on the glass. Queue for the tray before 17:30.",
       "The rooftop bar is pricey (~350-500 THB a drink) but lets you stay after dark."
      ],
@@ -730,7 +194,7 @@
       13.72315,
       100.52808
      ],
-     "from_previous": "Walk 8-10 min from the temple to BTS Chong Nonsi / King Power Mahanakhon entrance on Narathiwat Road",
+     "from_previous": "MRT Queen Sirikit National Convention Centre -> Silom (2 stops), then BTS Sala Daeng -> Chong Nonsi (1 stop), ~20 min; the entrance is on Narathiwat Road",
      "optional": false,
      "image": "images/bkk-mahanakhon.jpg",
      "image_credit": "Ninaras, CC BY 4.0, https://commons.wikimedia.org/wiki/File:MahaNakhon_the_tallest_skyscraper_in_Bangkok.jpg",
@@ -746,10 +210,36 @@
      "warning": "Book the sunset slot in advance; outdoor roof can close in rain or strong wind."
     },
     {
+     "id": "bkk-mariamman",
+     "name": "Sri Maha Mariamman Temple (Wat Khaek), Silom",
+     "time": "19:00-19:30",
+     "description": "Bangkok's main Hindu temple, built in 1879 by Tamil migrants, with a 6 m gopuram tower crowded with painted deities on Silom Road. Inside, Thai and Indian worshippers offer marigolds and coconuts to the goddess Mariamman, Ganesha and Krishna, and Thai Buddhists come too - a lively mix in a small space. Evening puja around 18:00 brings bells and lamps if you pass by later.",
+     "tips": [
+      "No photos inside; shoes off at the entrance (shoe rack 10 THB).",
+      "Evenings are lively, with worshippers bringing garlands and the temple lamps lit; it closes ~20:00.",
+      "Garland and offering stalls outside on Soi Pan; Indian sweets and dosa in the nearby lanes for dinner."
+     ],
+     "hours": "Daily ~06:00-20:00",
+     "cost": "Free",
+     "coords": [
+      13.72419,
+      100.5229
+     ],
+     "from_previous": "Walk 10-15 min west from Mahanakhon along Narathiwat and Silom Road",
+     "optional": false,
+     "image": "images/bkk-mariamman.jpg",
+     "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sri_Maha_Mariamman_Koyil_Bangkok_%28Wat_Khaek_Silom%29_2019_01.jpg",
+     "video": null,
+     "links": [
+      "https://en.wikipedia.org/wiki/Sri_Maha_Mariamman_Temple,_Bangkok"
+     ],
+     "warning": null
+    },
+    {
      "id": "bkk-centralworld",
      "name": "CentralWorld & Ratchaprasong (evening)",
-     "time": "19:30-21:30",
-     "description": "Thailand's largest mall, plus the Erawan Shrine on the corner of Ratchaprasong, where dancers perform for worshippers who've had prayers answered. Over New Year the square in front of CentralWorld keeps its giant countdown tree and light installations. Good for dinner and air-con after the SkyWalk.",
+     "time": "20:00-21:30",
+     "description": "Thailand's largest mall, plus the Erawan Shrine on the corner of Ratchaprasong, where dancers perform for worshippers who've had prayers answered. For the 2026 season the Ratchaprasong area is lit up from 1 Nov to 3 Jan around CentralWorld's giant LED Christmas tree, with scheduled light-and-sound shows and fake snowfall. Good for dinner and air-con.",
      "tips": [
       "Visit the Erawan Shrine (open to ~22:00) on the way from BTS Chit Lom.",
       "Food court on level 7 or Central Food Hall in the basement of Central Chidlom next door."
@@ -760,26 +250,103 @@
       13.74673,
       100.53927
      ],
-     "from_previous": "BTS Chong Nonsi -> Siam, change -> Chit Lom, ~15 min, ~35 THB",
+     "from_previous": "Walk 10 min to BTS Chong Nonsi, then -> Siam, change -> Chit Lom, ~25 min, ~35 THB",
      "optional": true,
      "image": "images/bkk-centralworld.jpg",
      "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Central_World_%28I%29.jpg",
      "video": null,
      "links": [
-      "https://www.centralworld.co.th/"
+      "https://www.centralworld.co.th/",
+      "https://www.timeout.com/bangkok/things-to-do/bangkok-christmas-markets"
      ],
      "warning": null
+    },
+    {
+     "id": "bkk-asiatique",
+     "name": "Asiatique The Riverfront (sunset & evening)",
+     "time": "19:45-22:00",
+     "description": "A riverside night market and mall built in the restored warehouses and dock of the Danish East Asiatic Company (1907). It's touristy, but the riverfront boardwalk at sunset, the 60 m Asiatique Sky ferris wheel and the boat ride there are a relaxed end to a long day. Restaurants line the water, and the Calypso cabaret and Muay Thai shows run in the evenings.",
+     "tips": [
+      "Take the free Asiatique shuttle boat from Sathorn pier (queue near the express-boat piers, ~every 15-30 min from 16:00), ~10 min downriver.",
+      "An alternative to CentralWorld for tonight, or for any evening on 27-30 Dec; it's close to the riverside hotels.",
+      "Eat at the riverside restaurants or go back to Charoen Krung for better street food (e.g. Jok Prince, Michelin Bib)."
+     ],
+     "hours": "Daily ~16:00-24:00",
+     "cost": "Free entry; ferris wheel ~400 THB (~US$12)",
+     "coords": [
+      13.70416,
+      100.50271
+     ],
+     "from_previous": "BTS Chong Nonsi -> Saphan Taksin (2 stops), then the free shuttle boat from Sathorn pier, ~10 min",
+     "optional": true,
+     "image": "images/bkk-asiatique.jpg",
+     "image_credit": "Boonlert, CC0, https://commons.wikimedia.org/wiki/File:Asiatique_The_Riverfront_08.jpg",
+     "video": null,
+     "links": [
+      "https://www.asiatiquethailand.com/en"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-taling-chan",
+     "name": "Taling Chan Floating Market (alternative morning)",
+     "time": "12:00-14:30 (instead of Chatuchak)",
+     "description": "A weekend market where locals eat grilled river prawns and fish on floating pontoons on Khlong Chak Phra, with longtail canal tours leaving from the pier to orchid farms and Wat Champa. Smaller and much more local than Damnoen Saduak.",
+     "tips": [
+      "Only if you'd rather have a quiet, local Sunday than Chatuchak: Sunday 27 Dec is the only weekend day of your Bangkok stay.",
+      "Go before ~15:00 for the stalls; cash only."
+     ],
+     "hours": "Sat-Sun ~08:00-16:00",
+     "cost": "Free; food 50-200 THB; canal tour ~100-150 THB",
+     "coords": [
+      13.7764,
+      100.45657
+     ],
+     "from_previous": "Grab ~30-40 min from DMK or ~25 min from the riverside (~200-300 THB)",
+     "optional": true,
+     "image": "images/bkk-taling-chan.jpg",
+     "image_credit": "Sry85, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Talking_Chan_floating_market_2019-02-23.jpg",
+     "video": null,
+     "links": [
+      "https://en.wikipedia.org/wiki/Taling_Chan_floating_market"
+     ],
+     "warning": "Weekends only - so only on your arrival Sunday, in place of Chatuchak."
+    },
+    {
+     "id": "bkk-lat-mayom",
+     "name": "Khlong Lat Mayom Floating Market (alternative)",
+     "time": "13:00-15:00 (with Taling Chan, instead of Chatuchak)",
+     "description": "A larger, more rural weekend market on Bang Ramat Road, with canal-side stalls of Thai desserts, noodles and fruit, and longtail trips through orchards and stilt-house villages. Popular with Bangkok families, rarely with foreigners.",
+     "tips": [
+      "Combine with Taling Chan (4 km apart) as a canal-market afternoon instead of Chatuchak.",
+      "Longtail tours ~100 THB for an hour through the orchards."
+     ],
+     "hours": "Sat-Sun ~08:00-17:00",
+     "cost": "Free; food 30-150 THB",
+     "coords": [
+      13.76108,
+      100.4157
+     ],
+     "from_previous": "Grab ~10 min from Taling Chan",
+     "optional": true,
+     "image": "images/bkk-lat-mayom.jpg",
+     "image_credit": "Dharmadana, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1_01.jpg",
+     "video": null,
+     "links": [
+      "https://www.timeout.com/bangkok/things-to-do/khlong-lat-mayom-floating-market"
+     ],
+     "warning": "Weekends only - so only on your arrival Sunday."
     }
    ]
   },
   {
-   "id": "BKK4",
-   "date": "2027-01-04",
+   "id": "BKK2",
+   "date": "2026-12-28",
    "title": "Ayutthaya by train and bike",
    "summary": "Take the early train north to Ayutthaya, the Siamese capital from 1351 until the Burmese sacked it in 1767, then cycle between its ruined temples on the river island: the Buddha head in the tree roots at Wat Mahathat, the three royal chedis of Wat Phra Si Sanphet, a quiet park of lesser ruins, and the riverside towers of Wat Chaiwatthanaram as the sun sets behind them.",
    "notes": [
-    "Monday: the historical park temples are open daily, but the Chao Sam Phraya National Museum is closed Mon-Tue - skip it.",
-    "Train out: Rapid 111 departs Krung Thep Aphiwat 07:50, arrives 08:57 (3rd class 20 THB or 2nd-class fan 61 THB, buy at the counter on the day; seats are not guaranteed in 3rd). Faster: Special Express 7 at 07:30, arrives 08:21 (reserved AC seat; short-hop tickets usually go on sale only 1 day before on D-Ticket, so book on Sun 3 Jan or buy at the station). Don't use Hua Lamphong for the morning: its first useful local train is too late (10:15).",
+    "Monday: the historical park temples are open daily, but the Chao Sam Phraya National Museum is closed Mon-Tue - skip it. 28 Dec is a normal working day, so the ruins are quieter than over the New Year holiday (31 Dec-1 Jan).",
+    "Train out: Rapid 111 departs Krung Thep Aphiwat 07:50, arrives 08:57 (3rd class 20 THB or 2nd-class fan 61 THB, buy at the counter on the day; seats are not guaranteed in 3rd). Faster: Special Express 7 at 07:30, arrives 08:21 (reserved AC seat; short-hop tickets usually go on sale only 1 day before on D-Ticket, so book on Sun 27 Dec or buy at the station). Don't use Hua Lamphong for the morning: its first useful local train is too late (10:15). From riverside hotels, allow ~40-50 min to Krung Thep Aphiwat (MRT Blue Line to Bang Sue, or a Grab).",
     "Back: Rapid 102 leaves Ayutthaya 18:59, arrives Krung Thep Aphiwat 20:05 (unreserved 2nd/3rd class at the counter); Special Express 22 at 21:22 -> 22:15 if you stay for the night-lit ruins. Ordinary 210 at 18:21 (to Hua Lamphong) is too early after sunset. Fallback: Grab car ~1,000-1,400 THB (~1 h 15) or minivans to Bangkok from the Naresuan Road stop until ~19:00.",
     "Lopburi add-on (only if you skip Bang Pa-In and are happy with a long day): take Special Express 7 at 07:30 to Lopburi (arrives ~09:00-09:15), see the monkeys at Phra Prang Sam Yot, then ordinary train 202 back at 10:42 -> Ayutthaya 11:55; start the bike loop at 12:15. Trains are often 10-30 min late.",
     "Fees: since mid-2025 foreigners pay 80 THB per major temple, or 300 THB for a pass covering the main seven; buy the pass at your first temple if you'll visit 4+."
@@ -788,7 +355,7 @@
     {
      "id": "bkk-ayutthaya-train",
      "name": "Train to Ayutthaya from Krung Thep Aphiwat",
-     "time": "07:00-08:57",
+     "time": "06:50-08:57",
      "description": "Long-distance and express trains now leave from the vast Krung Thep Aphiwat Central Terminal (Bang Sue), not the old Hua Lamphong station. The 71 km ride north passes rice fields and Don Mueang airport and takes 50-70 minutes. Ayutthaya station is on the east bank of the Pa Sak River, opposite the old city island.",
      "tips": [
       "MRT Blue Line to Bang Sue station connects directly to Krung Thep Aphiwat (~30 min from the Old Town); ticket counters and departure boards are on the ground floor, platforms on level 2.",
@@ -801,7 +368,7 @@
       13.80398,
       100.54186
      ],
-     "from_previous": "MRT Sanam Chai -> Bang Sue, ~30 min, ~42 THB",
+     "from_previous": "MRT Blue Line to Bang Sue (Krung Thep Aphiwat), ~30-45 min from the Old Town or Charoen Krung, ~42 THB",
      "optional": false,
      "image": "images/bkk-ayutthaya-train.jpg",
      "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Krung_Thep_Aphiwat_Central_Terminal_%28I%29.jpg",
@@ -938,7 +505,7 @@
      "description": "Built in 1630 by King Prasat Thong on the west bank of the Chao Phraya, opposite the island, probably on his mother's former home. Its 35 m central prang ringed by eight smaller towers and a gallery of headless Buddhas is a model of Mount Meru in the Khmer style - a foretaste of Angkor. It was abandoned after 1767, restored in the 1980s-90s, and is the classic sunset spot in Ayutthaya, with the sun dropping behind the main prang when you look west from the river side. After dark the ruins are floodlit.",
      "tips": [
       "Cross the river by the road bridge south-west of the island (~2 km from the park, 10 min).",
-      "Sunset 18:01: stand on the east side (river side) looking west for the prang silhouette; the gate staff start clearing visitors around 18:00-18:30, after which you can watch the floodlit ruins from the riverbank.",
+      "Sunset ~17:57: stand on the east side (river side) looking west for the prang silhouette; the gate staff start clearing visitors around 18:00-18:30, after which you can watch the floodlit ruins from the riverbank.",
       "Sunset river cruises (~200-300 THB, 1 h) leave from the pier near the station and circle the island past this temple - an alternative if you're tired of cycling."
      ],
      "hours": "Daily 08:00-18:00 (some sources 18:30); illuminated after dark to ~21:00",
@@ -990,22 +557,22 @@
    ]
   },
   {
-   "id": "BKK5",
-   "date": "2027-01-05",
+   "id": "BKK3",
+   "date": "2026-12-29",
    "title": "Ancient City, Bang Pu gulls, canal boat and old-town temples",
    "summary": "Ride the Skytrain to its far end for the Ancient City, a 100-hectare open-air museum of Thailand's great buildings, and lunch on a pier among thousands of migrating gulls at Bang Pu. Come back into the city on the roaring Khlong Saen Saep commuter boat, then walk the old town's temples - the iron-spired Loha Prasat, Wat Suthat's giant swing and the jewel-box Wat Ratchabophit - before climbing the Golden Mount for sunset.",
    "notes": [
-    "Changed: the old-town temples now come before the Golden Mount (not after it): Wat Suthat's and Wat Ratchabophit's halls close around 17:00-18:00 and Loha Prasat at 17:00, while the Golden Mount stays open to 19:00 with sunset at 18:03.",
-    "Changed: Bang Pu is a lunchtime visit rather than late afternoon. The gulls are there all day in January, but the famous dusk feeding clashes with the planned Golden Mount sunset; if you'd rather see Bang Pu at sunset, skip the Golden Mount.",
+    "Order: the old-town temples come before the Golden Mount: Wat Suthat's and Wat Ratchabophit's halls close around 17:00-18:00 and Loha Prasat at 17:00, while the Golden Mount stays open to 19:00 with sunset at ~17:59.",
+    "Bang Pu is a lunchtime visit rather than late afternoon. The gulls are there all day in late December, but the famous dusk feeding clashes with the planned Golden Mount sunset; if you'd rather see Bang Pu at sunset, skip the Golden Mount.",
     "Nang Loeng market (optional) is a morning-to-early-afternoon market (Mon-Sat ~08:00-14:00), so it can't fit after the canal boat; only swap it in if you cut Bang Pu.",
-    "Wat Ratchabophit holds Queen Sirikit's royal ashes (interred 17 Dec 2026), so expect Thai mourners and possibly restricted areas; dress soberly.",
-    "Sleeper-train option: if you take train 13 (20:05) to Chiang Mai tonight, go from the Golden Mount (~18:30) to your hotel for bags and MRT Sam Yot -> Bang Sue (Krung Thep Aphiwat) by ~19:40. Train 9 (18:40) means cutting the Golden Mount sunset."
+    "Wat Ratchabophit holds Queen Sirikit's royal ashes (interred 17 Dec 2026, under two weeks earlier), so expect Thai mourners and possibly restricted areas; dress soberly.",
+    "From a riverside base: BTS Saphan Taksin -> Siam, change to the Sukhumvit Line to Kheha (~1 h 10, ~70 THB)."
    ],
    "stops": [
     {
      "id": "bkk-ancient-city",
      "name": "Ancient City (Muang Boran)",
-     "time": "09:15-12:00",
+     "time": "09:00-11:45",
      "description": "A private open-air museum shaped like Thailand, created from 1963 by the Bangkok businessman Lek Viriyaphant. Over 116 full-size or scaled replicas and rescued originals are spread over 100 hectares of lakes and gardens: the Ayutthaya Grand Palace's Sanphet Prasat throne hall as it looked before 1767, Khao Phra Viharn on its own hill, a Sukhothai temple, old wooden houses moved from the provinces and a floating market. It's quiet on a weekday, full of craftsmanship, and gives a sense of buildings you can no longer see whole.",
      "tips": [
       "Take a bike (often included or ~50-150 THB) or a golf cart (~350 THB for the first hour, ~150-300 THB per extra hour) - it's too big to walk.",
@@ -1036,7 +603,7 @@
     {
      "id": "bkk-bang-pu",
      "name": "Bang Pu seagulls & pier lunch",
-     "time": "12:15-13:30",
+     "time": "12:00-13:15",
      "description": "Every November to April, thousands of brown-headed gulls migrating from Central Asia and the Himalayan plateau winter on the mangrove coast of the Gulf of Thailand at Bang Pu, a seaside recreation centre run by the Thai army. A 500 m pier runs out over the mudflats to the Sala Sukjai pavilion restaurant, and the gulls wheel around it in clouds when people throw feed. Mangrove boardwalks behind the beach are good for herons and egrets.",
      "tips": [
       "Lunch at Sala Sukjai at the end of the pier (seafood, ~150-400 THB a dish).",
@@ -1062,12 +629,12 @@
       "https://en.wikipedia.org/wiki/Bang_Pu",
       "https://www.thaibirding.com/locations/central/bang_poo.htm"
      ],
-     "warning": "Seagull season Nov-Apr: early January is peak."
+     "warning": "Seagull season Nov-Apr: late December is peak."
     },
     {
      "id": "bkk-saen-saep",
      "name": "Khlong Saen Saep canal express boat (Asok -> Phan Fa Lilat)",
-     "time": "14:45-15:35",
+     "time": "14:30-15:20",
      "description": "Bangkok's busiest canal boat runs along Khlong Saen Saep, a canal dug in 1837-1840 to move troops to Cambodia. Narrow 'express' boats roar between the high-rises, Muslim communities and wooden houses at canal level; passengers raise plastic splash screens and hop on and off at speed at each pier. It's the fastest way from Sukhumvit to the old town and one of the most local rides in the city.",
      "tips": [
       "From the Bang Pu/Kheha side, ride the BTS back to Asok (~55 min), walk 10 min to Asok pier (Tha Asok) beside MRT Phetchaburi, under the bridge.",
@@ -1097,7 +664,7 @@
     {
      "id": "bkk-wat-ratchanatdaram",
      "name": "Wat Ratchanatdaram & Loha Prasat",
-     "time": "15:40-16:20",
+     "time": "15:25-16:05",
      "description": "Built by Rama III in 1846 for his granddaughter, the temple is famous for the Loha Prasat ('metal castle'), the only surviving one of three ever built (the others were in India and Sri Lanka, long gone). Its 37 black-iron spires rise in three tiers above a maze of corridors, representing the 37 virtues leading to enlightenment; a spiral stair leads to a rooftop with views of the Golden Mount and the old town. The surrounding temple is calm and rarely busy.",
      "tips": [
       "Walk straight through the ground-floor corridors to the central spiral stair; the top is the best view of the Golden Mount.",
@@ -1126,7 +693,7 @@
     {
      "id": "bkk-wat-suthat",
      "name": "Wat Suthat & the Giant Swing",
-     "time": "16:30-17:10",
+     "time": "16:15-16:55",
      "description": "One of Bangkok's six first-class royal temples, begun by Rama I in 1807 to house the 8 m bronze Phra Si Sakyamuni Buddha brought from Sukhothai. The huge wihan has some of the city's finest murals, and the cloister holds 156 gilded Buddhas in a calm square. Outside stands the 21 m red Giant Swing (Sao Ching Cha), where until 1935 Brahmin priests swung up to snatch a bag of coins in a harvest ceremony.",
      "tips": [
       "Go inside the main wihan first (it can close around 17:00-18:00), then walk the cloister.",
@@ -1156,7 +723,7 @@
     {
      "id": "bkk-wat-ratchabophit",
      "name": "Wat Ratchabophit & the Phraeng Phuthon quarter",
-     "time": "17:15-17:40",
+     "time": "17:00-17:25",
      "description": "A small royal temple founded by King Chulalongkorn (Rama V) in 1869 that blends Thai and European styles: a circular gallery of glazed Chinese tiles joins the chedi to the ordination hall, whose doors are inlaid with mother-of-pearl and whose interior looks like a Gothic chapel. It is the royal temple of the current dynasty, with a royal cemetery of mini-chedis in the west garden, and since December 2026 it also holds part of Queen Sirikit's royal ashes. Next door, Phraeng Phuthon is a 1900s shophouse quarter with old-school noodle and dessert shops.",
      "tips": [
       "Look at the doors and window panels of the ordination hall (soldiers in European uniforms carved in mother-of-pearl).",
@@ -1181,17 +748,17 @@
      "links": [
       "https://en.wikipedia.org/wiki/Wat_Ratchabophit"
      ],
-     "warning": "Queen Sirikit's royal ashes are due to be interred here after the cremation in mid-December 2026, so access to the hall may be limited."
+     "warning": "Queen Sirikit's royal ashes were interred here on 17 Dec 2026, so access to the hall may be limited and ceremonies may close it at short notice."
     },
     {
      "id": "bkk-golden-mount",
      "name": "Golden Mount (Wat Saket) at sunset",
-     "time": "17:50-18:45",
+     "time": "17:35-18:30",
      "description": "An 80 m artificial hill begun by Rama III as a giant chedi that collapsed into the soft ground; Rama IV and V turned the ruin into a hill and crowned it with a gold chedi holding Buddha relics from India. A spiral path of 344 steps passes waterfalls, bells and graves to a rooftop terrace with a 360-degree view of the old town, the Loha Prasat spires and the distant Sukhumvit towers - with the sun setting over Rattanakosin and Wat Arun's direction.",
      "tips": [
-      "Grab/tuk-tuk 5 min from Wat Ratchabophit (or walk 15 min); start climbing by ~17:50 to be on top for sunset at 18:03.",
+      "Grab/tuk-tuk 5 min from Wat Ratchabophit (or walk 15 min); start climbing by ~17:35 to be on top for sunset at ~17:59.",
       "Ring the bells on the way up for luck; the top terrace faces west for the sunset.",
-      "Stay until the city lights come on (~18:30); last entry about 18:30."
+      "Stay until the city lights come on (~18:20); last entry about 18:30."
      ],
      "hours": "Daily ~07:00-19:00",
      "cost": "100 THB (~US$3)",
@@ -1239,6 +806,510 @@
      "warning": "Closes ~14:00: doesn't fit the default afternoon arrival."
     }
    ]
+  },
+  {
+   "id": "BKK4",
+   "date": "2026-12-30",
+   "title": "Rattanakosin: Grand Palace, National Museum, Wat Pho and Chinatown",
+   "summary": "The big royal day. Be at the Grand Palace for its 08:30 opening, then cross Sanam Luang to Southeast Asia's largest museum in the old Front Palace. After lunch by the river, the Reclining Buddha at Wat Pho in the softer afternoon light, a walk through the flower market to a park built on an abandoned skytrain bridge for sunset, and Chinatown's neon street-food crush to finish.",
+   "notes": [
+    "The National Museum (open Wed-Sun, so closed on your Mon-Tue days) pairs naturally with the Grand Palace across Sanam Luang. 30 Dec is a normal working day; the New Year holiday is 31 Dec-1 Jan, so the palace is less busy today than tomorrow.",
+    "Possible bonus, unconfirmed: after King Rama IX's cremation in 2017 the royal crematorium on Sanam Luang was opened to the public for about two months (2 Nov-31 Dec). If Queen Sirikit's crematorium (cremation 16 Dec 2026) is opened the same way, it stands right between the palace and the National Museum - free, long queues, dress soberly. No dates had been announced as of early December; check Thai news around 20 Dec.",
+    "Plan B if the Grand Palace is closed for a ceremony: Wat Pho first (opens 08:00), then the National Museum, Wat Ratchabophit and Wat Suthat (from BKK3, if you missed them) or Museum Siam, and try the palace again on the morning of 31 Dec.",
+    "If tired: drop Talat Noi and Khao San first; Chinatown is the better evening."
+   ],
+   "stops": [
+    {
+     "id": "bkk-grand-palace",
+     "name": "Grand Palace & Wat Phra Kaew (Temple of the Emerald Buddha)",
+     "time": "08:30-11:00",
+     "description": "The walled royal city founded by King Rama I in 1782, when the capital moved across the river from Thonburi. The first half is Wat Phra Kaew, the kingdom's holiest temple: a gold-mosaic chedi, a model of Angkor Wat, mythical yaksha giants guarding the gates and the small jade Emerald Buddha in its ordination hall, dressed by the King in seasonal robes. The 178 Ramakien murals around the cloister tell the Thai Ramayana. The second half is the palace itself: the Chakri Maha Prasat throne hall (a European building with Thai spired roofs) and the white Dusit Maha Prasat, where the Queen Mother's urn lay in state until December 2026.",
+     "tips": [
+      "Be at the Wiset Chaiyasi gate on Na Phra Lan Road for the 08:30 opening - tour groups peak 10:00-13:00. Buy tickets only at the official counter inside (or online), never from people outside.",
+      "Do Wat Phra Kaew first, clockwise round the cloister murals, then the palace buildings; no photos inside the Emerald Buddha hall.",
+      "Ticket includes the Queen Sirikit Museum of Textiles (worth 20 min if you have time).",
+      "Wear the dress code from the morning: the National Museum and Wat Pho follow, and all three are fine in the same outfit."
+     ],
+     "hours": "Daily 08:30-15:30 ticket sales (grounds to ~16:30); closures for royal ceremonies can be announced at short notice",
+     "cost": "500 THB (~US$15)",
+     "coords": [
+      13.75018,
+      100.49127
+     ],
+     "from_previous": "Chao Phraya Express boat from Sathorn to Tha Chang (~25 min) or Grab ~20 min from the riverside; 5-10 min walk from Old Town hotels",
+     "optional": false,
+     "image": "images/bkk-grand-palace.jpg",
+     "image_credit": "Nawit science, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_Buddha.jpg",
+     "video": {
+      "id": "IA1Fz1GPuNo",
+      "title": "Temple of Emerald Buddha and the Grand Palace | 4K HDR Immersive Bangkok Walking Tour with Captions",
+      "channel": "Wattokun Walks"
+     },
+     "links": [
+      "https://www.royalgrandpalace.th/en/home",
+      "https://en.wikipedia.org/wiki/Grand_Palace"
+     ],
+     "warning": "Strict dress code (no shorts, sleeveless or tight/ripped trousers). In 2026 the palace closed or changed access several times for royal ceremonies (e.g. 13-19 June, 28-31 July); check royalgrandpalace.th or its Facebook page the day before."
+    },
+    {
+     "id": "bkk-national-museum",
+     "name": "National Museum Bangkok",
+     "time": "11:15-13:15",
+     "description": "Southeast Asia's largest museum, set inside the Front Palace (Wang Na) of the deputy kings of early Bangkok. The Gallery of Thai History and the archaeology halls run from Ban Chiang pottery through Dvaravati, Srivijaya and Khmer sculpture to Sukhothai bronzes and Ayutthaya gold - a good look back at Ayutthaya (Monday) and preparation for Angkor later. The original palace buildings hold royal palanquins, theatre masks and the gilded royal funeral chariots; the Buddhaisawan Chapel has some of Bangkok's finest early murals and the revered Phra Buddha Sihing image.",
+     "tips": [
+      "Start in the Siwamokhaphiman Hall (history overview), then the Buddhaisawan Chapel, then the funeral chariot hall.",
+      "Volunteer-led English tours run on some weekday mornings; the free audio/QR labels cover the main halls.",
+      "Over New Year the museum has hosted merit-making at the Buddhaisawan Chapel (28 Dec-8 Jan in past years), so expect Thai visitors there.",
+      "Lunch afterwards at Tha Maharaj pier or the Tha Chang/Tha Phra Chan food lanes by Thammasat University, 5 min away."
+     ],
+     "hours": "Wed-Sun 09:00-16:00 (last ticket ~15:30); closed Mon-Tue",
+     "cost": "200 THB (~US$6)",
+     "coords": [
+      13.75718,
+      100.49237
+     ],
+     "from_previous": "Walk 10-15 min north across Sanam Luang from the palace exit",
+     "optional": false,
+     "image": "images/bkk-national-museum.jpg",
+     "image_credit": "Masgatotkaca, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:National_Museum_Bangkok.JPG",
+     "video": {
+      "id": "cqaeSMeYiUU",
+      "title": "[BANGKOK] Bangkok National Museum \"A Passage To Wisdom Night At Museum 2024\" | Thailand [4K HDR]",
+      "channel": "Walkzilla Journey"
+     },
+     "links": [
+      "https://www.finearts.go.th/main",
+      "https://en.wikipedia.org/wiki/Bangkok_National_Museum"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-phra-sumen",
+     "name": "Phra Sumen Fort & Phra Athit Road",
+     "time": "13:15-13:45 (after the museum) or late evening",
+     "description": "One of the two surviving forts of the 14 that guarded Rama I's city wall (1783), a whitewashed octagonal bastion at the river end of Banglamphu. It sits in little Santi Chai Prakan Park with a riverside promenade, and Phra Athit Road beside it has small bars and live-music spots in old shophouses.",
+     "tips": [
+      "The fort is floodlit at night; the park closes around 22:00, but the riverside walkway and road are open.",
+      "Better in daylight: it's a 10-min walk north from the National Museum along Phra Athit Road, a nice lunch street."
+     ],
+     "hours": "Park ~05:00-22:00",
+     "cost": "Free",
+     "coords": [
+      13.76401,
+      100.49575
+     ],
+     "from_previous": "Walk 10 min north from the National Museum, or 5 min from Khao San",
+     "optional": true,
+     "image": "images/bkk-phra-sumen-fort.jpg",
+     "image_credit": "Supanut Arunoprayote, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Phra_Sumen_Fort_Bangkok_-_Day.jpg",
+     "video": null,
+     "links": [
+      "https://en.wikipedia.org/wiki/Phra_Sumen_Fort"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-wat-pho",
+     "name": "Wat Pho (Temple of the Reclining Buddha)",
+     "time": "14:15-15:45",
+     "description": "Bangkok's oldest and largest temple complex, rebuilt by Rama I and expanded by Rama III as Thailand's first public university, with medical and massage diagrams carved into its walls. The 46 m gold Reclining Buddha, showing the Buddha passing into nirvana, fills its hall, with 108 mother-of-pearl symbols on the soles of its feet. Outside are four great tiled chedis for the first kings, galleries holding hundreds of gilded Buddhas, Chinese stone guardians brought as ship ballast, and quiet courtyards that most visitors skip. It is also the home of traditional Thai massage; the school still runs massage pavilions on site.",
+     "tips": [
+      "Enter by the south gate on Chetuphon Road (quieter) and see the Reclining Buddha first, then wander the back courtyards and the four royal chedis.",
+      "Buy a bowl of 108 coins (~20 THB) to drop in the bronze pots along the hall for good luck - a ritual locals do too, especially in New Year week.",
+      "A 30-60 min Thai massage at the Wat Pho school pavilion (~420-680 THB) is a great reset mid-day; queue early."
+     ],
+     "hours": "Daily 08:00-18:30",
+     "cost": "300 THB (~US$9), includes a bottle of water",
+     "coords": [
+      13.74635,
+      100.49274
+     ],
+     "from_previous": "Walk 15-20 min south down Maharat Road, or Chao Phraya Express Tha Chang -> Tha Tien (5 min)",
+     "optional": false,
+     "image": "images/bkk-wat-pho.jpg",
+     "image_credit": "Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_02.jpg",
+     "video": {
+      "id": "04JsbuXYT4E",
+      "title": "[BANGKOK] Wat Pho \"Temple of the Reclining Buddha Walking Tour\" | Thailand [4K HDR]",
+      "channel": "Walkzilla Journey"
+     },
+     "links": [
+      "https://www.watpho.com/en",
+      "https://en.wikipedia.org/wiki/Wat_Pho"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-pak-khlong-talat",
+     "name": "Pak Khlong Talat flower market",
+     "time": "16:30-17:10",
+     "description": "Bangkok's wholesale flower market, open 24 hours along Chakkraphet Road and the Yodpiman riverside building. Mountains of marigolds, jasmine and roses arrive by truck and are threaded into temple garlands on the spot, and in New Year week the offering stalls are especially busy. It's sensory, unpolished and very local, with vegetable wholesalers mixed in.",
+     "tips": [
+      "Walk the lanes off Chakkraphet Road rather than the tidier Yodpiman mall; watch out for porters with trolleys.",
+      "A bag of jasmine garlands costs 20-50 THB - nice to offer at a shrine.",
+      "Peak trading is after midnight; at dusk you see the garland-makers at work."
+     ],
+     "hours": "24 hours (busiest late evening to dawn)",
+     "cost": "Free",
+     "coords": [
+      13.74171,
+      100.49633
+     ],
+     "from_previous": "Walk 10 min south from Wat Pho down Maharat/Sanam Chai Road",
+     "optional": false,
+     "image": "images/bkk-pak-khlong-talat.jpg",
+     "image_credit": "Deror Avi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bangkok_Pak_Khlong_Talat_P1100391.JPG",
+     "video": null,
+     "links": [
+      "https://en.wikipedia.org/wiki/Pak_Khlong_Talat"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-sky-park",
+     "name": "Chao Phraya Sky Park (sunset)",
+     "time": "17:15-18:15",
+     "description": "A 280 m garden walkway built on the abandoned concrete deck of the Lavalin skytrain, a 1980s rail project that was never finished. It crosses the river beside Memorial Bridge, the first Chao Phraya bridge (1932), and gives a wide, uncrowded view upriver and down: Wat Arun's spire, the Thonburi bank, Chinatown's towers and the glowing ICONSIAM to the south. Sunset is about 18:00 on 30 Dec, and the bridges light up afterwards.",
+     "tips": [
+      "Enter from the Phra Nakhon (east) end by the Phra Pok Klao bridge steps/lift near Pak Khlong Talat.",
+      "Stand at the middle and look north-west for the sun dropping behind Thonburi with the river in front.",
+      "Gates close at 20:00, so don't linger past ~19:30."
+     ],
+     "hours": "Daily ~05:00-20:00",
+     "cost": "Free",
+     "coords": [
+      13.73937,
+      100.49855
+     ],
+     "from_previous": "Walk 5 min from the flower market",
+     "optional": false,
+     "image": "images/bkk-chao-phraya-sky-park.jpg",
+     "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chao_Phraya_Sky_Park_%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%84_%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%A5%E0%B8%AD%E0%B8%A2%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B2_%28October_2021%29_-_img_11.jpg",
+     "video": {
+      "id": "iP_nQ28yLts",
+      "title": "Park in the Sky: Discovering Chao Phraya's Urban Retreat",
+      "channel": "Baldy Brian"
+     },
+     "links": [
+      "https://en.wikipedia.org/wiki/Chao_Phraya_Sky_Park"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-chinatown",
+     "name": "Yaowarat (Chinatown) by night",
+     "time": "18:45-21:00",
+     "description": "Yaowarat Road, laid out in the 1890s, is the spine of one of the world's largest Chinatowns, home to Teochew traders since Rama I moved them here. After dark the road becomes a blaze of vertical neon signs for gold shops and shark-fin restaurants, and the pavements fill with street-food carts: crispy pork, rolled-noodle soup (guay jub), grilled seafood, toast with custard and bird's-nest drinks. Side alleys such as Sampeng Lane and Soi Itsaranuphap hide shrines and wholesale markets. In the run-up to New Year it's extra lively.",
+     "tips": [
+      "Start at the Odeon Gate / Wat Traimit end (the Golden Buddha temple is open until 17:00 if you're early).",
+      "Michelin-listed stalls: Nai Ek Roll Noodles, Guay Jub Ouan Pochana (queue), Jok Prince near Bang Rak if you go south; T&K / Lek & Rut seafood on the Soi Texas corner.",
+      "Most stalls close on Mondays - you're here on a Wednesday, which is fine."
+     ],
+     "hours": "Street food ~17:00-24:00 (most stalls closed Mondays)",
+     "cost": "Food 50-300 THB per dish (~US$1.50-9)",
+     "coords": [
+      13.74056,
+      100.50925
+     ],
+     "from_previous": "Walk 15-20 min east along Chakkraphet/Yaowarat, or MRT Sanam Chai to Wat Mangkon (1 stop, ~5 min)",
+     "optional": false,
+     "image": "images/bkk-chinatown.jpg",
+     "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yaowarat_Road_at_night.jpg",
+     "video": {
+      "id": "5qFNjtO8kzc",
+      "title": "Yaowarat Night Market Bangkok: Chinatown Street Food Walking Tour 4K | Raw Asia Uncut | RAU 021",
+      "channel": "Raw Asia Uncut"
+     },
+     "links": [
+      "https://en.wikipedia.org/wiki/Yaowarat_Road",
+      "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurants"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-talat-noi",
+     "name": "Talat Noi & Song Wat Road",
+     "time": "21:00-22:00",
+     "description": "The riverside edge of Chinatown, settled by Hokkien and Portuguese traders, where old shophouses full of car-part workshops meet street art, cafés and the 200-year-old So Heng Tai courtyard mansion. Song Wat Road, the 19th-century trading street behind the river, has been reborn with galleries, roasteries and spice warehouses. After dark it's quiet and atmospheric rather than busy.",
+     "tips": [
+      "Look for the Rong Kueak shrine and the Holy Rosary Church on the river.",
+      "Song Wat's shops and cafés mostly close by 18:00-19:00; at night just walk the lanes and the riverside.",
+      "From Charoen Krung hotels it's a short walk home afterwards; otherwise it also fits any evening from Saphan Taksin (2 stops by boat)."
+     ],
+     "hours": "Streets always open; shops ~09:00-18:00",
+     "cost": "Free",
+     "coords": [
+      13.7333,
+      100.5129
+     ],
+     "from_previous": "Walk 10-15 min south-west from Yaowarat via Soi Wanit 1 or Song Wat",
+     "optional": true,
+     "image": "images/bkk-talat-noi.jpg",
+     "image_credit": "Phoebus 28, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Talat_Noi_Street_Art.jpg",
+     "video": {
+      "id": "C2KXR1XJ2jY",
+      "title": "Bangkok, THAILAND - Bangkok's Best Kept Secret, Talat Noi & Chinatown 4K Walking Tour",
+      "channel": "Walking Expedition"
+     },
+     "links": [
+      "https://en.wikipedia.org/wiki/Talat_Noi"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-khao-san",
+     "name": "Khao San Road (late)",
+     "time": "21:00-23:00 (instead of Talat Noi)",
+     "description": "The famous backpacker strip: bars blasting music, street tattooists, scorpion-on-a-stick stalls and buckets of cocktails. It's more spectacle than culture, but in New Year week it's a giant street party. Parallel Rambuttri Road and Soi Rambuttri are calmer, with tree-lined bars around Wat Chana Songkhram.",
+     "tips": [
+      "Watch your phone and wallet in the crush.",
+      "For a quieter drink, walk 5 min to Phra Athit Road's bars by the river.",
+      "Taxi or Grab from Chinatown, ~15 min, 80-120 THB."
+     ],
+     "hours": "Bars until ~02:00",
+     "cost": "Drinks 80-200 THB",
+     "coords": [
+      13.75891,
+      100.49727
+     ],
+     "from_previous": "Grab/taxi 15 min from Chinatown (~100 THB)",
+     "optional": true,
+     "image": "images/bkk-khao-san.jpg",
+     "image_credit": "Michal Dokoupil - User: TypeC, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Khaosan_Road_at_night_in_2012.jpg",
+     "video": null,
+     "links": [
+      "https://en.wikipedia.org/wiki/Khaosan_Road"
+     ],
+     "warning": null
+    }
+   ]
+  },
+  {
+   "id": "BKK5",
+   "date": "2026-12-31",
+   "title": "New Year's Eve: Wat Arun, the Thonburi canals and fireworks on the river",
+   "summary": "Watch first light hit Wat Arun from the Tha Tien bank, then cross on the 5-baht ferry as it opens. Late morning brings the gilded royal barges and the Wang Lang market; the afternoon slows down in the Thonburi canals with a puppet show at the Artist's House and the giant glass stupa of Wat Paknam. Rest at the hotel through the late afternoon, then join Bangkok on the river for the countdown and 1,400 m of fireworks at ICONSIAM.",
+   "notes": [
+    "31 Dec is a public holiday in Thailand (1 Jan too): temples are open but busier with Thai families making merit, and roads around ICONSIAM close from the afternoon.",
+    "Pace: a sunrise start and a midnight finish make a 19-hour day, so 16:30-19:30 is a deliberate rest block (until ~18:45 if you add the temple chanting at Wat Yannawa). If you'd rather sleep in, skip the sunrise and arrive at Wat Arun for the 08:00 opening.",
+    "Wat Arun sunrise: the temple faces east, so at sunrise (~06:41) the sun rises behind you on the Tha Tien bank and lights the prang's front gold-pink; the silhouette shot is a sunset view. Wat Arun's grounds open at 08:00, so watch from the east bank, then cross at opening.",
+    "Taling Chan / Lat Mayom floating markets are weekend-only, so they can only fit on your arrival Sunday (see BKK1)."
+   ],
+   "stops": [
+    {
+     "id": "bkk-wat-arun",
+     "name": "Wat Arun (Temple of Dawn) - sunrise from the river, then inside",
+     "time": "06:15-09:00",
+     "description": "The 70-80 m Khmer-style prang of Wat Arun has marked the Thonburi bank since King Taksin made it his royal temple after Ayutthaya fell in 1767; it once housed the Emerald Buddha. Rama II and III raised the central tower and covered it with broken Chinese porcelain that glitters in low sun, forming flowers, demons and Hindu gods. You can climb the steep first terraces for a view over the river to the Grand Palace. Early morning is the only calm time before tour groups arrive.",
+     "tips": [
+      "06:15-07:00: watch from the Tha Tien bank (sunrise ~06:41) - the public riverfront at Tha Tien pier, or the terraces of Sala Rattanakosin, Arun Residence or Riva Arun.",
+      "Breakfast at Tha Tien market (khao tom rice soup, coffee), then take the cross-river ferry (5 THB, frequent from ~06:00) to be at the gate for 08:00.",
+      "Inside, walk round the back of the prang (west side) for the porcelain detail without crowds; the ordination hall has a Buddha image whose base holds Rama II's ashes.",
+      "Skip the costume rental photo shoots that flood the site from 09:00."
+     ],
+     "hours": "Grounds daily 08:00-18:00",
+     "cost": "200 THB (~US$6); ferry 5 THB",
+     "coords": [
+      13.7439,
+      100.48851
+     ],
+     "from_previous": "From Old Town hotels walk to Tha Tien pier; from the riverside, Grab ~15-20 min on empty early roads (~150 THB). Then the cross-river ferry, 3 min",
+     "optional": false,
+     "image": "images/bkk-wat-arun.jpg",
+     "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Phra_Prang_Wat_Arun_during_day.jpg",
+     "video": {
+      "id": "WlhjtWD-hMU",
+      "title": "Walking tour | Wat Arun, Bangkok : Thailand's Temple Of Dawn [4K]",
+      "channel": "TodsaGun All Around"
+     },
+     "links": [
+      "https://en.wikipedia.org/wiki/Wat_Arun"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-royal-barges",
+     "name": "Royal Barges National Museum",
+     "time": "09:30-10:30",
+     "description": "A boat shed on Khlong Bangkok Noi housing eight of the 52 gilded royal barges used in the Royal Barge Procession, which now happens only a few times a reign (most recently in late 2026). The star is Suphannahong, a 46 m barge carved from a single teak trunk with a swan-head prow, rowed by 50 oarsmen. Getting there through a lane of stilt houses beside the canal is part of the charm.",
+     "tips": [
+      "Grab 10 min from Wat Arun; afterwards walk 15 min (or Grab 5 min) to Wang Lang market by Siriraj Hospital for a late breakfast or early lunch.",
+      "Allow 30-45 min; the info boards explain each barge's figurehead (naga, garuda, Hanuman).",
+      "Phone photos may carry a small camera fee."
+     ],
+     "hours": "Daily 09:00-17:00 (closed 1 Jan and Songkran; open on 31 Dec as far as reported)",
+     "cost": "100 THB (~US$3); camera ~100 THB",
+     "coords": [
+      13.762,
+      100.48457
+     ],
+     "from_previous": "Grab 10 min from Wat Arun (~80 THB)",
+     "optional": false,
+     "image": "images/bkk-royal-barges-museum.jpg",
+     "image_credit": "Kathy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Royal_Barges_National_Museum_-_2014-02-25_-_001.jpg",
+     "video": {
+      "id": "nV5TAByKaIU",
+      "title": "[BANGKOK] Royal Barges National Museum \"The Beauty and Majesty of Thailand's Royal Barges\" [4K HDR]",
+      "channel": "Walkzilla Journey"
+     },
+     "links": [
+      "https://en.wikipedia.org/wiki/Royal_Barges_National_Museum"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-bang-luang",
+     "name": "Khlong Bang Luang & the Artist's House (Baan Silapin)",
+     "time": "12:00-14:30",
+     "description": "A 200-year-old wooden canal-side house turned artists' collective, beside the chedi of Wat Kampaeng on Khlong Bang Luang. It hosts small galleries, a café over the water and a free traditional Thai puppet show (hun lakhon lek) by the Kam Nai troupe. The 'floating market' here is now a small walk-through market on the canal walkways rather than boats, but the old community, cats and canal views are peaceful and real.",
+     "tips": [
+      "The puppet show is usually at 14:00 daily except Wednesday (~30 min, free; leave a donation) - Thursday is fine.",
+      "Have lunch on the canal-side deck before the show.",
+      "Longtail boat rides from the canal (~200-500 THB per boat) can take you on to Wat Paknam if you'd rather go by water."
+     ],
+     "hours": "Daily ~09:00-18:00; puppet show ~14:00 (not Wed)",
+     "cost": "Free (donation for the show); drinks 60-120 THB",
+     "coords": [
+      13.7398,
+      100.4718
+     ],
+     "from_previous": "Grab 15-20 min from Wang Lang / the Royal Barges museum (~120 THB)",
+     "optional": false,
+     "image": "images/bkk-bang-luang.jpg",
+     "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Khlong_Bang_Luang_Floating_Market.jpg",
+     "video": {
+      "id": "qFrBH8UbbDI",
+      "title": "[BANGKOK] Klong Bang Luang \"Hidden Gem Community & Artist's House Tour\" | Thailand [4K HDR]",
+      "channel": "Walkzilla Journey"
+     },
+     "links": [
+      "https://www.timeout.com/bangkok/things-to-do/baan-silapin"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-wat-paknam",
+     "name": "Wat Paknam Phasi Charoen (canal-side walk)",
+     "time": "14:45-15:45",
+     "description": "A big working temple on Khlong Bangkok Yai, famous as the birthplace of Dhammakaya meditation. Since 2021 a 69 m gold seated Buddha (Phra Buddha Dhammakaya Thep Mongkhon) towers over the canal, and the white 80 m Maha Ratchamongkhon chedi next to it hides a top-floor hall where an emerald-green glass stupa stands under a ceiling painted with the cosmos. It's one of Bangkok's most photogenic interiors and still not on most itineraries.",
+     "tips": [
+      "Walk the canal path from Bang Luang (~1.5 km, 20 min) or take a Grab (5 min).",
+      "Take the lift in the white chedi to the 5th floor for the glass stupa; shoes off; quiet please - monks meditate here.",
+      "Floors 2-4 hold an eclectic museum of donated objects."
+     ],
+     "hours": "Daily ~08:00-18:00",
+     "cost": "Free",
+     "coords": [
+      13.72167,
+      100.47043
+     ],
+     "from_previous": "Walk 20 min along the canal or Grab 5 min (~60 THB)",
+     "optional": false,
+     "image": "images/bkk-wat-paknam.jpg",
+     "image_credit": "Don Ramey Logan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Big_Buddha_at_Wat_Pak_Nam_Phasi_Charoen_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
+     "video": {
+      "id": "wS-YiX_Uz_I",
+      "title": "Bangkok's Biggest Buddha Statue - Wat Paknam Temple Walk [4K HDR]",
+      "channel": "Walkzilla Journey"
+     },
+     "links": [
+      "https://en.wikipedia.org/wiki/Wat_Paknam_Bhasicharoen"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-saphan-taksin",
+     "name": "BTS across the river to Saphan Taksin",
+     "time": "16:00-16:30",
+     "description": "Ride the Skytrain's Silom Line from the Thonburi side over the Chao Phraya on the Taksin Bridge - a 30-second elevated view up and down the river - to Saphan Taksin station, right above Sathorn pier. The riverside around the pier has the old Assumption Cathedral quarter and the Shangri-La/Mandarin Oriental hotel lawns a short walk north.",
+     "tips": [
+      "Grab from Wat Paknam to BTS Talat Phlu or Wutthakat (~10 min, ~80 THB), then BTS to Saphan Taksin (riverside hotels) or Krung Thon Buri (for the Gold Line to ICONSIAM later).",
+      "Sit/stand on the left (north) side of the train for the view towards the old town.",
+      "BTS needs a Rabbit card or a paper ticket, not contactless cards.",
+      "Then rest: back at the hotel by ~16:30 for a nap, a swim and an early dinner before a late night."
+     ],
+     "hours": "BTS ~06:00-24:00",
+     "cost": "BTS ~30-40 THB (~US$1)",
+     "coords": [
+      13.71878,
+      100.51421
+     ],
+     "from_previous": "Grab 10 min to BTS Talat Phlu or Wutthakat, then BTS 4-5 stops (~10 min)",
+     "optional": false,
+     "image": "images/bkk-saphan-taksin.jpg",
+     "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Chao_Phraya_River_-_Bangkok_-_northwards_-_from_King_Taksin_Bridge_-_2021.jpg",
+     "video": null,
+     "links": [
+      "https://www.bts.co.th/eng/"
+     ],
+     "warning": null
+    },
+    {
+     "id": "bkk-ev-nye-chanting",
+     "name": "New Year's Eve chanting (Suat Mon Kham Pi) at Wat Yannawa",
+     "time": "19:00-20:30",
+     "description": "Thai New Year's Eve has a quiet side: 'Suat Mon Kham Pi', candle-lit chanting that carries people from the old year into the new, held at temples across the country. The easiest one to pair with the fireworks is Wat Yannawa, the riverside temple beside Saphan Taksin whose main hall is built in the shape of a Chinese junk - King Rama III had it made in the 1840s so people would remember the sailing junks as steamships replaced them. In past years it began chanting at 19:00 on 31 Dec and held alms-giving to monks at 07:00 on New Year's morning. Other notable temples did the same last year: Wat Arun from 20:00 around its floodlit prang (with alms-giving to 136 monks around the prang at 07:30 on 1 Jan), Wat Pho from 16:30 to midnight, and Wat Suthat from 19:00 in its great wihan.",
+     "tips": [
+      "Dress as for any temple (shoulders and knees covered), take off your shoes and sit towards the back; visitors are welcome to join in or simply listen, and chanting booklets are often handed out.",
+      "To combine with the fireworks: stay for the first hour, then walk 2 min to Sathorn pier for the ICONSIAM shuttle boat and be at River Park by ~21:00.",
+      "To spend the whole night this way instead: Wat Arun (from ~20:00) is on the same bank ~3 km upriver from ICONSIAM, and the 1,400 m fireworks have been visible for several kilometres along the river - you may catch them from its riverside at midnight, though not guaranteed.",
+      "Programmes for 2026/27 (Buddhist year 2570) are usually posted on each temple's Facebook page and in Thai news lists ('สวดมนต์ข้ามปี 2570') in the last week of December."
+     ],
+     "hours": "31 Dec from ~19:00 (New Year 2025/26 pattern; Wat Arun ~20:00, Wat Pho 16:30-24:00); alms-giving ~07:00-07:30 on 1 Jan",
+     "cost": "Free; small donations welcome",
+     "coords": [
+      13.71735,
+      100.51352
+     ],
+     "from_previous": "Walk from Charoen Krung hotels, or 3 min from BTS Saphan Taksin",
+     "optional": true,
+     "image": "images/bkk-ev-nye-chanting.jpg",
+     "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Junk_at_Wat_Yannawa.jpg",
+     "video": null,
+     "links": [
+      "https://www.thansettakij.com/lifestyle/travel-shopping/646972",
+      "https://www.thansettakij.com/lifestyle/travel-shopping/647925"
+     ],
+     "warning": "Times are from New Year 2025/26; the 2026/27 programmes are not announced yet - check closer to the date."
+    },
+    {
+     "id": "bkk-nye",
+     "name": "New Year's Eve: Amazing Thailand Countdown at ICONSIAM",
+     "time": "19:30-00:45",
+     "description": "Bangkok's biggest New Year celebration. The Amazing Thailand Countdown 2027, staged by the Tourism Authority of Thailand and the ICONSIAM mall at its River Park on the Thonburi bank, is a five-night festival (27-31 Dec) of concerts by Thai and international artists with drone shows over the river. At midnight on 31 Dec it ends with ICONSIAM's eco-friendly fireworks (made with Thai sticky rice) stretching about 1,400 m along the Chao Phraya, visible for several kilometres along both banks, while lit-up dinner cruisers and longtails fill the river below. Last year's edition drew about 1.8 million visitors over its five nights.",
+     "tips": [
+      "Free, in the crowd: ICONSIAM River Park and the riverside walk around it. Be in place by 20:00-21:00; the zones nearest the stage fill first, and some may need passes (check the rules ICONSIAM posts in late December).",
+      "Calmer: a river-view room or rooftop bar on the ICONSIAM stretch (Millennium Hilton next door, or hotels facing it on the Charoen Krung bank) - NYE packages from ~US$100, book now.",
+      "On the water: a New Year's Eve dinner cruise (~US$80-250; book weeks ahead) puts you on the river for the fireworks; check where the boat holds position at midnight.",
+      "Getting there: the Gold Line monorail from BTS Krung Thon Buri (3 stops; expect queues and crowd control), the ICONSIAM shuttle boat from Sathorn pier (BTS Saphan Taksin), or walk from a nearby hotel. Expect road closures on Charoen Nakhon Road from the afternoon.",
+      "Getting home: transport jams for 1-2 hours after midnight. Walk if your hotel is within ~2-3 km, or linger over a late supper; check whether the BTS and MRT announce extended hours for the night, as they have in past years.",
+      "Quiet alternative or warm-up: New Year's Eve chanting at a temple - see the Wat Yannawa stop above (or Wat Arun and Wat Pho for the whole evening).",
+      "Earlier festival nights (27-30 Dec) have concerts and drone shows with far smaller crowds - an easy optional add-on to any evening.",
+      "ICONSIAM livestreams the night on its YouTube, Facebook and TikTok channels if you end up watching from a hotel room."
+     ],
+     "hours": "Festival evenings 27-31 Dec 2026; fireworks at 00:00 on 31 Dec",
+     "cost": "Free outdoor viewing (some zones may need passes); NYE dinner cruises ~US$80-250; rooftop and hotel packages from ~US$100 (~3,500 THB)",
+     "coords": [
+      13.7266,
+      100.5103
+     ],
+     "from_previous": "After a rest at the hotel: Gold Line from BTS Krung Thon Buri, the ICONSIAM shuttle boat from Sathorn pier, or walk",
+     "optional": false,
+     "image": "images/wc-nye-bangkok-river.jpg",
+     "image_credit": "Nik Cyclist from Bangkok, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Bangkok_New_Year_2013_%288333497020%29.jpg",
+     "video": {
+      "id": "SSRBn8ENF3k",
+      "title": "4K HDR | ICONSIAM Bangkok New Year Countdown 2026: Epic Fireworks & Drone Show",
+      "channel": "Dpx Life 4K"
+     },
+     "links": [
+      "https://www.nationthailand.com/thailand/bangkok/40073564",
+      "https://www.pattayamail.com/thailandnews/bangkok-prepares-for-spectacular-five-day-amazing-thailand-countdown-2027-571818",
+      "https://www.pattayamail.com/thailandnews/thailand-prepares-1400-metre-fireworks-spectacle-for-global-new-year-countdown-572139"
+     ],
+     "warning": "The 2027 line-up, viewing zones and transport arrangements are usually published in mid-to-late December; check ICONSIAM's website or Facebook before the 31st. Crowds are huge: keep valuables zipped and agree a meeting point in case phones jam."
+    }
+   ]
   }
  ],
  "extras": [
@@ -1272,7 +1343,7 @@
     "https://en.wikipedia.org/wiki/Tham_Khao_Luang"
    ],
    "warning": null,
-   "what_to_swap": "Replaces all of BKK5 (Tue 5 Jan: Ancient City, Bang Pu and the old-town temples), or BKK3 if you'd give up Chatuchak."
+   "what_to_swap": "Replaces all of BKK3 (Tue 29 Dec: Ancient City, Bang Pu and the old-town temples); the Golden Mount and Wat Ratchabophit could move to the BKK4 afternoon if you skip Talat Noi."
   },
   {
    "id": "bkk-x-kanchanaburi",
@@ -1280,7 +1351,7 @@
    "time": "06:00-20:00 (long full day)",
    "description": "In 1942-43 the Japanese army forced about 60,000 Allied prisoners of war and some 200,000 Asian labourers (romusha) to build a 415 km railway from Thailand to Burma through jungle and rock; around 12,000 POWs and perhaps 90,000 labourers died of disease, starvation and brutality. Kanchanaburi, 130 km west of Bangkok, keeps that memory: the Thailand-Burma Railway Centre (the best museum on the subject) and the immaculate Kanchanaburi War Cemetery (6,982 POW graves) face each other in town; the steel Bridge over the River Kwai (Khwae Yai), bombed in 1945 and repaired, can be walked across between trains. The surviving line still runs 77 km on to Nam Tok, and the highlight is the Wang Pho (Tham Krasae) viaduct, a curved wooden trestle clinging to a cliff above the Khwae Noi river, which the train crosses at walking pace. Further north-west, Hellfire Pass (Konyu cutting) is a rock cutting hacked out by hand in 12 weeks of 18-hour shifts; the Australian-run interpretive centre and 4 km walking trail along the old trackbed are the most moving part of any visit. Erawan National Park's seven-tier turquoise waterfall (65 km away) is the scenic alternative.",
    "tips": [
-    "Option 1 - Sunday (swap with BKK3): SRT weekend excursion train from Hua Lamphong 06:30 -> Nakhon Pathom 07:40 (40-min stop at the giant chedi) -> Kanchanaburi 09:30 -> River Kwai Bridge 09:35 (20-30 min to walk it) -> slow crossing of the Wang Pho viaduct ~10:30 -> Nam Tok Sai Yok Noi 11:30 (waterfall, lunch) -> back 14:25 -> Kanchanaburi 15:53 (1 h for the war cemetery, 7 min walk) -> Hua Lamphong ~19:30 (often 30-60 min late). Return fare ~120-150 THB 3rd class fan, ~240-300 THB 2nd AC; book ahead on D-Ticket or at any station. No Hellfire Pass on this option.",
+    "Option 1 - holiday excursion train (runs Sat, Sun and public holidays, so on these dates Thu 31 Dec, in place of BKK5): SRT excursion train from Hua Lamphong 06:30 -> Nakhon Pathom 07:40 (40-min stop at the giant chedi) -> Kanchanaburi 09:30 -> River Kwai Bridge 09:35 (20-30 min to walk it) -> slow crossing of the Wang Pho viaduct ~10:30 -> Nam Tok Sai Yok Noi 11:30 (waterfall, lunch) -> back 14:25 -> Kanchanaburi 15:53 (1 h for the war cemetery, 7 min walk) -> Hua Lamphong ~19:30 (often 30-60 min late). Return fare ~120-150 THB 3rd class fan, ~240-300 THB 2nd AC; book ahead on D-Ticket or at any station. No Hellfire Pass on this option.",
     "Option 2 - any day, DIY: minivan/bus from Mo Chit 2 or Sai Tai Mai (Southern Bus Terminal) ~2-2.5 h, ~120-150 THB, from ~05:00-06:00 -> Railway Centre (opens 09:00) + War Cemetery -> walk/tuk-tuk to the Bridge -> regular train 257 from River Kwai Bridge station ~10:35-10:45 to Tham Krasae (~1 h, 100 THB flat foreigner fare, buy on the day) -> walk the viaduct and the cave shrine -> train or songthaew back -> last minivans to Bangkok ~19:00-20:00. Sit on the LEFT side going towards Nam Tok for the river and viaduct.",
     "Option 3 - most complete, private car and driver from Bangkok (~3,500-4,500 THB/car, US$100-130): 06:00 leave -> 08:45 Hellfire Pass (2 h incl. the trail and free audio guide) -> 11:00 Tham Krasae (ride one stop on the train while the driver meets you, or just walk the viaduct) -> 13:00 lunch by the river -> 14:00 Bridge -> 15:00 Railway Centre + cemetery -> 19:00 Bangkok. Erawan can replace Hellfire Pass (park 08:00-16:30, 300 THB).",
     "Regular trains from Thonburi station (07:45 -> Kanchanaburi ~10:30 -> Nam Tok ~12:30; back from Nam Tok 13:00 -> Thonburi ~17:40) work but mean ~8 h on hard seats; better to go out by minivan and ride only the scenic Kanchanaburi-Tham Krasae stretch.",
@@ -1306,8 +1377,8 @@
     "https://www.thelongestwayhome.com/travel-guides/thailand/weekend-train-kanchanaburi-bridge-over-river-kwai.html",
     "https://www.tbrconline.com/"
    ],
-   "warning": "Weekend excursion train needs booking (D-Ticket/stations); it runs Sat/Sun/holidays only.",
-   "what_to_swap": "Best on Sun 3 Jan in place of BKK3 (weekend excursion train) - you'd lose Chatuchak, the parks and the Mahanakhon sunset (move Mahanakhon to the BKK2 evening instead of Asiatique). Or on Tue 5 Jan in place of BKK5 using a minivan or driver."
+   "warning": "The excursion train needs booking (D-Ticket/stations) and runs Sat/Sun/holidays only (confirm 31 Dec is on the holiday timetable when booking); on Thu 31 Dec it is back at Hua Lamphong ~19:30 (often 30-60 min late), leaving just enough time for the fireworks.",
+   "what_to_swap": "Best as a minivan/driver day on Tue 29 Dec in place of BKK3 (adds Hellfire Pass). Or the holiday excursion train on Thu 31 Dec in place of the Thonburi canals - you'd lose Wat Arun at sunrise and arrive at the fireworks straight from the station."
   },
   {
    "id": "bkk-x-koh-kret",
@@ -1315,7 +1386,7 @@
    "time": "08:30-14:00 (half day)",
    "description": "A car-free island in a loop of the Chao Phraya at Pak Kret, created in 1722 when a shortcut canal was dug, and settled by Mon people who fled Burma in the 18th century. A 6 km lane circles it past potteries making the island's red terracotta, Mon temples - including Wat Poramai Yikawat with its white leaning chedi on the riverbank - orchards, and stalls selling fried flowers, Mon desserts and khao chae (rice in jasmine water). It's village-quiet on weekdays; at weekends the north-east side becomes a busy food-and-craft market full of Thai day-trippers.",
    "tips": [
-    "Weekday (Tue 5 Jan): peaceful, fewer stalls and some potteries closed - good for cycling. Weekend (Sun 3 Jan): lively market, crowded lanes, more food.",
+    "Weekday (Mon 28-Wed 30 Dec): peaceful, fewer stalls and some potteries closed - good for cycling. Weekend/holiday (Sun 27 or Thu 31 Dec): lively market, crowded lanes, more food.",
     "Rent a bike on the island near the pier (~40-60 THB) and ride the loop anticlockwise; on foot it's 2 h.",
     "Ferry from Wat Sanam Nuea pier, Pak Kret: 2-5 THB, 05:00-21:00, every few minutes."
    ],
@@ -1335,7 +1406,7 @@
     "https://en.wikipedia.org/wiki/Ko_Kret"
    ],
    "warning": null,
-   "what_to_swap": "Replaces the Ancient City + Bang Pu half of BKK5 (weekday: quiet) or Chatuchak on the BKK3 morning (Sunday: market day)."
+   "what_to_swap": "Replaces the Ancient City + Bang Pu half of BKK3 (weekday: quiet), or Chatuchak on the BKK1 arrival afternoon (Sunday: market day; Pak Kret is ~25 min by Grab from Don Mueang)."
   },
   {
    "id": "bkk-x-nakhon-pathom",
@@ -1363,7 +1434,7 @@
     "https://en.wikipedia.org/wiki/Sanam_Chandra_Palace"
    ],
    "warning": null,
-   "what_to_swap": "Replaces the Ancient City + Bang Pu half of BKK5 (back by ~14:30 for the canal boat and temples)."
+   "what_to_swap": "Replaces the Ancient City + Bang Pu half of BKK3 (back by ~14:30 for the canal boat and temples)."
   },
   {
    "id": "bkk-x-lopburi",
@@ -1373,7 +1444,7 @@
    "tips": [
     "Monkey safety: carry no food or drink in sight, no plastic bags (they mean food to a macaque); put sunglasses, hats, earrings, phones and water bottles in a zipped bag; don't stare, bare your teeth, or crouch to their level; never feed or grab one; if one jumps on you, stay calm and walk slowly - it usually jumps off.",
     "Any bite or scratch needs washing for 15 min with soap and a hospital visit the same day for rabies shots (consider pre-exposure rabies vaccination before the trip); the Lopburi hospital is used to this.",
-    "Combo with Ayutthaya (BKK4): Special Express 7 from Krung Thep Aphiwat 07:30 -> Lopburi ~09:00-09:15; Sam Yot + San Phra Kan + Wat Mahathat (all within 5 min of the station) till ~10:30; ordinary train 202 at 10:42 -> Ayutthaya 11:55; then the bike loop. Drop Bang Pa-In and the park if delayed.",
+    "Combo with Ayutthaya (BKK2): Special Express 7 from Krung Thep Aphiwat 07:30 -> Lopburi ~09:00-09:15; Sam Yot + San Phra Kan + Wat Mahathat (all within 5 min of the station) till ~10:30; ordinary train 202 at 10:42 -> Ayutthaya 11:55; then the bike loop. Drop Bang Pa-In and the park if delayed.",
     "As a full day: add Narai's palace museum (closed Mon-Tue), Ban Wichayen and lunch; trains back to Bangkok through the afternoon (~2-3 h, 30-350 THB). Lopburi's sunflower fields (Khao Chin Lae area, ~20 km) bloom Nov-Jan."
    ],
    "hours": "Phra Prang Sam Yot daily ~08:00-18:00; Narai palace museum Wed-Sun 08:30-16:00",
@@ -1397,8 +1468,8 @@
     "https://www.khaosodenglish.com/life/2026/06/30/nearly-100-monkeys-escape-enclosure-in-lopburi-overnight/"
    ],
    "warning": "Monkeys bite: no food, loose items or plastic bags; get rabies shots after any bite or scratch.",
-   "what_to_swap": "Best as a morning add-on to BKK4 (Mon 4 Jan) instead of Bang Pa-In; as a full day it would replace BKK5. Not worth a separate day in addition to Ayutthaya."
+   "what_to_swap": "Best as a morning add-on to BKK2 (Mon 28 Dec) instead of Bang Pa-In - note Narai's palace museum is closed on Mondays. As a full day it would replace BKK3. Not worth a separate day in addition to Ayutthaya."
   }
  ],
- "transport_out": "Bangkok -> Chiang Mai (Wed 6 Jan default, or overnight Tue 5 Jan). FLIGHTS (1 h 10-1 h 20, ~30 flights a day from each airport): from Don Mueang (DMK) Thai AirAsia, Nok Air and Thai Lion Air run departures from ~06:00 to ~21:30, usually ~1,000-2,000 THB (US$30-60) incl. a checked bag if booked now; from Suvarnabhumi (BKK) Thai Airways, Bangkok Airways, Thai AirAsia and Thai Vietjet, ~1,500-3,500 THB (Thai Airways ~2,500-4,700 THB incl. bag; Bangkok Airways includes lounge and bag). Pick DMK for the cheapest fares (from the Old Town: MRT Blue to Bang Sue + SRT Red Line to Don Mueang, ~50 min, ~60 THB; Grab ~35-50 min, ~300-400 THB); pick BKK for full-service. A ~08:00-10:00 departure lands ~09:30-11:30 and gives most of CM1. Check-in closes 45-60 min before departure at DMK. SLEEPER TRAIN (Tue 5 Jan evening, from Krung Thep Aphiwat; book on dticket.railway.co.th, opens 08:30 Thai time, English, takes foreign cards - or via 12Go/Baolau with a fee): Special Express 9 dep 18:40 -> Chiang Mai 07:15 (newest Chinese-built CNR train, best choice; 1st-class 2-berth cabin ~1,450-1,650 THB per berth, ~2,450 THB sole occupancy; 2nd-class AC open berths ~940 upper / ~1,040 lower). Special Express 13 dep 20:05 -> 08:45 (also CNR stock with a restaurant car; 1st ~1,250-1,450, 2nd ~770-840 THB). Express 51 dep 22:30 -> 11:40 (older/ex-Japanese cars, 2nd only ~730-820 THB; arrives too late to help CM1). Lower berths are wider and have the window - book lowers. Bookings for long-distance trains open ~90 days ahead, so 5 Jan has been on sale since early October; the best trains' 1st-class cars (one per train) and lower berths often sell out weeks ahead over New Year, though 5 Jan is after the 25 Dec-3 Jan holiday peak and northbound. BOOK NOW if you want the sleeper; otherwise book the flight now too (fares rise in early January). Trade-off: train 13 at 20:05 keeps the BKK5 Golden Mount sunset (tight but workable) and saves a hotel night; train 9 at 18:40 arrives earlier but costs the BKK5 sunset."
+ "transport_out": "Bangkok -> Chiang Mai, Fri 1 Jan 2027 (New Year's Day, a public holiday). FLIGHTS (1 h 10-1 h 20, ~30 flights a day from each airport): from Don Mueang (DMK) Thai AirAsia, Nok Air and Thai Lion Air; from Suvarnabhumi (BKK) Thai Airways, Bangkok Airways, Thai AirAsia and Thai Vietjet. After a late night at the fireworks, pick a late-morning departure (~10:30-12:30): it lands ~11:45-13:45 and still gives an afternoon in Chiang Mai. New Year is peak travel for Thais, so fares are well above the usual ~1,000-3,500 THB (US$30-100) and rise further close to the date - BOOK NOW. Getting to the airport on New Year's morning: roads are usually quiet; from the riverside a taxi/Grab to DMK takes ~35-50 min (~300-400 THB) and to BKK ~35-45 min (~400-500 THB with tolls); book the car the night before, as surge pricing is likely. Check-in closes 45-60 min before departure. If you're up early, New Year's morning alms-giving is a calm first hour of 2027: in past years Wat Yannawa (by Saphan Taksin) held it at 07:00 and Wat Arun at 07:30 with 136 monks around the prang - check the 2027 times closer to the date. SLEEPER TRAIN: not an option on these dates - the useful overnight trains leave on the evening of 31 Dec (Special Express 9 at 18:40, 13 at 20:05), which would mean missing New Year's Eve, and daytime trains take 11+ hours."
 }

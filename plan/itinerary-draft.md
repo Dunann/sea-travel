@@ -1,5 +1,7 @@
 # Itinerary draft v1 (synthesized from the traveler's plan + ratings)
 
+> Superseded dates (3 Dec 2026): the trip is now KL 24–26 Dec · Bangkok 27–31 Dec (NYE at ICONSIAM) · Chiang Mai 1–4 Jan · Siem Reap 5–8 Jan · Paro 9 Jan. Days were re-ordered and re-dated in research/details-<city>.json, which is now the source of truth. This file is kept because scripts/build_site.py reads the "(planned" markers from it.
+
 Assumed dates (16 nights): Tue 29 Dec 2026 → Thu 14 Jan 2027.
 - KL: nights of 29, 30, 31 Dec (New Year's Eve in KL — rated 9/10)
 - Bangkok: arrive Fri 1 Jan (flight from KL, mid-morning), nights 1–5 Jan
@@ -41,6 +43,7 @@ Optional: kl-titiwangsa — Titiwangsa Lake Gardens (planned)
 4. kl-forest-eco-park — KL Forest Eco Park canopy walk (Bukit Nanas) [8]
 5. kl-tower — KL Tower (planned) (same hill as the eco park)
 6. kl-nye — New Year's Eve fireworks (KLCC / Merdeka 118 / Dataran Merdeka) [9] — best viewing strategy, rooftop-pool hotel option (planned: rooftop infinity pool at night)
+7. kl-rooftop-pool — rooftop infinity pool at night, Sat 26 Dec (planned)
 Optional: kl-frim — FRIM canopy skywalk (planned; check Selangor forest closure 16 Nov–31 Jan), kl-pulau-ketam [6]
 
 Fri 1 Jan: flight KUL → BKK, mid-morning.

@@ -1,6 +1,6 @@
 {
  "city": "Siem Reap",
- "intro": "Siem Reap is a relaxed riverside town that exists, these days, as the gateway to Angkor: the remains of the Khmer Empire's capital, spread over some 400 km² of forest and rice fields just to the north. This leg is about seeing the great temples at the quietest times — a walk-in sunrise at Angkor Wat, forest paths between Ta Keo, Ta Prohm and Banteay Kdei, and a long e-bike loop around Angkor Thom and the Grand Circuit. One day off the temples shows the countryside and the stilt-house fishing towns of the Tonle Sap lake. January is the dry, cool peak season, so the plan aims to stay one step ahead of the crowds.",
+ "intro": "Siem Reap is a relaxed riverside town that exists, these days, as the gateway to Angkor: the remains of the Khmer Empire's capital, spread over some 400 km² of forest and rice fields just to the north. This leg is about seeing the great temples at the quietest times — a walk-in sunrise at Angkor Wat, forest paths between Ta Keo, Ta Prohm and Banteay Kdei, and a long e-bike loop around Angkor Thom and the Grand Circuit. A last day off the temples shows the countryside and the stilt-house fishing towns of the Tonle Sap lake. You arrive from Chiang Mai around midday on Tue 5 Jan and leave on Sat 9 Jan for Bhutan (Siem Reap → Bangkok → Paro, booked by your Bhutan operator). In the 15-night version you leave on Fri 8 Jan and drop the off-temple day (SR4); both temple days stay. January is the dry, cool peak season, so the plan aims to stay one step ahead of the crowds.",
  "stay": [
   {
    "area": "Old Market / riverside / Wat Bo",
@@ -29,27 +29,28 @@
    ]
   }
  ],
- "arrival": "Fly in to Siem Reap Angkor International Airport (SAI), 47 km east of town (there is no direct Chiang Mai flight; connect in Bangkok — BKK with Bangkok Airways/Thai/Cambodia Airways or DMK with Thai AirAsia — and the Thai–Cambodian land border is closed). Before flying: complete Cambodia's free e-Arrival card (arrival.gov.kh, within 7 days before arrival) and ideally the e-Visa (evisa.gov.kh, US$30 + fee); visa on arrival is also available (US$30 cash, photo). Into town: airport shuttle bus about US$8 (60–70 min, ends at CDF Duty Free near Wat Bo; buy at the desk in arrivals), fixed-price taxi about US$25–35 per car (50–60 min), or a hotel pickup US$25–35. Tuk-tuks from the airport take ~90 min (about US$15) and are dusty. ATMs at the airport dispense US dollars.",
+ "arrival": "Tue 5 Jan: fly from Chiang Mai to Siem Reap Angkor International Airport (SAI), 47 km east of town. There is no direct flight, so you connect in Bangkok (the Thai–Cambodian land border is closed). Default: Thai Airways TG 101 CNX 08:05 → BKK 09:30, then Bangkok Airways PG 905 BKK 10:55 → SAI 12:15, booked as one ticket (about 85 min to connect, bags checked through). Cheaper and slightly earlier: Thai AirAsia FD 610 from Don Mueang (~09:55 → ~11:00) after an early Chiang Mai → Don Mueang flight. Later connections landing about 16:55 (via Don Mueang) or 18:45 (via Suvarnabhumi) are the fallback; see the SR1 notes. Before flying: complete Cambodia's free e-Arrival card (arrival.gov.kh, within 7 days before arrival) and ideally the e-Visa (evisa.gov.kh, US$30 + fee); visa on arrival is also available (US$30 cash, photo). Into town: airport shuttle bus about US$8 (60–70 min, ends at CDF Duty Free near Wat Bo; buy at the desk in arrivals), fixed-price taxi about US$25–35 per car (50–60 min), or a hotel pickup US$25–35. Tuk-tuks from the airport take ~90 min (about US$15) and are dusty. ATMs at the airport dispense US dollars.",
  "getting_around": "Grab and PassApp work well in town: tuk-tuk (remork) rides cost about US$1–3; choose the larger remork option for luggage. Tuk-tuk day hire: small circuit about US$15–20, Grand Circuit US$20–25, add US$5 for a sunrise start; agree the route and price the evening before. Car with driver to Kompong Khleang about US$35–60. Bicycles rent for about US$3–6 a day and e-bikes for about US$10–15 a day (24 h) from shops around Sivatha Blvd and the Old Market; there is also a 23 km APSARA cycle path through the park (old Charles de Gaulle checkpoint → Prasat Kravan → Banteay Kdei → Ta Keo, and Srah Srang → Pre Rup → Angkor Thom). US dollars are the main currency for anything over a dollar; change comes in riel (about 4,000 riel = US$1).",
- "weather": "January is the heart of the dry season: almost no rain, low humidity by Cambodian standards, cool mornings around 20–22°C and afternoons of 30–32°C. Roads and temple paths are dusty. Sunrise is about 06:31 and sunset about 17:55 (first light from about 06:05; dark by about 18:20). Bring sunscreen, a hat and 2–3 litres of water on temple days.",
+ "weather": "Early January is the heart of the dry season: almost no rain, low humidity by Cambodian standards, cool mornings around 20–22°C and afternoons of 30–32°C. Roads and temple paths are dusty. Sunrise is about 06:29 and sunset about 17:52 (5–9 Jan; first light from about 06:05, dark by about 18:15). Bring sunscreen, a hat and 2–3 litres of water on temple days.",
  "etiquette": "Temples: cover shoulders and knees (enforced at Angkor Wat's Bakan, Baphuon's upper level and Phnom Bakheng; no short shorts or vest tops), remove hats in sanctuaries, do not touch or sit on carvings, and do not climb roped-off areas. Monks: women should not touch a monk or hand things directly to one. Drones need a permit. Scams: only buy Angkor passes from the official office, kiosks, app or angkorenterprise.gov.kh; ignore 'free' blessings with red string that end in a donation demand; avoid buying milk powder for begging mothers (it is resold); agree tuk-tuk prices in advance; children selling at temples are often kept out of school, so do not buy from them. Money: US dollars in small, clean, untorn notes; cards work in hotels, better restaurants and the ticket centre, but bring cash for tuk-tuks, boats, markets and the quad ride.",
  "days": [
   {
    "id": "SR1",
-   "date": "2027-01-10",
-   "title": "Arrival evening: Old Market and the river",
-   "summary": "You land in the late afternoon or evening after connecting in Bangkok, ride about an hour into town, and settle in. Keep it easy: a walk through the Old Market and along the river, dinner, and an early night before the 04:10 start for Angkor Wat sunrise.",
+   "date": "2027-01-05",
+   "title": "Midday arrival: museum, first sunset at Pre Rup, Old Market",
+   "summary": "Land from Chiang Mai via Bangkok at about 12:15 and be in town by about 13:30. Spend the afternoon in the Angkor National Museum to get the story before the temples, buy your pass at the ticket centre after 16:45 (which lets you in free this evening), watch your first Angkor sunset from Pre Rup, then have dinner around the Old Market and an early night before the 04:10 start for Angkor Wat sunrise.",
    "notes": [
-    "Changed: the Chiang Mai → Siem Reap connections land at 16:55 (AirAsia via Don Mueang) or 18:45 (Bangkok Airways via Suvarnabhumi), so there is no time for the ticket counter or a sunset in the park today. Buy the pass online instead, and the balloon moves to an optional sunrise ride on SR4.",
-    "Alternative: an early flight (CNX 06:30–08:30, then FD 610 DMK 10:00 → SAI 11:05) gets you here by noon with time for the pass counter and sunset, but skips the Coconut Market and Changthong on Sunday morning.",
-    "Angkor pass plan: buy a 3-day pass with Mon 11 Jan as the start date. Holding a ticket dated for tomorrow lets you enter from 16:45 today for sunset, and this evening does not count as a pass day.",
-    "Use the 3 pass days on Mon 11 (SR2), Wed 13 (SR4) and either Thu 14 (sunrise before the airport, if your flight leaves after about 12:00) or Tue 12 (only if you swap Kompong Khleang for Phnom Krom sunset, which needs the pass). Kompong Khleang, the museum and the balloon do not need the pass."
+    "Flights: TG 101 CNX 08:05 → BKK 09:30, then PG 905 BKK 10:55 → SAI 12:15 on one ticket (or Thai AirAsia FD 610 from Don Mueang, landing ~11:00). The airport shuttle at 12:30, a taxi or a hotel pickup gets you to town by about 13:30.",
+    "Evening fallback (landing ~16:55 or 18:45): buy the pass online before you fly, skip the museum and Pre Rup, and just walk the Old Market and have dinner. The museum then fits SR4's late morning, or in the 15-night version the SR2 afternoon in place of the optional temples.",
+    "Angkor pass plan: buy the 3-day pass (US$62) at the ticket centre after 16:45, dated to start Wed 6 Jan; tonight's sunset entry is then free and does not use a pass day. Pass days: Wed 6 (SR2), Thu 7 (SR3), and a third for the optional Srah Srang sunrise on Fri 8 (SR4) or Phnom Krom. Kompong Khleang, the museum and the balloon do not need the pass.",
+    "15-night version: the temple days are still SR2 and SR3. The 3-day pass (US$62) is still cheaper than two 1-day passes (US$74), even if the third day goes unused.",
+    "Alternative sunset: the Angkor Balloon (sunset slot, if it is flying) instead of Pre Rup; it is 4 km from the ticket centre."
    ],
    "stops": [
     {
      "id": "sr-arrive",
      "name": "Arrive at Siem Reap Angkor International Airport (SAI)",
-     "time": "~17:00–19:00 (depends on your flight)",
+     "time": "~12:15 landing · in town ~13:30",
      "description": "Siem Reap's new airport (SAI) opened in October 2023, about 47 km east of town, replacing the old airport next to the temples. It is a large, quiet terminal with ATMs (USD), SIM card counters and a fixed-price taxi desk in arrivals. Cambodia issues visas on arrival (US$30, cash, passport photo) or you can get an e-Visa in advance. The road into town runs through flat rice country and takes 50–60 minutes.",
      "tips": [
       "Get an e-Visa (evisa.gov.kh) before you fly to skip the visa-on-arrival queue.",
@@ -63,7 +64,7 @@
       13.36783,
       104.21551
      ],
-     "from_previous": "Flight from Chiang Mai via Bangkok (BKK with Bangkok Airways/Thai, or DMK with Thai AirAsia); about 4–7 h door to door including the connection",
+     "from_previous": "Flights from Chiang Mai via Bangkok on Tue 5 Jan: TG 101 CNX 08:05 → BKK 09:30, then PG 905 BKK 10:55 → SAI 12:15 (one ticket); about 6 h door to door",
      "optional": false,
      "image": null,
      "image_credit": null,
@@ -79,13 +80,44 @@
      "warning": "No direct Chiang Mai–Siem Reap flight; you connect in Bangkok. The Thailand–Cambodia land border is closed."
     },
     {
+     "id": "sr-museum",
+     "name": "Angkor National Museum",
+     "time": "14:00–16:15",
+     "description": "Opened in 2007 on the road to the temples, the museum explains the Khmer Empire and how Angkor was built, using statues and carvings brought in from the temples for safekeeping. Highlights are the Hall of a Thousand Buddhas, with rows of small Buddha images from different periods, and galleries on the kings Jayavarman VII and Suryavarman II, on religion, and on Angkor Wat. Short films and clear English labels make it a good place to get the story before you see the temples over the next two days. It is cool and quiet, ideal for the hot early afternoon.",
+     "tips": [
+      "Start with the short introductory film; it sets out the whole timeline.",
+      "The audio guide is worth renting if you like detail (extra cost at the desk).",
+      "Photography is not allowed in most galleries.",
+      "Late lunch: the museum café, or the restaurants on Charles de Gaulle Blvd and Sivatha Blvd nearby."
+     ],
+     "hours": "Daily 08:30–18:00 (some listings say 18:30 from October to March)",
+     "cost": "US$12 (≈ 48,000 riel); under-12s free",
+     "coords": [
+      13.36643,
+      103.85953
+     ],
+     "from_previous": "From your hotel: tuk-tuk 5 min (2 km, about US$1.50–2), or walk 25 min from the Old Market",
+     "optional": false,
+     "image": "images/sr-museum.jpg",
+     "image_credit": "Supanut Arun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Angkor_National_Museum_%28I%29.jpg",
+     "video": {
+      "id": "Ho4Tk2OUZ-0",
+      "title": "Angkor National Museum Siem Reap Cambodia",
+      "channel": "What A World"
+     },
+     "links": [
+      "https://www.angkornationalmuseum.com/"
+     ],
+     "warning": null
+    },
+    {
      "id": "sr-pass",
      "name": "Buy the 3-day Angkor pass (Angkor Ticket Centre, Road 60)",
-     "time": "Before you fly (online)",
+     "time": "16:45–17:00",
      "description": "All of the Angkor Archaeological Park, plus Roluos, Banteay Srei, Beng Mealea and Phnom Krom, is covered by one pass sold by Angkor Enterprise. The 3-day pass (US$62) covers any 3 days within its validity window (7 days according to the 2026 ticket card; older guides say 10), so the days do not need to be consecutive. Multi-day passes carry your photo, taken by webcam at the counter or uploaded when you buy online. The counters are a large hall on Road 60, about 4 km north-east of the Old Market, on the way to the temples.",
      "tips": [
-      "After 16:45 you can buy a pass dated for tomorrow and enter the park this evening for sunset for free; the evening does not use a pass day.",
-      "Buying online (angkorenterprise.gov.kh or the Angkor Pass app) is the official alternative: pick Mon 11 Jan as the start date, upload a plain-background photo without glasses, and the QR code arrives by email.",
+      "After 16:45 you can buy a pass dated for tomorrow and enter the park this evening for sunset for free; the evening does not use a pass day (official Angkor Enterprise FAQ).",
+      "Buying online (angkorenterprise.gov.kh or the Angkor Pass app) is the official alternative, and the one to use with the evening fallback flights: pick Wed 6 Jan as the start date, upload a plain-background photo without glasses, and the QR code arrives by email.",
       "Only angkorenterprise.gov.kh, the app, the kiosks and the Road 60 office sell valid tickets. Do not buy from resellers.",
       "Keep the pass on you all day: it is scanned at the road checkpoints and at most temples."
      ],
@@ -95,7 +127,7 @@
       13.37682,
       103.8805
      ],
-     "from_previous": "From the Old Market: tuk-tuk 10–15 min (about US$2–3 by Grab/PassApp), or walk 4.8 km (65 min)",
+     "from_previous": "From the museum: tuk-tuk about 10 min (3–4 km, about US$2–3)",
      "optional": false,
      "image": null,
      "image_credit": null,
@@ -105,15 +137,45 @@
       "https://adventurescambodia.com/blog/angkor-wat-tickets/",
       "https://helloangkor.com/angkor-ticket-prices/"
      ],
-     "warning": "With the default Chiang Mai flights you land at 16:55 or 18:45, after the 17:30 counter closing. Buy the 3-day pass online at angkorenterprise.gov.kh before 10 Jan (photo upload needed), dated to start Mon 11 Jan."
+     "warning": "Arrive after 16:45 and before the counter closes at 17:30, so the pass is dated Wed 6 Jan and tonight's sunset is free. With the evening fallback flights, buy online before Tue 5 Jan instead (photo upload needed)."
+    },
+    {
+     "id": "sr-pre-rup",
+     "name": "Pre Rup at sunset",
+     "time": "17:20–18:15",
+     "description": "Pre Rup was built in 961 AD by King Rajendravarman as his state temple, a pyramid of laterite and red brick with five towers on top. The name means 'turning the body', from a later belief that cremations took place here. At sunset the brick glows deep orange and you look west over rice fields and palm trees towards the forest, without the crowds of Phnom Bakheng. It makes a calm first look at Angkor.",
+     "tips": [
+      "Climb to the top level by 17:30 to get a good spot on the west side; the sun sets at about 17:51.",
+      "Stairs are steep and narrow; bring a phone light for the way down after sunset.",
+      "Ask your tuk-tuk to wait at the east entrance car park, then ride 14 km (25 min) back to town."
+     ],
+     "hours": "05:00–19:00 (sunset site)",
+     "cost": "Angkor pass (3-day pass, US$62)",
+     "coords": [
+      13.43498,
+      103.92062
+     ],
+     "from_previous": "Tuk-tuk from the ticket centre: about 12 km, 25–30 min (agree the ride out, waiting and the return to town, about US$12–15)",
+     "optional": false,
+     "image": "images/sr-pre-rup.jpg",
+     "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Angkor_SiemReap_Cambodia_Pre_Rup-02.jpg",
+     "video": {
+      "id": "XgiWyIgJgRI",
+      "title": "AMAZING SUNSET VIEWS at Angkor Wat | Pre Rup Temple",
+      "channel": "Kara and Nate"
+     },
+     "links": [
+      "https://en.wikipedia.org/wiki/Pre_Rup"
+     ],
+     "warning": null
     },
     {
      "id": "sr-old-market",
      "name": "Old Market (Psar Chas), riverside and dinner",
-     "time": "18:30–21:00",
+     "time": "18:45–21:00",
      "description": "Psar Chas is the town's original covered market, built in the French colonial period near the Siem Reap river. By day it sells everything from dried fish and spices to silk scarves, silver and carvings; in the evening the food stalls and the streets around it fill up. Pub Street, The Lane and Alley West are a block away, with restaurants and bars, and the river path with its lit footbridges is a calm place to walk after dinner. It is a good first-night introduction to Siem Reap's easy-going pace.",
      "tips": [
-      "The inner market winds down around 18:00–19:00; come back by day (e.g. SR3) if you want to shop properly.",
+      "The inner market winds down around 18:00–19:00; come back by day (e.g. SR4) if you want to shop properly.",
       "For Khmer food try fish amok, lok lak and num banh chok (rice noodles with green fish curry); Malis, Mahob and Chanrey Tree are well-known Khmer restaurants a short walk away.",
       "Bargain at stalls (start around half the asking price, and smile).",
       "Pub Street gets loud after 21:00; the riverside and Kandal Village (one block east) are quieter."
@@ -124,7 +186,7 @@
       13.35387,
       103.85518
      ],
-     "from_previous": "From the balloon: tuk-tuk 15–20 min (7 km), about US$4–5",
+     "from_previous": "Tuk-tuk from Pre Rup: 14 km, about 25 min",
      "optional": false,
      "image": "images/sr-old-market.jpg",
      "image_credit": "Hzh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_view_of_the_Old_Market_in_Siem_Reap.JPG",
@@ -142,15 +204,15 @@
   },
   {
    "id": "SR2",
-   "date": "2027-01-11",
+   "date": "2027-01-06",
    "title": "Angkor Wat sunrise on foot, then east through the forest temples",
-   "summary": "An early, long and memorable day. Walk out of town in the dark to Angkor Wat (about 7.5 km), watch the towers appear against the dawn sky, then explore the temple while most sunrise visitors leave for breakfast. Leave by the quiet east gate and walk through the forest to Ta Keo, Ta Prohm and Banteay Kdei, then lunch at Srah Srang. In the afternoon take a tuk-tuk for East Mebon and Pre Rup, and finish with sunset from Pre Rup.",
+   "summary": "An early, long and memorable day. Walk out of town in the dark to Angkor Wat (about 7.5 km), watch the towers appear against the dawn sky, then explore the temple while most sunrise visitors leave for breakfast. Leave by the quiet east gate and walk through the forest to Ta Keo, Ta Prohm and Banteay Kdei, then lunch at Srah Srang. If you still have energy, take a tuk-tuk to East Mebon and Banteay Samre; otherwise head back to town to rest before tomorrow's long ride.",
    "notes": [
     "Changed: reordered to Angkor Wat → Ta Keo → Ta Prohm → Banteay Kdei/Srah Srang, because on foot this is a continuous line (Ta Keo is next to Ta Prohm's north gate, and Banteay Kdei is 600 m from Ta Prohm's east gate). The draft order would add about 3 km of backtracking.",
-    "Walking total to Srah Srang is about 20 km including walking inside the temples. Pre Rup, East Mebon and Banteay Samre are best by tuk-tuk (Pre Rup is 14 km from town). Arrange a pickup at Srah Srang the evening before, or use Grab/PassApp, which work on the main park roads.",
-    "Pass day 1 of 3. Sunrise 06:31, first colour from about 05:50; sunset 17:55.",
-    "Bakan (Angkor Wat's top level) is open today: it closes only on Buddhist holy days and on the afternoons of the 14th and 28th of each month. 11 Jan is not a holy day (new moon ~8 Jan, first-quarter holy day ~15 Jan).",
-    "If tired, cut in this order: Banteay Samre, East Mebon, then go back to town after Srah Srang lunch and skip the Pre Rup sunset."
+    "Walking total to Srah Srang is about 20 km including walking inside the temples. East Mebon and Banteay Samre are best by tuk-tuk. Arrange a pickup at Srah Srang the evening before, or use Grab/PassApp, which work on the main park roads.",
+    "Pass day 1 of 3. Sunrise 06:29, first colour from about 05:50; sunset 17:52.",
+    "Bakan (Angkor Wat's top level) should be open today: it closes on Buddhist holy days and on the afternoons of the 14th and 28th of each month. Wed 6 Jan is not a holy day (the new-moon holy day falls on about 7–8 Jan).",
+    "Both afternoon temples are optional: after a 04:10 start, going back to town after the Srah Srang lunch is a fine choice."
    ],
    "stops": [
     {
@@ -160,11 +222,11 @@
      "description": "Angkor Wat was built in the early 12th century by King Suryavarman II as a temple to Vishnu and probably his own tomb, and it is still the largest religious monument in the world. It faces west across a 190 m-wide moat; the classic sunrise view is from the two reflection pools inside the outer wall, with the five lotus-bud towers outlined against the sky. After sunrise, walk the first-floor galleries, which hold about 800 m of bas-reliefs (the Churning of the Ocean of Milk on the east side of the south gallery is the most famous), then climb to Bakan, the steep top level, for views over the forest. It is still an active Buddhist site, with monks and offerings in the cross-shaped Preah Poan galleries.",
      "tips": [
       "Walking out: from the Old Market follow Charles de Gaulle Blvd north past the Angkor National Museum to the checkpoint at the moat's south-west corner, then along the moat to the west causeway: 7.5 km, about 1 h 35. Leave by 04:10. Wear a headlamp or reflective layer; the road has a wide shoulder but tuk-tuks speed past in the dark. If you stay north of town (near Raffles/Charles de Gaulle) it is 5–6 km.",
-      "In mid-January the sun rises well to the right (south) of the towers. Stand at the western edge of the left (north) pool for the classic towers-and-reflection shot; the right (south) pool has a similar view with fewer people.",
+      "In early January the sun rises well to the right (south) of the towers. Stand at the western edge of the left (north) pool for the classic towers-and-reflection shot; the right (south) pool has a similar view with fewer people.",
       "Do not leave at 06:40 with the crowds: the galleries are almost empty from 07:00 to 08:30. Bakan opens around 07:40; shoulders and knees must be covered.",
       "Breakfast: stalls opposite the west entrance and on the north side of the temple serve noodles, coffee and fruit (US$3–5)."
      ],
-     "hours": "Angkor Wat 05:00–18:00; Bakan (top level) ~07:40–17:00, open on Mon 11 Jan",
+     "hours": "Angkor Wat 05:00–18:00; Bakan (top level) ~07:40–17:00, expected open on Wed 6 Jan",
      "cost": "Angkor pass (3-day pass, US$62)",
      "coords": [
       13.41251,
@@ -253,7 +315,7 @@
      "tips": [
       "Walk through Banteay Kdei from west to east and come out directly at Srah Srang.",
       "Lunch at the restaurants across the road from Srah Srang (rice and noodle dishes US$4–6); confirm prices before ordering.",
-      "Srah Srang is also a peaceful sunrise spot (open from 05:00) — an option for the last morning on Thu 14."
+      "Srah Srang is also a peaceful sunrise spot (open from 05:00): the optional start of SR4 uses your third pass day there."
      ],
      "hours": "Banteay Kdei 06:00–18:30; Srah Srang 05:00–19:00",
      "cost": "Angkor pass (3-day pass, US$62)",
@@ -333,190 +395,24 @@
       "https://en.wikipedia.org/wiki/Banteay_Samr%C3%A9"
      ],
      "warning": null
-    },
-    {
-     "id": "sr-pre-rup",
-     "name": "Pre Rup at sunset",
-     "time": "17:05–18:15",
-     "description": "Pre Rup was built in 961 AD by King Rajendravarman as his state temple, a pyramid of laterite and red brick with five towers on top. The name means 'turning the body', from a later belief that cremations took place here. At sunset the brick glows deep orange and you look west over rice fields and palm trees towards the forest, without the crowds of Phnom Bakheng. It is one of the best places for a quiet end to a long temple day.",
-     "tips": [
-      "Climb to the top level by 17:20 to get a good spot on the west side; the sun sets at about 17:55.",
-      "Stairs are steep and narrow; bring a phone light for the way down after sunset.",
-      "Ask your tuk-tuk to wait at the east entrance car park, then ride 14 km (25 min) back to town."
-     ],
-     "hours": "05:00–19:00 (sunset site)",
-     "cost": "Angkor pass (3-day pass, US$62)",
-     "coords": [
-      13.43498,
-      103.92062
-     ],
-     "from_previous": "Tuk-tuk from Banteay Samre: about 6 km, 15 min (or 1.3 km from East Mebon, 3 min)",
-     "optional": true,
-     "image": "images/sr-pre-rup.jpg",
-     "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Angkor_SiemReap_Cambodia_Pre_Rup-02.jpg",
-     "video": {
-      "id": "XgiWyIgJgRI",
-      "title": "AMAZING SUNSET VIEWS at Angkor Wat | Pre Rup Temple",
-      "channel": "Kara and Nate"
-     },
-     "links": [
-      "https://en.wikipedia.org/wiki/Pre_Rup"
-     ],
-     "warning": null
     }
    ]
   },
   {
    "id": "SR3",
-   "date": "2027-01-12",
-   "title": "Off-temple day: countryside, museum and the stilt village",
-   "summary": "A rest from temples that still fills the day. Ride a quad through red-dirt village tracks and rice fields in the cool of the morning, spend late morning in the air-conditioned Angkor National Museum to put the temples in context, then drive an hour east to Kompong Khleang, the largest stilt-house town on the Tonle Sap lake, and take a boat out to the floating houses and open water for the late-afternoon light.",
-   "notes": [
-    "No Angkor pass is needed today unless you choose Phnom Krom (which would use pass day 2 of 3).",
-    "Kompong Khleang and Phnom Krom are on opposite sides of town (about 85 min apart by car), so choose one for the afternoon. Kompong Khleang is the more unusual experience; Phnom Krom is the easier, shorter half-day with a sunset over the lake.",
-    "Traveler prefers unguided: the quad ride always has a lead rider (you cannot go alone), but Kompong Khleang works fine with just a hired car and the village boat — no guide needed.",
-    "If tired: skip the quad and sleep in after yesterday's 04:00 start; start with the museum at 08:30 instead."
-   ],
-   "stops": [
-    {
-     "id": "sr-quad",
-     "name": "Quad bike ride through the countryside",
-     "time": "07:30–09:45",
-     "description": "Several operators run guided quad (ATV) rides from bases on the edge of town into the countryside south and west of Siem Reap. You ride your own quad behind a lead rider along dirt tracks between rice paddies, palm-sugar trees, small pagodas and wooden stilt houses, with stops to see village life. In January the fields are harvested and golden and the tracks are dry and dusty. The oldest operator, Quad Adventure Cambodia, has morning departures at 07:00–07:30, and the cool early hours are the most pleasant time to ride.",
-     "tips": [
-      "Quad Adventure Cambodia (since 2006): 'Discovery' 2 h 15 at 07:30 or 'Explorer' 3 h at 07:30; free hotel pickup; cash only (USD/riel). Book 1–2 days ahead via their website or WhatsApp.",
-      "Expect about US$50–80 for a 2-hour solo ride; private 2-hour tours via booking sites run US$120+.",
-      "Wear long trousers, closed shoes and sunglasses, and take a scarf or buff for the dust (masks are usually provided).",
-      "Unguided alternative: rent a bicycle (US$3–6) and ride the quiet roads along the Siem Reap river south to Wat Athvea and the rice fields."
-     ],
-     "hours": "Departures 07:00/07:30 (morning), 13:00, and 15:00–15:45 (sunset)",
-     "cost": "About US$50–80 per rider for 2–3 h (not covered by the Angkor pass)",
-     "coords": [
-      13.34801,
-      103.85892
-     ],
-     "from_previous": "Free hotel pickup by the operator (10–15 min)",
-     "optional": false,
-     "image": null,
-     "image_credit": null,
-     "video": {
-      "id": "5gumqTn7kJo",
-      "title": "ATV with Cambodia Quadbike. Siem Reap",
-      "channel": "Sokha Sees World"
-     },
-     "links": [
-      "https://www.quad-adventure-cambodia.com/"
-     ],
-     "warning": "Prices are not published online; confirm the price and the 07:30 slot when booking."
-    },
-    {
-     "id": "sr-museum",
-     "name": "Angkor National Museum",
-     "time": "10:30–12:30",
-     "description": "Opened in 2007 on the road to the temples, the museum explains the Khmer Empire and how Angkor was built, using statues and carvings brought in from the temples for safekeeping. Highlights are the Hall of a Thousand Buddhas, with rows of small Buddha images from different periods, and galleries on the kings Jayavarman VII and Suryavarman II, on religion, and on Angkor Wat. Short films and clear English labels make it a good place to understand what you saw yesterday and will see tomorrow. It is cool and quiet, ideal for the late-morning heat.",
-     "tips": [
-      "Start with the short introductory film; it sets out the whole timeline.",
-      "The audio guide is worth renting if you like detail (extra cost at the desk).",
-      "Photography is not allowed in most galleries.",
-      "Lunch: the museum café, or the restaurants on Charles de Gaulle Blvd and Sivatha Blvd nearby."
-     ],
-     "hours": "08:30–18:30 (Oct–Mar hours)",
-     "cost": "US$12 (≈ 48,000 riel); under-12s free",
-     "coords": [
-      13.36643,
-      103.85953
-     ],
-     "from_previous": "Operator drops you at the hotel; then tuk-tuk 5 min (2 km, about US$1.50–2) or walk 25 min from the Old Market",
-     "optional": false,
-     "image": "images/sr-museum.jpg",
-     "image_credit": "Supanut Arun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Angkor_National_Museum_%28I%29.jpg",
-     "video": {
-      "id": "Ho4Tk2OUZ-0",
-      "title": "Angkor National Museum Siem Reap Cambodia",
-      "channel": "What A World"
-     },
-     "links": [
-      "https://www.angkornationalmuseum.com/"
-     ],
-     "warning": null
-    },
-    {
-     "id": "sr-kompong-khleang",
-     "name": "Kompong Khleang stilt village and Tonle Sap boat",
-     "time": "13:30 depart · 15:00–17:30 in the village · back ~19:15",
-     "description": "Kompong Khleang is the largest settlement on the Tonle Sap lake: a working fishing town of around 1,000 families whose wooden houses stand on stilts up to 8–10 m tall, with schools, pagodas and a market, and a floating section of houseboats further out on the lake. The lake rises and falls by several metres each year; in January the water is high to medium, so the boat can still run along the main channel between the stilt houses and out to the floating village and the open lake. Unlike Chong Kneas and Kampong Phluk, it sees few tourists, so it feels like a real town rather than a show. A late-afternoon boat gives warm light on the houses and, from the lake edge, sunset over the water.",
-     "tips": [
-      "Go unguided: hire a car and driver for the afternoon (about US$35–60 return; 75–90 min each way) — a tuk-tuk takes about 2 h each way and is dusty.",
-      "Buy the boat at the jetty: about US$20–25 per person (no posted price, agree before boarding); 1–1.5 h through the village to the floating houses and the lake.",
-      "Ask the boatman to stop so you can also walk the stilt-house street and the pagoda; there are few toilets, so plan ahead.",
-      "Stay on the lake for sunset (~17:55) if your driver agrees to a later return; bring repellent for dusk."
-     ],
-     "hours": "Village always open; boats run in daylight (roughly 07:00–18:00)",
-     "cost": "Boat US$20–25 per person; car and driver US$35–60 return; not on the Angkor pass",
-     "coords": [
-      13.10639,
-      104.12631
-     ],
-     "from_previous": "Car from the museum: 52 km, 75–90 min via National Road 6 and Dam Dek",
-     "optional": false,
-     "image": "images/sr-kompong-khleang.jpg",
-     "image_credit": "Radek Kucharski, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Kampong_Khleang_Village.jpg",
-     "video": {
-      "id": "yt9aXUddfnQ",
-      "title": "Siem Reap's BEST Kept Secret Kompong Khleang Floating Village 4K",
-      "channel": "Alberto Carvalho"
-     },
-     "links": [
-      "https://www.angkortourism.org/tonle-sap-lake-guide/",
-      "https://theroamingrenegades.com/siem-reap-floating-village-kampong-khleang-cambodia/"
-     ],
-     "warning": "Boat prices are negotiated; a few 2025 visitors were charged a US$15 village entry when arriving without a boat booking."
-    },
-    {
-     "id": "sr-phnom-krom",
-     "name": "Phnom Krom sunset (alternative to Kompong Khleang)",
-     "time": "16:30–18:30",
-     "description": "Phnom Krom is a 140 m hill 12 km south of town, right at the edge of the Tonle Sap. On top stand three late-9th-century sandstone towers built by King Yasovarman I to Shiva, Vishnu and Brahma, next to a working pagoda. From the summit you look over flooded fields, the Chong Kneas floating village and the lake, and the sun sets over the water. It is quiet compared with Phnom Bakheng and an easy half-day if you skip Kompong Khleang.",
-     "tips": [
-      "Ride up by tuk-tuk (the road goes to the top) or climb the ~300 steps from the bottom.",
-      "Stop at Wat Athvea, a quiet 12th-century temple, on the way (5 km south of town).",
-      "Your pass is checked at the top, so this would use one of your 3 pass days."
-     ],
-     "hours": "05:00–19:00 (sunset site)",
-     "cost": "Angkor pass (3-day pass, US$62) — pass checked at the summit",
-     "coords": [
-      13.28599,
-      103.81225
-     ],
-     "from_previous": "Tuk-tuk from town: 12 km, 25–30 min (about US$10–12 return with waiting)",
-     "optional": true,
-     "image": "images/sr-phnom-krom.jpg",
-     "image_credit": "Stefan Fussan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File%3APhnom_Krom_006.jpg",
-     "video": {
-      "id": "YmRDbaD5G8E",
-      "title": "【4K】PHNOM KROM / Cambodia - Virtual Tour - Trip to Siem Reap",
-      "channel": "virtual trip"
-     },
-     "links": [
-      "https://en.wikipedia.org/wiki/Phnom_Krom"
-     ],
-     "warning": null
-    }
-   ]
-  },
-  {
-   "id": "SR4",
-   "date": "2027-01-13",
+   "date": "2027-01-07",
    "title": "Angkor Thom and the Grand Circuit by e-bike",
    "summary": "A full day on two wheels (about 45 km in total). Ride out past Angkor Wat to the South Gate of Angkor Thom, the walled royal city, walk a quiet stretch of its 8 m-high wall, then see the stone faces of the Bayon, the Baphuon and the royal terraces with their hidden inner walls. After lunch, leave by the North Gate for the Grand Circuit temples of Preah Khan, Neak Pean and Ta Som, then ride back to climb Phnom Bakheng for sunset.",
    "notes": [
-    "Changed: the Angkor Balloon moved here from SR1 as an optional sunrise ride before the wall walk, because the Sunday flight lands too late for a sunset ride.",
-    "Pass day 2 of 3. Sunrise 06:31, sunset 17:55.",
+    "The Angkor Balloon is an optional sunrise ride before the wall walk (booking listings show 06:00–06:30 sunrise slots on weekdays). A sunset ride on SR1, instead of Pre Rup, is the alternative.",
+    "Pass day 2 of 3. Sunrise 06:29, sunset 17:52.",
+    "Thu 7 Jan is Victory over Genocide Day, a public holiday: expect more Cambodian families than on a normal weekday at the Bayon, the terraces and Phnom Bakheng (Cambodians enter free). The early start already helps; be at Bakheng's base by 16:00.",
     "Changed: the Angkor Thom wall walk moves to the start of the day, at the South Gate (where you enter anyway), so you walk it in the cool early morning instead of doubling back later.",
     "Distances by bike: town → South Gate 8.8 km; South Gate → Bayon 1.7 km; Bayon area → North Gate 1–2 km; North Gate → Preah Khan 2.6 km; Preah Khan → Neak Pean 2.7 km; Neak Pean → Ta Som 2.2 km; Ta Som → Phnom Bakheng about 11 km (back via Preah Khan and through Angkor Thom); Bakheng → town 9 km. Total about 42–45 km, plus about 3 km on the wall.",
     "An e-bike is strongly recommended over a pedal bike for this distance in 32°C heat; check its range covers 50 km or note where the rental company's charging points are.",
     "Phnom Bakheng allows only about 300 people at the summit at a time. Be at the base by 16:00–16:15. If the queue is too long, watch sunset from the South Gate causeway or the SW corner of the Angkor Thom wall instead.",
-    "If tired: cut the wall walk first, then Ta Som; Neak Pean is a 15-minute stop."
+    "If tired: cut the wall walk first, then Ta Som; Neak Pean is a 15-minute stop.",
+    "15-night version with an early Paro flight on Fri 8: if your operator puts you on the ~19:30 Siem Reap → Bangkok flight tonight, skip Ta Som and Phnom Bakheng and ride back from Neak Pean (about 1 h) to be in town by about 15:45, leaving for the airport by 16:30."
    ],
    "stops": [
     {
@@ -530,7 +426,7 @@
       "From the launch field it is about 3 km by e-bike to the South Gate of Angkor Thom for the wall walk.",
       "Do not confuse it with the hot-air balloon tours sold online, which are a different company and fly from the countryside."
      ],
-     "hours": "Sundays 05:15–18:15 (weekday hours are shorter); flights only in calm weather",
+     "hours": "Sunrise slots ~06:00–06:30 (listed on weekdays); otherwise flies from sunrise to sunset; only in calm weather",
      "cost": "US$20 daytime · US$25 sunrise/sunset slot (cash)",
      "coords": [
       13.41365,
@@ -549,7 +445,7 @@
       "https://www.siemreap.net/category/visit/angkor",
       "https://www.tripadvisor.com/Attraction_Review-g297390-d1595144-Reviews-Angkor_Balloon-Siem_Reap_Siem_Reap_Province.html"
      ],
-     "warning": "The most recent reviews found are from late 2024; confirm it is operating (ask your hotel or tuk-tuk driver) before planning around it."
+     "warning": "Operations were suspended in 2025 while a replacement balloon arrived (due back from 15 Oct 2025), and the latest reviews found are older; confirm it is flying (ask your hotel or tuk-tuk driver) before planning around it."
     },
     {
      "id": "sr-thom-walls",
@@ -764,7 +660,7 @@
      "tips": [
       "Walk up the zig-zag path on the east side (about 15–20 min); the old elephant rides have ended.",
       "Only about 300 people are allowed on the summit at once; staff count you in. Arriving at the base by 16:00–16:15 normally gets you up; later you may queue until people leave.",
-      "Angkor Wat is seen side-on in the evening light; the real show is the sun going down over the West Baray (~17:55).",
+      "Angkor Wat is seen side-on in the evening light; the real show is the sun going down over the West Baray (~17:52).",
       "Guards clear the summit about 20 minutes before closing; you will ride the 9 km back to town in the dark — make sure the e-bike lights work."
      ],
      "hours": "05:00–19:00 (sunset site); summit capacity about 300 people at a time",
@@ -791,28 +687,32 @@
    ]
   },
   {
-   "id": "SR5",
-   "date": "2027-01-14",
-   "title": "Last sunrise and departure",
-   "summary": "If your flight leaves after about midday, use the third pass day for a quiet sunrise at Srah Srang and an early, nearly empty Ta Prohm, then head to the airport about three hours before departure. With an early flight, just allow about 1 h for the drive and 2 h at the airport.",
+   "id": "SR4",
+   "date": "2027-01-08",
+   "title": "Off-temple day: countryside and the stilt village (cut in the 15-night version)",
+   "summary": "A rest from temples. Ride a quad through red-dirt village tracks and rice fields in the cool of the morning (or use your third pass day for a quiet sunrise at Srah Srang), then after an early lunch drive an hour east to Kompong Khleang, the largest stilt-house town on the Tonle Sap lake, with time to walk the stilt-house street and pagoda before a boat out to the floating houses and open water for the late-afternoon light. This is the day to drop in the 15-night version.",
    "notes": [
-    "SAI is 47 km from town: allow 50–60 min by car, and arrive 2 h before an international flight. Leave town about 3 h before departure.",
-    "Pass day 3 of 3 (if not used on Tue for Phnom Krom). Thu 14 Jan: Bakan at Angkor Wat closes from 13:00 (the 14th of every month), which does not affect this plan.",
-    "Book your airport car or the shuttle the day before; Grab drivers may refuse the long airport run early in the morning."
+    "15-night version: you leave on Fri 8 Jan, so this whole day is cut. Nothing essential is lost, since the museum is on SR1; Kompong Khleang needs a half-day and does not fit elsewhere.",
+    "If the Bhutan operator flies you out this evening (early Paro flight, see SR5): do Kompong Khleang in the morning instead (car at 07:00, boat about 08:30–10:00, back in town about 11:30), take the 13:00 quad ride if you want it (back about 15:15), then leave for the airport about 16:30 for the ~19:30 flight. Drop the sunrise.",
+    "No Angkor pass is needed today unless you take the Srah Srang sunrise or Phnom Krom (pass day 3 of 3).",
+    "Kompong Khleang and Phnom Krom are on opposite sides of town (about 85 min apart by car), so choose one for the afternoon. Kompong Khleang is the more unusual experience; Phnom Krom is the easier, shorter half-day with a sunset over the lake.",
+    "Traveler prefers unguided: the quad ride always has a lead rider (you cannot go alone), but Kompong Khleang works fine with just a hired car and the village boat — no guide needed.",
+    "If tired: skip the quad and sleep in after two long temple days; leave for Kompong Khleang after lunch."
    ],
    "stops": [
     {
      "id": "sr-last-sunrise",
-     "name": "Sunrise at Srah Srang, then Ta Prohm at opening",
+     "name": "Sunrise at Srah Srang, then Ta Prohm at opening (pass day 3)",
      "time": "05:45–08:00",
-     "description": "Srah Srang, the 10th-century royal bathing reservoir opposite Banteay Kdei, is a much calmer sunrise spot than Angkor Wat: the sun comes up over the far end of the water, behind palms, with the lion-guarded landing stage in the foreground. Afterwards, Ta Prohm is 1 km away and is at its best in the first hour after opening, in soft light and with few people, before the sunrise groups arrive. It is a peaceful last look at Angkor before you leave.",
+     "description": "Srah Srang, the 10th-century royal bathing reservoir opposite Banteay Kdei, is a much calmer sunrise spot than Angkor Wat: the sun comes up over the far end of the water, behind palms, with the lion-guarded landing stage in the foreground. Afterwards, Ta Prohm is 1 km away and is at its best in the first hour after opening, in soft light and with few people, before the sunrise groups arrive. It is a peaceful last look at Angkor.",
      "tips": [
       "Tuk-tuk from town: 25 min (14 km) — about US$12–15 for the pickup, waiting and return by 08:30.",
-      "Sit on the stone landing stage; the sun appears around 06:31.",
+      "Sit on the stone landing stage; the sun appears around 06:30.",
+      "It takes the quad ride's slot; the museum and Kompong Khleang still follow.",
       "No pass day left? Walk to Wat Bo pagoda's murals and the quiet lanes of Kandal Village, or the local Psar Leu market, instead."
      ],
      "hours": "Srah Srang 05:00–19:00; Ta Prohm from 06:00 (2026 schedule)",
-     "cost": "Angkor pass (3-day pass, US$62) (day 3)",
+     "cost": "Angkor pass (day 3 of the 3-day pass, US$62)",
      "coords": [
       13.43146,
       103.90688
@@ -828,14 +728,149 @@
      "warning": null
     },
     {
+     "id": "sr-quad",
+     "name": "Quad bike ride through the countryside",
+     "time": "07:30–09:45 (or the 3 h ride to 10:30)",
+     "description": "Several operators run guided quad (ATV) rides from bases on the edge of town into the countryside south and west of Siem Reap. You ride your own quad behind a lead rider along dirt tracks between rice paddies, palm-sugar trees, small pagodas and wooden stilt houses, with stops to see village life. In January the fields are harvested and golden and the tracks are dry and dusty. The oldest operator, Quad Adventure Cambodia, has morning departures at 07:00–07:30, and the cool early hours are the most pleasant time to ride.",
+     "tips": [
+      "Quad Adventure Cambodia (since 2006): 'Discovery' 2 h 15 at 07:30 or 'Explorer' 3 h at 07:30; free hotel pickup; cash only (USD/riel). Book 1–2 days ahead via their website or WhatsApp.",
+      "Expect about US$50–80 for a 2-hour solo ride; private 2-hour tours via booking sites run US$120+.",
+      "Wear long trousers, closed shoes and sunglasses, and take a scarf or buff for the dust (masks are usually provided).",
+      "Unguided alternative: rent a bicycle (US$3–6) and ride the quiet roads along the Siem Reap river south to Wat Athvea and the rice fields.",
+      "Skip it if you take the Srah Srang sunrise instead."
+     ],
+     "hours": "Departures 07:00/07:30 (morning), 13:00, and 15:00–15:45 (sunset)",
+     "cost": "About US$50–80 per rider for 2–3 h (not covered by the Angkor pass)",
+     "coords": [
+      13.34801,
+      103.85892
+     ],
+     "from_previous": "Free hotel pickup by the operator (10–15 min)",
+     "optional": false,
+     "image": null,
+     "image_credit": null,
+     "video": {
+      "id": "5gumqTn7kJo",
+      "title": "ATV with Cambodia Quadbike. Siem Reap",
+      "channel": "Sokha Sees World"
+     },
+     "links": [
+      "https://www.quad-adventure-cambodia.com/"
+     ],
+     "warning": "Prices are not published online; confirm the price and the 07:30 slot when booking."
+    },
+    {
+     "id": "sr-kompong-khleang",
+     "name": "Kompong Khleang stilt village and Tonle Sap boat",
+     "time": "12:00 depart · 13:30–17:30 in the village and on the lake · back ~19:15",
+     "description": "Kompong Khleang is the largest settlement on the Tonle Sap lake: a working fishing town of around 1,000 families whose wooden houses stand on stilts up to 8–10 m tall, with schools, pagodas and a market, and a floating section of houseboats further out on the lake. The lake rises and falls by several metres each year; early January is near the end of the high-water season and the level is starting to drop, but the boat still runs along the main channel between the stilt houses and out to the floating village and the open lake, and the tall stilts begin to show (by February–March the water can be too low). Unlike Chong Kneas and Kampong Phluk, it sees few tourists, so it feels like a real town rather than a show. A late-afternoon boat gives warm light on the houses and, from the lake edge, sunset over the water.",
+     "tips": [
+      "Go unguided: hire a car and driver for the afternoon (about US$35–60 return; 75–90 min each way) — a tuk-tuk takes about 2 h each way and is dusty.",
+      "Buy the boat at the jetty: about US$20–25 per person (no posted price, agree before boarding); 1–1.5 h through the village to the floating houses and the lake.",
+      "Ask the boatman to stop so you can also walk the stilt-house street and the pagoda; there are few toilets, so plan ahead.",
+      "Stay on the lake for sunset (~17:53) if your driver agrees to a later return; bring repellent for dusk."
+     ],
+     "hours": "Village always open; boats run in daylight (roughly 07:00–18:00)",
+     "cost": "Boat US$20–25 per person; car and driver US$35–60 return; not on the Angkor pass",
+     "coords": [
+      13.10639,
+      104.12631
+     ],
+     "from_previous": "Car from your hotel after an early lunch: 52 km, 75–90 min via National Road 6 and Dam Dek",
+     "optional": false,
+     "image": "images/sr-kompong-khleang.jpg",
+     "image_credit": "Radek Kucharski, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Kampong_Khleang_Village.jpg",
+     "video": {
+      "id": "yt9aXUddfnQ",
+      "title": "Siem Reap's BEST Kept Secret Kompong Khleang Floating Village 4K",
+      "channel": "Alberto Carvalho"
+     },
+     "links": [
+      "https://www.angkortourism.org/tonle-sap-lake-guide/",
+      "https://theroamingrenegades.com/siem-reap-floating-village-kampong-khleang-cambodia/"
+     ],
+     "warning": "Boat prices are negotiated; a few 2025 visitors were charged a US$15 village entry when arriving without a boat booking. Water levels fall through January: ask your driver or hotel to confirm the boats are running."
+    },
+    {
+     "id": "sr-phnom-krom",
+     "name": "Phnom Krom sunset (alternative to Kompong Khleang)",
+     "time": "16:30–18:30",
+     "description": "Phnom Krom is a 140 m hill 12 km south of town, right at the edge of the Tonle Sap. On top stand three late-9th-century sandstone towers built by King Yasovarman I to Shiva, Vishnu and Brahma, next to a working pagoda. From the summit you look over flooded fields, the Chong Kneas floating village and the lake, and the sun sets over the water. It is quiet compared with Phnom Bakheng and an easy half-day if you skip Kompong Khleang.",
+     "tips": [
+      "Ride up by tuk-tuk (the road goes to the top) or climb the ~300 steps from the bottom.",
+      "Stop at Wat Athvea, a quiet 12th-century temple, on the way (5 km south of town).",
+      "Your pass is checked at the top, so this would use one of your 3 pass days."
+     ],
+     "hours": "05:00–19:00 (sunset site)",
+     "cost": "Angkor pass (3-day pass, US$62) — pass checked at the summit",
+     "coords": [
+      13.28599,
+      103.81225
+     ],
+     "from_previous": "Tuk-tuk from town: 12 km, 25–30 min (about US$10–12 return with waiting)",
+     "optional": true,
+     "image": "images/sr-phnom-krom.jpg",
+     "image_credit": "Stefan Fussan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File%3APhnom_Krom_006.jpg",
+     "video": {
+      "id": "YmRDbaD5G8E",
+      "title": "【4K】PHNOM KROM / Cambodia - Virtual Tour - Trip to Siem Reap",
+      "channel": "virtual trip"
+     },
+     "links": [
+      "https://en.wikipedia.org/wiki/Phnom_Krom"
+     ],
+     "warning": null
+    },
+    {
+     "id": "sr-ev-pop-up-show",
+     "name": "Free Cultural Pop-up Show (Friday, Cambodia Tourism Board)",
+     "time": "Late afternoon or evening (check this Friday's venue and time)",
+     "description": "Since 18 September 2026 the Cambodia Tourism Board has staged free performances of Cambodia's living heritage every Friday and Saturday at visitor spots in Siem Reap town and the Angkor park, in the late afternoon and evening. Its shows have included Kun Lbokator, the Khmer martial art, at the Terrace of the Elephants, Sbek Thom shadow theatre with large leather puppets on the riverside, and masked dance. It is an easy, unticketed way to see traditional arts outside a dinner-show setting.",
+     "tips": [
+      "Venues and times are posted on the Cambodia Tourism Board's social media in the days before; check on Thu 7 Jan.",
+      "If it is in town in the evening, it fits after Kompong Khleang (back ~19:15); if it is in the park in the late afternoon, choose between it and the sunset on the lake.",
+      "Free and unticketed: arrive 15–20 minutes early for a good view."
+     ],
+     "hours": "Fridays and Saturdays, late afternoon or evening (series running since 18 Sep 2026; check it is still on)",
+     "cost": "Free",
+     "coords": [
+      13.35387,
+      103.85518
+     ],
+     "from_previous": "Depends on the venue: town venues are a short tuk-tuk ride (US$1–3) from your hotel",
+     "optional": true,
+     "image": null,
+     "image_credit": null,
+     "video": null,
+     "links": [
+      "https://www.cambodgemag.com/en/post/cambodia-tourism-board-launches-cultural-pop-up-shows-to-bring-living-heritage-to-life-in-siem-reap",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/21/living-heritage-taking-over-siem-reap-with-three-free-shows"
+     ],
+     "warning": "No weekly schedule is published in advance and the venue changes (map pin is the town centre). Not possible in the 15-night version or if you fly out on Friday evening."
+    }
+   ]
+  },
+  {
+   "id": "SR5",
+   "date": "2027-01-09",
+   "title": "Departure: Siem Reap → Bangkok → Paro",
+   "summary": "Your Bhutan operator books the flights from Siem Reap to Paro via Bangkok. Most Bangkok → Paro flights seem to leave very early (about 04:00–06:30; listings conflict) and the first Siem Reap → Bangkok flight lands about 10:45, so the routing decides how this day looks. Confirm it with the operator before booking anything else.",
+   "notes": [
+    "Same-day connection (only if your Paro flight leaves Bangkok after about 13:30): the first Siem Reap → Bangkok flights leave at about 09:35–09:50 (Bangkok Airways, Thai) and land at Suvarnabhumi ~10:45–11:00. Leave town about 06:30; no sunrise today.",
+    "Early Paro flight: you fly Siem Reap → Bangkok the evening before (last flight Bangkok Airways ~19:25–19:35, landing ~20:30–21:05) and sleep at a hotel by Suvarnabhumi. Fri 8 (SR4) then ends with a 16:30 airport run, so Kompong Khleang moves to the morning (see SR4). In the 15-night version this happens on Thu 7: skip the Phnom Bakheng sunset on SR3.",
+    "Ask the operator: the exact flights and times; whether both flights are on one ticket (bags checked through, and covered if the first flight is late); which Bangkok airport each uses; whether an airport hotel is included; and whether you go through Thai immigration (if so, fill in Thailand's TDAC within 3 days before arrival).",
+    "SAI is 47 km from town: allow 50–60 min by car and arrive 2 h before an international flight, so leave town about 3 h before departure. Book the airport car or the shuttle the day before; Grab drivers may refuse the long airport run early in the morning."
+   ],
+   "stops": [
+    {
      "id": "sr-depart",
      "name": "Transfer to Siem Reap Angkor International Airport (SAI)",
-     "time": "Leave town ~3 h before your flight",
+     "time": "Leave town ~3 h before your flight (about 06:30 for a ~09:35 flight, or 16:30 the day before for the ~19:30 one)",
      "description": "The drive back to SAI takes 50–60 minutes on the new road east through rice fields. The terminal is modern and quiet, with cafés and duty-free; check-in for international flights usually opens 2–3 hours before departure. Spend the last riel at the airport or give it away: it is hard to change outside Cambodia.",
      "tips": [
       "Airport shuttle bus from the CDF Duty Free stop near Wat Bo: US$8, about 60–70 min; departures to the airport (early-2025 timetable) 05:30, 07:00, 08:00, 10:00, 12:00, 13:30, 16:00, 17:30, 19:00 — check the current times.",
       "Hotel car or taxi: US$25–35; book the day before.",
-      "Confirm whether your onward country needs an arrival form (e.g. Thailand's TDAC, Malaysia's MDAC)."
+      "Thailand's Digital Arrival Card (TDAC) is needed if you pass through Thai immigration in Bangkok, e.g. for an airport-hotel night; ask the operator whether your connection stays airside."
      ],
      "hours": "Airport open for all flights",
      "cost": "Shuttle US$8; car US$25–35",
@@ -857,5 +892,5 @@
   }
  ],
  "extras": [],
- "transport_out": "Thu 14 Jan, destination not yet chosen. Direct flights from SAI (2026 network): Bangkok Suvarnabhumi (Bangkok Airways, Cambodia Airways, Emirates, Thai Airways seasonal; ~1 h 05, about US$80–150), Bangkok Don Mueang (Thai AirAsia; ~1 h), Kuala Lumpur (AirAsia Cambodia; ~2 h), Singapore (Singapore Airlines; ~2 h), Hanoi (VietJet, Vietnam Airlines; ~1 h 45), Ho Chi Minh City (Vietnam Airlines, Air Cambodia; ~1 h), Da Nang (Air Cambodia), Phnom Penh (Air Cambodia, Cambodia Airways; ~45 min), Luang Prabang (Lao Airlines/Vietnam Airlines, seasonal), Pakse, Dubai (Emirates) and several Chinese cities. By road, Phnom Penh is 5–6 h by bus (Giant Ibis, Mekong Express; about US$15–20) — the land border with Thailand remains closed. Book now: the onward flight (peak season; Bangkok flights are cheapest booked early), and decide whether a midday-or-later departure lets you use the last pass day for a Thursday sunrise. Leave town about 3 h before departure (47 km to SAI)."
+ "transport_out": "Sat 9 Jan (Fri 8 Jan in the 15-night version): Siem Reap → Bangkok → Paro, booked by your Bhutan tour operator. Most Bangkok → Paro flights (Drukair, Bhutan Airlines) appear to leave between about 04:00 and 06:30, although listings conflict and one shows a midday departure on some days. Siem Reap → Bangkok Suvarnabhumi: Bangkok Airways first at ~09:35–09:40 (lands ~10:45) and last at ~19:25–19:35 (lands ~20:30–21:05), Thai at ~09:50; Thai AirAsia flies to Don Mueang from ~11:45. So with an early Paro flight you need the last Siem Reap flight the evening before and a night at a hotel by Suvarnabhumi (SR4 then ends with a 16:30 airport run; see its notes). Ask the operator for the exact flights, whether both are on one ticket with bags checked through, which Bangkok airport each uses, and whether the airport hotel is included. Leave town about 3 h before departure (47 km to SAI)."
 }

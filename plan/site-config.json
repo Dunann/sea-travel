@@ -1,7 +1,7 @@
 {
  "title": "Sixteen Nights: KL to Angkor",
- "dates": "Tue 29 Dec 2026 – Thu 14 Jan 2027 · 16 nights",
- "summary": "New Year's Eve under the Kuala Lumpur skyline, five days of temples and canals in Bangkok, the mountain temples of Chiang Mai, and four days among the ruins of Angkor.",
+ "dates": "Thu 24 Dec 2026 – Sat 9 Jan 2027 · 16 nights",
+ "summary": "Christmas under the Kuala Lumpur skyline, five days of temples and canals in Bangkok ending with New Year's Eve fireworks over the river, the mountain temples of Chiang Mai, and four days among the ruins of Angkor before flying on to Bhutan.",
  "hero": "images/sr-angkor-wat.jpg",
  "hero_credit": "",
  "extras_hero": "images/wc-sukhothai-si-satchanalai.jpg",
@@ -11,7 +11,7 @@
   "Ideas you scored 7–9 were slotted in where they sit next to something you had already planned, so they add little travel time.",
   "Ideas you scored 4 or lower were dropped. Ideas you scored 5–6 appear as optional stops or in the backup list.",
   "Days are deliberately overbooked. Optional stops (dashed numbers) are the first things to cut.",
-  "Days were checked against weekday opening rules — for example Chatuchak and Chiang Mai's Coconut Market are weekend-only, and Bangkok's National Museum is closed Monday and Tuesday."
+  "Days were checked against weekday and holiday opening rules: for example Chatuchak is weekend-only, Bangkok's National Museum is closed Monday and Tuesday, and Christmas Day and the New Year holidays change crowds and hours."
  ],
  "cities": [
   {
@@ -20,9 +20,9 @@
    "short": "KL",
    "code": "KL",
    "color": "#2a5db0",
-   "dates": "29–31 Dec",
+   "dates": "24–26 Dec",
    "nights": 3,
-   "tagline": "Old colonial core, Putrajaya's domes, and New Year's Eve fireworks.",
+   "tagline": "Old colonial core, Putrajaya's domes, and the skyline at Christmas.",
    "center": [
     3.1478,
     101.6953
@@ -35,9 +35,9 @@
    "short": "Bangkok",
    "code": "BKK",
    "color": "#b8860b",
-   "dates": "1–5 Jan",
+   "dates": "27–31 Dec",
    "nights": 5,
-   "tagline": "Rattanakosin's palaces, Thonburi's canals, Ayutthaya, and rooftop sunsets.",
+   "tagline": "Rattanakosin's palaces, Thonburi's canals, Ayutthaya, and New Year's Eve fireworks on the river.",
    "center": [
     13.7525,
     100.4935
@@ -50,7 +50,7 @@
    "short": "Chiang Mai",
    "code": "CM",
    "color": "#3f7d3a",
-   "dates": "6–10 Jan",
+   "dates": "1–4 Jan",
    "nights": 4,
    "tagline": "Lanna temples, a night on Doi Suthep, and the valleys to the north.",
    "center": [
@@ -65,8 +65,8 @@
    "short": "Siem Reap",
    "code": "SR",
    "color": "#a4502f",
-   "dates": "10–13 Jan",
-   "nights": 4,
+   "dates": "5–8 Jan",
+   "nights": "3–4",
    "tagline": "Angkor at sunrise on foot, the grand circuit by bike, and life on the Tonle Sap.",
    "center": [
     13.3671,
@@ -77,139 +77,132 @@
  ],
  "legs": [
   {
-   "date": "Tue 29 Dec",
+   "date": "Thu 24 Dec",
    "from": "Home",
    "to": "Kuala Lumpur (KUL)",
-   "how": "Your flight in. KLIA Ekspres to KL Sentral, 28 min, about RM55–65.",
-   "status": "Your call"
+   "how": "Your flight in, landing in the morning. KLIA Ekspres to KL Sentral, 28–33 min, RM55.",
+   "status": "Your flight"
+  },
+  {
+   "date": "Sun 27 Dec",
+   "from": "Kuala Lumpur",
+   "to": "Bangkok",
+   "how": "Your morning flight, about 2 h; Thailand is 1 h behind Malaysia. AirAsia flies from KLIA T2 to Don Mueang; MH/TG from T1 to Suvarnabhumi.",
+   "status": "Your flight"
   },
   {
    "date": "Fri 1 Jan",
-   "from": "Kuala Lumpur",
-   "to": "Bangkok",
-   "how": "About 2 h flight; Thailand is 1 h behind. AirAsia from KLIA T2 to Don Mueang, or MH/TG from T1 to Suvarnabhumi. Leave between 08:30 and 11:00 to reach the Grand Palace before last entry.",
-   "status": "Book now (your doc has an AirAsia booking link)"
-  },
-  {
-   "date": "Wed 6 Jan",
    "from": "Bangkok",
    "to": "Chiang Mai",
-   "how": "About 1 h 15 flight (cheapest from Don Mueang), or the overnight sleeper train 13 on Tue 5 Jan at 20:05 (see Extras).",
+   "how": "About 1 h 15 flight, cheapest from Don Mueang. Pick a late-morning departure after the late night. New Year's Day is a peak travel day, so fares rise fast.",
    "status": "Book now"
   },
   {
-   "date": "Sun 10 Jan",
+   "date": "Tue 5 Jan",
    "from": "Chiang Mai",
    "to": "Siem Reap (SAI)",
-   "how": "No direct flight. One ticket via Bangkok: Bangkok Airways via Suvarnabhumi (lands about 18:45) or Thai AirAsia via Don Mueang (lands 16:55). SAI is about 1 h from town.",
+   "how": "No direct flight; one ticket via Bangkok so bags go through. Best: Thai Airways TG 101 at 08:05 to Suvarnabhumi, then Bangkok Airways PG 905 at 10:55, landing 12:15 for an afternoon in Siem Reap. Cheaper: AirAsia via Don Mueang. SAI is about 1 h from town.",
    "status": "Book now"
   },
   {
-   "date": "Thu 14 Jan",
+   "date": "Sat 9 Jan",
    "from": "Siem Reap",
-   "to": "Onward",
-   "how": "Direct flights to Bangkok, Kuala Lumpur, Singapore, Hanoi, Ho Chi Minh City and more. A departure after about 12:00 leaves time for one last sunrise.",
-   "status": "Your call"
+   "to": "Paro, Bhutan (via Bangkok)",
+   "how": "Booked by your Bhutan operator. Most Bangkok → Paro flights leave very early (about 04:00–06:30), so this may mean the last Siem Reap → Bangkok flight the evening before and an airport hotel. 15-night version: Fri 8 Jan.",
+   "status": "Bhutan operator"
   }
  ],
  "route_options": [
   {
-   "tag": "Rated 7",
-   "title": "Overnight sleeper train to Chiang Mai",
-   "body": "Take the sleeper train from Bangkok on the evening of Tue 5 Jan instead of flying on Wed 6 Jan. Train 13 leaves Krung Thep Aphiwat at 20:05, late enough to see the Golden Mount sunset first, and arrives in Chiang Mai the next morning. You save a hotel night, gain most of a day in Chiang Mai, and get the journey itself: rice fields at dawn and the climb into the northern hills. Tickets have been on sale since early October, so book soon.",
-   "cost": "Nothing on BKK5 with train 13 (20:05). Train 9 (18:40) would cost the Golden Mount sunset."
+   "tag": "15 nights",
+   "title": "Leaving for Bhutan on Fri 8 Jan",
+   "body": "If you leave on 8 Jan, drop the last Siem Reap day (SR4, the off-temple day: countryside, museum and the Kompong Khleang stilt village). The two big temple days stay. Details are in the SR4 notes.",
+   "cost": "Lose Kompong Khleang, the museum and the countryside morning."
   },
   {
    "tag": "Rated 8",
    "title": "Chiang Rai",
-   "body": "You called it exciting but far. As a day trip from Chiang Mai it is about 3 h each way for the White Temple, Blue Temple and Black House. As 1 extra night it becomes relaxed and can add the Golden Triangle or Doi Mae Salong. Best added if the trip grows to 17 nights. Full detail is in the Chiang Mai extras below.",
-   "cost": "1 day (day trip) or 1 night (if 17 nights)."
+   "body": "You called it exciting but far. As a day trip from Chiang Mai it is about 3 h each way for the White Temple, Blue Temple and Black House. The trip can't grow past 16 nights now that the Bhutan dates are set, so it would replace a Chiang Mai day. Full detail is in the Chiang Mai extras below.",
+   "cost": "1 Chiang Mai day."
   },
   {
    "tag": "Rated 8",
    "title": "Sukhothai stopover on the way north",
-   "body": "Break Bangkok → Chiang Mai with a night in Sukhothai, the first Thai capital: a quiet historical park of lotus ponds and seated Buddhas that you explore by bicycle, with Si Satchanalai nearby. Train or bus north from Bangkok, then bus on to Chiang Mai.",
-   "cost": "1 night, taken from Bangkok (5 → 4) or Chiang Mai."
+   "body": "Break Bangkok → Chiang Mai with a night in Sukhothai, the first Thai capital: a quiet historical park of lotus ponds and seated Buddhas that you explore by bicycle, with Si Satchanalai nearby. Fly or take the train north on 1 Jan, then a bus on to Chiang Mai the next day.",
+   "cost": "1 night, taken from Chiang Mai (4 → 3)."
   },
   {
    "tag": "Rated 8",
    "title": "Khao Sok floating bungalows",
    "body": "Raft houses on Cheow Lan Lake among limestone karsts are a different world from the rest of this trip, but they sit far south (fly to Surat Thani, then 2 h by road) and need 2–3 nights. Realistic only on a longer trip or by replacing a whole city leg.",
    "cost": "2–3 nights plus 2 flights."
-  },
-  {
-   "tag": "15 nights",
-   "title": "Arriving 30 Dec instead",
-   "body": "If the trip is 15 nights, KL1 and KL2 merge into one day (old KL in the morning, Petronas and the skyline in the afternoon), and Batu Caves moves to 07:30 on 31 Dec before Putrajaya. Details are in the KL2 notes.",
-   "cost": "Lose Puncak Alop, Titiwangsa, the eco park and one sunset."
-  },
-  {
-   "tag": "Sun 10 Jan",
-   "title": "Early flight to Siem Reap",
-   "body": "An early flight from Chiang Mai (06:30–08:30) connecting to Thai AirAsia FD 610 lands in Siem Reap at 11:05. You would get an afternoon at Angkor and a sunset (balloon or Pre Rup), but miss the Coconut Market and Changthong on Sunday morning.",
-   "cost": "Lose Sunday morning in Chiang Mai; gain an Angkor afternoon."
   }
  ],
  "checklist": [
   {
    "id": "f-kl-bkk",
    "when": "Now",
-   "text": "Flight Kuala Lumpur → Bangkok on Fri 1 Jan, leaving 08:30–11:00 (check whether your AirAsia booking already covers this)."
+   "text": "Confirm your KL → Bangkok flight on Sun 27 Dec: which airport (Don Mueang or Suvarnabhumi) and what time."
   },
   {
    "id": "f-bkk-cm",
    "when": "Now",
-   "text": "Bangkok → Chiang Mai: flight on Wed 6 Jan, or sleeper train 13 (20:05) on Tue 5 Jan, which has been on sale since early October."
+   "text": "Flight Bangkok → Chiang Mai on Fri 1 Jan, late morning (New Year's Day demand)."
   },
   {
    "id": "f-cm-sr",
    "when": "Now",
-   "text": "Chiang Mai → Siem Reap on Sun 10 Jan, as one ticket via Bangkok so bags go through."
+   "text": "Chiang Mai → Siem Reap on Tue 5 Jan as one ticket via Bangkok: TG 101 (08:05) + PG 905 (10:55), landing 12:15."
   },
   {
-   "id": "f-sr-out",
+   "id": "f-bhutan",
    "when": "Now",
-   "text": "Flight out of Siem Reap on Thu 14 Jan (after about 12:00 if you want a last sunrise)."
+   "text": "Ask your Bhutan operator for the exact Siem Reap → Bangkok → Paro routing: same day, or an evening flight the day before plus an airport hotel?"
   },
   {
    "id": "h-kl",
    "when": "Now",
-   "text": "KL hotel near KLCC with a tower-facing room and rooftop pool for New Year's Eve (for example Imperial Lexis or The FACE Suites)."
+   "text": "KL hotel with a skyline rooftop pool for 24–26 Dec (Christmas week)."
+  },
+  {
+   "id": "h-bkk",
+   "when": "Now",
+   "text": "Bangkok hotel for 27–31 Dec; a riverside base makes the walk home after the New Year's Eve fireworks easy."
+  },
+  {
+   "id": "bkk-nye",
+   "when": "Now",
+   "text": "New Year's Eve plan: River Park at ICONSIAM (free), or book a riverside rooftop or dinner cruise for 31 Dec."
   },
   {
    "id": "h-all",
    "when": "Now",
-   "text": "Hotels in Bangkok, Chiang Mai and Siem Reap (peak season; see Where to stay on each city page)."
+   "text": "Hotels in Chiang Mai (old city; the 1–3 Jan long weekend fills up) and Siem Reap (see Where to stay on each city page)."
   },
   {
    "id": "cm-elephants",
    "when": "Now",
-   "text": "Elephant Nature Park half-day for Thu 7 Jan. Ask whether a private driver may collect you at the park around 13:00."
-  },
-  {
-   "id": "cm-driver",
-   "when": "Now",
-   "text": "Private driver for the afternoon of Thu 7 Jan (Wat Ban Den, Mon Cham), about 1,800–2,800 THB."
+   "text": "Elephant Nature Park half-day for Sat 2 Jan, plus a driver for the rest of that day (Wat Ban Den, Mon Cham)."
   },
   {
    "id": "kl-118",
    "when": "When sales open",
-   "text": "The View at 118 timed sunset ticket for Tue 29 Dec (scheduled to open 15 Dec 2026)."
+   "text": "The View at 118 timed sunset ticket (scheduled to open 15 Dec 2026)."
   },
   {
    "id": "bkk-palace",
-   "when": "30–31 Dec",
-   "text": "Check the Grand Palace website that it is selling tourist tickets on 1 Jan (on 1 Jan 2026 it closed for a royal lying-in-state)."
-  },
-  {
-   "id": "cm-camp",
-   "when": "Mid-December",
-   "text": "Doi Pui campground for Fri 8 Jan, including a tent: phone 086-196-4285."
+   "when": "29 Dec",
+   "text": "Check the Grand Palace is open to tourists on Wed 30 Dec (it closed at short notice twice in 2026)."
   },
   {
    "id": "bkk-skywalk",
    "when": "A week before",
-   "text": "Mahanakhon SkyWalk sunset ticket for Sun 3 Jan."
+   "text": "Mahanakhon SkyWalk sunset slot for Sun 27 Dec."
+  },
+  {
+   "id": "cm-camp",
+   "when": "A few days before",
+   "text": "Call the Doi Pui campground (086-196-4285) about a tent for Sun 3 Jan."
   },
   {
    "id": "kh-visa",
@@ -218,22 +211,22 @@
   },
   {
    "id": "kh-pass",
-   "when": "Before 10 Jan",
-   "text": "Angkor 3-day pass online at angkorenterprise.gov.kh, starting Mon 11 Jan (photo upload needed)."
+   "when": "Before 5 Jan",
+   "text": "Angkor 3-day pass online at angkorenterprise.gov.kh (photo upload needed)."
   },
   {
    "id": "my-mdac",
-   "when": "3 days before 29 Dec",
+   "when": "3 days before 24 Dec",
    "text": "Malaysia Digital Arrival Card (MDAC) online."
   },
   {
    "id": "th-tdac",
-   "when": "3 days before 1 Jan",
+   "when": "3 days before 27 Dec",
    "text": "Thailand Digital Arrival Card (TDAC) online."
   },
   {
    "id": "kh-arrival",
-   "when": "7 days before 10 Jan",
+   "when": "7 days before 5 Jan",
    "text": "Cambodia e-Arrival card at arrival.gov.kh (required for air arrivals)."
   },
   {
@@ -264,7 +257,7 @@
   {
    "title": "Time zones",
    "items": [
-    "Malaysia is UTC+8; Thailand and Cambodia are UTC+7. You gain an hour flying to Bangkok on 1 Jan."
+    "Malaysia is UTC+8; Thailand and Cambodia are UTC+7. You gain an hour flying to Bangkok on 27 Dec."
    ]
   },
   {
@@ -295,15 +288,12 @@
   }
  ],
  "open_questions": [
-  "16 nights (arrive Tue 29 Dec) or 15 nights (arrive Wed 30 Dec)? The site assumes 16.",
-  "When do you land in KL on 29 Dec? KL1 assumes you are in the city by about 09:00.",
-  "Is your AirAsia booking the KL → Bangkok flight on 1 Jan? Which airport and time?",
-  "Bangkok → Chiang Mai: fly on Wed 6 Jan, or take the overnight sleeper train on Tue 5 Jan?",
-  "Sunday 10 Jan: keep the Coconut Market morning (land in Siem Reap around 17:00–19:00), or fly early and get an Angkor afternoon?",
-  "Where do you go after Siem Reap on 14 Jan, and at what time?",
-  "New Year's Eve: in the KLCC Park crowd, or from a hotel room or rooftop?",
+  "16 nights (leave for Bhutan Sat 9 Jan) or 15 (Fri 8 Jan)? The site assumes 16; the 15-night version drops SR4.",
+  "When do you land in KL on 24 Dec? KL1 assumes you are in the city by mid-morning.",
+  "Your KL → Bangkok flight on 27 Dec: which airport and what time?",
+  "What exact Siem Reap → Bangkok → Paro routing will your Bhutan operator book?",
+  "New Year's Eve in Bangkok: the River Park crowd, a riverside rooftop, or a dinner cruise?",
   "Doi Pui camping: will you bring gear, or rent a tent there?",
-  "Would you swap the Ancient City day for Phetchaburi (rated 8) or Kanchanaburi (rated 7)?",
-  "If the trip grows to 17 nights, should the extra night go to Chiang Rai?"
+  "Would you swap the Ancient City day for Phetchaburi (rated 8) or Kanchanaburi (rated 7)?"
  ]
 }
