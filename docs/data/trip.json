@@ -120,7 +120,7 @@
   {
    "id": "cm-elephants",
    "when": "Now",
-   "text": "Elephant Nature Park half-day for Sat 2 Jan, plus a driver for the rest of that day (Wat Ban Den, Mon Cham)."
+   "text": "Mae Sa Elephant Camp, The Chang half-day (morning) for Sat 2 Jan, plus a car and driver for the day (~08:15–19:30: botanic garden, coaster, Mon Cham)."
   },
   {
    "id": "kl-118",
@@ -2885,101 +2885,99 @@
     {
      "id": "CM2",
      "date": "2027-01-02",
-     "title": "Elephants, Wat Ban Den, Mon Cham sunset and the Saturday silver street",
-     "summary": "A morning watching rescued elephants at Elephant Nature Park in the Mae Taeng valley, then a hired car north to the glittering hillside temple of Wat Ban Den and up into the Mae Rim hills for sunset over the terraces of Mon Cham. Back in town in the evening for the lit-up Silver Temple and the Wua Lai Saturday walking street. A long day — book the elephant visit and the driver now.",
+     "title": "Mae Sa Elephant Camp, the Mae Sa valley, Mon Cham sunset and the Saturday silver street",
+     "summary": "A day in the green Mae Sa valley, 30 minutes north-west of town, with a car and driver. Start with a morning among the elderly elephants of The Chang at Mae Sa Elephant Camp, then walk the canopy walkway at Queen Sirikit Botanic Garden next door, ride the Pongyang jungle coaster down the hillside, and finish on the Mon Cham ridge among the Royal Project flower terraces for sunset. Back in town in the evening for the lit-up Silver Temple and the Wua Lai Saturday walking street.",
      "notes": [
-      "Changed: all four planned valley stops do not fit in one day with a standard elephant half-day, because ethical sanctuaries include their own transport and return you to town around 13:30–14:00 (no self-drive drop-ins). Default plan: Elephant Nature Park morning → driver from 14:00 → Wat Ban Den [8] → Mon Cham sunset [7] → Silver Temple and Wua Lai [7]; Queen Sirikit Botanic Garden [7] is optional.",
-      "To fit the Botanic Garden too: ask Elephant Nature Park when booking whether your own driver may collect you at the park at ~13:00 instead of riding their van back (not guaranteed). If yes: ENP → Wat Ban Den (20 min) 13:30–14:30 → Botanic Garden (45 min) 15:15–16:30 → Mon Cham (30 min) 17:00–18:15 → town ~19:30.",
-      "Easier version: skip Mon Cham, be back in town by ~17:00 and see the Silver Temple at dusk before the market fills up. Or, on the way north from town at 14:00, stop at Changthong Heritage Park (planned; San Phi Suea, just east of Route 107, open to 16:30) 14:15–15:15, then Wat Ban Den — and still make Mon Cham for sunset.",
-      "Saturday 2 Jan is in the middle of the New Year long weekend: Wat Ban Den, Mon Cham and the Mae Sa road will be busy with Thai visitors. Leave Mon Cham by ~18:15; Wua Lai and the Silver Temple stay open until ~23:00, so a 19:30 return is fine.",
-      "Scooter vs driver: a driver (~1,800–2,800 THB / US$50–80 for ~10 h) is the right choice. The day is 130–150 km, the last road up to Mon Cham is steep and twisty, you ride back down in the dark when it is ~12 °C, and Grab cars are rare up there after sunset. Ask the driver to drop you at Wua Lai Road. A scooter (~300 THB + fuel) only makes sense for an experienced rider with an IDP motorcycle licence."
+      "Changed: Mae Sa Elephant Camp replaces Elephant Nature Park, so the whole day stays in one valley (camp → botanic garden 2 min → coaster 10 min → Mon Cham 6 min) instead of zig-zagging between Mae Taeng and Mae Rim. Wat Ban Den [8] is dropped: it is ~40 min the other way from the camp and its dusk light clashes with sunset at Mon Cham. It is in the backup ideas for another day.",
+      "Book two things now: The Chang half-day at Mae Sa Elephant Camp, and a car with driver for ~08:15–19:30 (~1,800–2,800 THB / US$50–80). Ask the camp whether you can arrive by your own car instead of their transfer, and whether that lowers the price.",
+      "Saturday 2 Jan is in the middle of the New Year long weekend. The Mon Cham road has had 2–3 km queues and temporary closures at past New Year holidays, so the timings allow 30–45 min for the last 3 km. Wua Lai and the Silver Temple stay open until ~23:00, so a late return is fine.",
+      "History version (no booking): 08:30 pick-up → Dara Phirom Palace and Wat Pa Dara Phirom in Mae Rim 09:00–10:00 → Mae Sa Elephant Camp on general admission (300 THB, walk-in, fruit for feeding included) 10:15–11:45 → then the botanic garden from ~12:00 as below.",
+      "Waterfall version: 08:15 pick-up → Mae Sa Waterfall (tiers 1–5) 08:45–09:45 before the Thai families arrive → the camp on general admission ~10:00.",
+      "Scooter vs driver: a driver is the right choice. The Mon Cham road is steep and twisty, you come down in the dark when it is ~12 °C, and Grab cars are rare up there after sunset. Ask the driver to drop you at Wua Lai Road."
      ],
      "stops": [
       {
-       "id": "cm-elephants",
-       "name": "Ethical elephant half-day: Elephant Nature Park (morning)",
-       "time": "07:30–14:00",
-       "description": "Elephant Nature Park, founded by Sangduen 'Lek' Chailert in the 1990s, is the best-known rescue sanctuary in Thailand: about 100 elephants, many retired from logging, trekking or street begging, live in a 100+ hectare valley beside the Mae Taeng river with no riding, no shows and no chains. The half-day morning visit drives you 1 h north, then you watch the herds from walkways and the elevated platform, help prepare and hand out fruit from the feeding platform, and walk with a guide who explains each elephant's story; there is a large vegetarian buffet lunch. Guests no longer bathe elephants — if they go to the river, you watch. Ethical alternatives: ChangChill (Mae Wang, 1.5 h south-west; strictly observation-only with a guided forest walk, set up with World Animal Protection; half-day morning visits at its Hillside and View Doi sites) — very good but in the opposite direction from Wat Ban Den and Mon Cham. Burm & Emily's (BEES) and Kindred Spirit (both Mae Chaem, 3 h away) are excellent but run only multi-day stays (BEES' one-day walk is Tue/Wed/Fri), so they don't fit.",
+       "id": "cm-dara-phirom",
+       "name": "Dara Phirom Palace Museum and Wat Pa Dara Phirom (history version)",
+       "time": "09:00–10:00 (only in the history version, with walk-in elephant camp)",
+       "description": "The country home of Princess Dara Rasmi, a Chiang Mai princess who married King Chulalongkorn and became the last link between the Lanna royal house and Bangkok. She retired here to Mae Rim in the 1910s and grew orchids and fruit trees. The yellow wooden villa was restored by Chulalongkorn University and opened as a museum in 1999, with her furniture, clothes and photographs. Next door, the royal monastery of Wat Pa Dara Phirom, named after her, is one of the most ornate modern Lanna temples, and almost always quiet.",
        "tips": [
-        "Book now on elephantnaturepark.org — half-day places sell out weeks ahead in the New Year period. Choose 'Half Day Morning Visit', hotel pick-up.",
-        "Wear clothes that can get muddy and closed shoes; bring sunscreen, cash for drinks/souvenirs.",
-        "Avoid anything advertised as 'sanctuary' that still includes bathing with elephants, mud spa, or riding: World Animal Protection and Responsible Travel do not support Elephant Jungle Sanctuary, Kanta, Mae Sa, Patara or Chiang Dao elephant camps.",
-        "Ask ENP at booking if your driver may collect you at the park at ~13:00 — that unlocks the Botanic Garden as well (see notes)."
+        "Open Wed–Sun (official), so Saturday is fine; some sites say Tue–Sun.",
+        "Then 12 min by car to Mae Sa Elephant Camp for general admission."
        ],
-       "hours": "Half Day Morning: hotel pick-up 07:30–08:00, at the park ~09:00–13:00, back in town ~14:00. Operates daily, including the New Year weekend.",
-       "cost": "Elephant Nature Park half day 2,500 THB (~US$73) incl. transport, lunch, guide. ChangChill half day ~US$65–90 via resellers (book direct via changchill.com / WhatsApp +66 86 329 3380).",
+       "hours": "Wed–Sun 09:00–17:00, including holidays (temple ~08:00–17:00)",
+       "cost": "Palace 20–50 THB; temple free",
        "coords": [
-        19.21468,
-        98.86164
+        18.91285,
+        98.94221
        ],
-       "from_previous": "ENP minivan from your hotel, ~1 h",
-       "optional": false,
-       "image": "images/cm-elephants.jpg",
-       "image_credit": "Nina R from Africa, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Elephant_Nature_Park_(49418413298).jpg",
+       "from_previous": "16 km / 20 min from the old city",
+       "optional": true,
+       "image": "images/cm-dara-phirom.jpg",
+       "image_credit": "แม่ริม(ขอนตาล), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Darapirom_Museum.png",
        "video": {
-        "id": "Jtrnl3ALQ4E",
-        "title": "Our AMAZING Overnight Elephant Nature Park Experience | Chiang Mai, Thailand 🇹🇭 ",
-        "channel": "Jason and Melissa Travel"
+        "id": "Hp3ezGNNX3g",
+        "title": "Beautiful Wat Pa Dara Phirom Phra Aram Luang Chiang Mai Thailand",
+        "channel": "TTSWTravel"
        },
        "links": [
-        "https://www.elephantnaturepark.org/",
-        "https://www.changchill.com/",
-        "https://www.responsibletravel.com/holidays/elephant-conservation/travel-guide/elephant-sanctuaries-which-we-do-and-dont-support"
-       ],
-       "warning": "Book now: half-day places sell out over New Year, and Sat 2 Jan is the busiest stretch. Default ENP transfers return you to town; ask whether a private driver may collect you at the park.",
-       "planned": true
-      },
-      {
-       "id": "cm-wat-ban-den",
-       "name": "Wat Ban Den (Wat Den Salee Sri Muang Gan)",
-       "time": "14:50–15:50",
-       "description": "Wat Ban Den is a sprawling hillside complex near Mae Taeng built since the 1990s by the revered abbot Kruba Thueang Natsilo, entirely in lavish Lanna style. Dozens of white-and-gold halls, multi-tiered roofs, naga staircases, a huge mirror-mosaic ubosot and twelve chedis — one for each year of the Chinese zodiac, where Thais pray at the one for their birth year — spread over terraces with the hills behind. Some buildings are still under construction, which is part of the charm: you can see wood-carvers and gilders at work. It is free, rarely crowded with foreigners, and the late-afternoon light on the gold is beautiful.",
-       "tips": [
-        "Ask the driver to park at the main (upper) car park and walk downhill through the complex.",
-        "Find your own zodiac chedi; a small donation buys a flag or flowers to place there.",
-        "Cover shoulders and knees; sarongs can be borrowed at the entrance."
-       ],
-       "hours": "Daily ~06:00–18:00",
-       "cost": "Free (donations welcome)",
-       "coords": [
-        19.15764,
-        98.97812
-       ],
-       "from_previous": "Driver collects you at your hotel/ENP office ~14:00; 45 km / ~50 min north on Route 107 (or 20 min from ENP if collected at the park)",
-       "optional": false,
-       "image": "images/cm-wat-ban-den.jpg",
-       "image_credit": "ManoiCMU, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Ban_Den%2C_Chiang_Mai.jpg",
-       "video": {
-        "id": "zF5y2988_78",
-        "title": "Wat Ban Den, Chiang Mai, Thailand: Exploring a Magnificent Temple World",
-        "channel": "Thailand Edits"
-       },
-       "links": [
-        "https://www.thailandee.com/en/visit-thailand/wat-ban-den-chiang-mai-373",
-        "https://en.wikipedia.org/wiki/Mae_Taeng_district"
+        "https://www.chula.ac.th/en/services/darapirom-palace-museum/",
+        "https://bangkokpost.com/travel/1312083/a-lanna-masterpiece"
        ],
        "warning": null,
-       "score": 8,
        "planned": false
+      },
+      {
+       "id": "cm-elephants",
+       "name": "Mae Sa Elephant Camp: The Chang half-day (morning)",
+       "time": "09:00–12:00",
+       "description": "Mae Sa Elephant Camp (Pang Chang Mae Sa), opened in 1976, was for decades one of Chiang Mai's big elephant show and riding camps. On 23 March 2020 the owner removed the riding chairs and ended the shows, and the camp reopened in June 2020 as an observation and feeding venue. It says it cares for 78 elephants: the elderly ones live chain-free at 'The Chang', and the rest stay with their mahouts in the forest above. On The Chang half-day you see the elephant cemetery and a skeleton in the education building, shred grass and mix it with herbal supplements, make tamarind balls in the 'elephant pharmacy', then walk between the groups to feed them and watch them in the stream and mud bath. Guests watch rather than bathe them. It is not a rescue sanctuary like Elephant Nature Park: about two-thirds of the elephants are still managed by mahouts, and campaigners filmed bullhooks and chained calves at its elephant nursery before the 2020 change.",
+       "tips": [
+        "Book The Chang half-day (morning) directly: maesaelephantcamp.com, info@maesaelephantcamp.com or +66 53 206 247. It is by appointment only.",
+        "Ask whether your own driver can bring you (the program includes a hotel pick-up 08:00–08:30 and a return transfer ~12:00); you want to stay in the valley afterwards, not go back to town.",
+        "Walk-in alternative: general admission 08:00–15:00, 300 THB with a fruit basket for feeding, ~2 h. Less hands-on, but no booking needed.",
+        "Wear clothes that can get muddy and closed shoes."
+       ],
+       "hours": "The Chang half-day: arrive 09:00, finish 12:00 (afternoon session 13:00). General admission daily 08:00–15:00. No closure announced for 2 Jan; confirm when booking.",
+       "cost": "The Chang half-day 2,000 THB (~US$59) adult, with drinks and snacks; full day 3,500 THB. General admission 300 THB.",
+       "coords": [
+        18.8998,
+        98.87549
+       ],
+       "from_previous": "Driver from your old-city hotel at ~08:15; 27 km / 30–40 min up Route 107 and the Mae Rim–Samoeng road (Route 1096)",
+       "optional": false,
+       "image": "images/cm-mae-sa-elephant-camp.jpg",
+       "image_credit": "Dennis G. Jarvis, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:DGJ_4108_-_Maesa_Elephant_Camp_(3726037313).jpg",
+       "video": {
+        "id": "eTn2SGcYDqI",
+        "title": "ปางช้างแม่สา เชียงใหม่ 2025",
+        "channel": "Aontou Anya journey"
+       },
+       "links": [
+        "https://maesaelephantcamp.com/the-chang-half-day-program/",
+        "https://www.nationalgeographic.com/animals/article/a-year-without-tourism-crisis-for-thailands-captive-elephants"
+       ],
+       "warning": "Book The Chang now for Sat 2 Jan, the busiest day of the holiday weekend. Ask whether you can arrive by your own car.",
+       "planned": true
       },
       {
        "id": "cm-botanic-garden",
        "name": "Queen Sirikit Botanic Garden & canopy walkway",
-       "time": "15:15–16:30 (only if your driver collects you at the park)",
+       "time": "12:05–14:50 (lunch at the garden café first)",
        "description": "Thailand's leading botanic garden covers about 1,000 hectares of forested hills in the Mae Sa valley, founded in 1993 and named after Queen Sirikit. The highlight is the Canopy Walkway, a ~400 m steel walkway up to 20 m above the forest floor, with a glass-floored section and views across the valley to Doi Suthep–Pui. Below it, a cluster of glasshouses holds orchids, lotus and water plants, desert plants and a tropical rainforest house with a waterfall. The grounds are hilly and spread out, so you drive between areas.",
        "tips": [
-        "Go straight to the Canopy Walkway (signposted 'Canopy Walkway / Glasshouse Complex'), then the glasshouses right next to it.",
-        "Cars pay 100 THB to drive inside — worth it, as walking between areas takes long.",
-        "Be at the canopy walk by ~15:45; staff start closing areas from ~16:30."
+        "Have lunch at the café near the glasshouses first (12:05–12:50), then go to the Canopy Walkway (signposted 'Canopy Walkway / Glasshouse Complex') and the glasshouses next to it.",
+        "Drive between areas inside the garden (cars pay 100 THB); walking between them takes long.",
+        "On weekends the glasshouse car park fills with Thai families by late morning; your driver can drop you and wait."
        ],
-       "hours": "Daily 08:30–17:00 (some sources say 16:30; last entry ~16:00)",
-       "cost": "100 THB (~US$3) foreign adult; car 100 THB, scooter 30 THB",
+       "hours": "Daily 08:30–17:00 (some sources say 16:30); be off the walkway by ~16:15",
+       "cost": "250 THB (~US$7) foreign adult from 1 Oct 2026; car 100 THB; tram 60 THB",
        "coords": [
         18.89003,
         98.86041
        ],
-       "from_previous": "From Wat Ban Den by car, ~35 km / 45 min via Mae Rim and Route 1096 (from town directly: 27 km / 40 min)",
-       "optional": true,
+       "from_previous": "1.8 km / 2 min from the elephant camp, along Route 1096",
+       "optional": false,
        "image": "images/cm-queen-sirikit-botanic-garden.jpg",
        "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Queen_Sirikit_Botanic_Garden_%28III%29.jpg",
        "video": {
@@ -2996,22 +2994,54 @@
        "planned": false
       },
       {
+       "id": "cm-pongyang-coaster",
+       "name": "Pongyang Jungle Coaster",
+       "time": "15:00–15:50",
+       "description": "A two-person gravity cart on a steel rail that twists down a forested hillside on the road up to Mon Cham, reaching about 40 km/h. You control the brake, so it can be as gentle or as fast as you like. The same site runs a zipline course of up to 34 platforms (about an hour) if you want more.",
+       "tips": [
+        "Last entry is 16:00, so arrive by ~15:30 at the latest.",
+        "Ride twice: once to learn the curves, once without the brake.",
+        "The zipline needs about an hour and would cost you time at Mon Cham; only add it if you skip the glasshouses."
+       ],
+       "hours": "Daily ~08:00–17:00, last entry 16:00",
+       "cost": "Coaster ~200–220 THB (~US$6) a ride; zipline packages ~2,400–4,000 THB",
+       "coords": [
+        18.91676,
+        98.82145
+       ],
+       "from_previous": "6.6 km / 10–15 min from the botanic garden, turning off Route 1096 onto the Mon Cham road",
+       "optional": false,
+       "image": null,
+       "image_credit": null,
+       "video": {
+        "id": "6i4MjiafdBI",
+        "title": "🎢 Pongyang Jungle Coaster & Zipline 🇹🇭 | Prices & Is It Worth It?",
+        "channel": "Phill & Fang Around the World"
+       },
+       "links": [
+        "https://www.thaiholidayguide.com/attraction/pong-yaeng-jungle-coaster-zipline/",
+        "https://rcdb.com/14831.htm"
+       ],
+       "warning": null,
+       "planned": false
+      },
+      {
        "id": "cm-mon-cham",
        "name": "Mon Cham (Mon Jam) sunset",
-       "time": "17:00–18:15",
-       "description": "Mon Cham is a ridge at about 1,300 m above the Mae Sa valley where Hmong farmers of the Nong Hoi Royal Project grow flowers, strawberries and vegetables on terraces. Small bamboo viewing platforms, cafés and tent pitches are scattered along the crest, looking west and south over layers of hills; at sunset the valleys fill with blue haze and on cold mornings with mist. On weekdays it is calm; weekends and the New Year holiday bring crowds of Thai campers, so expect a busy ridge on Sat 2 Jan. Have a hot drink at one of the cafés, then head down for dinner at the Wua Lai market.",
+       "time": "16:30–18:15",
+       "description": "Mon Cham is a ridge at about 1,300 m above the Mae Sa valley, on land of the Nong Hoi Royal Project, where Hmong farmers who once grew opium now grow flowers, strawberries, herbs and vegetables on terraces. Arrive in the late afternoon to walk the flower terraces of the Royal Project (~40 THB), then find a spot on one of the small bamboo viewing platforms along the crest, looking west and south over layers of hills. At sunset the valleys fill with blue haze. Weekends and the New Year holiday bring crowds of Thai campers, so expect a busy ridge on Sat 2 Jan. Have a hot drink at one of the cafés, then head down for dinner at the Wua Lai market.",
        "tips": [
         "Walk to the far end of the ridge, past the first cafés, for the quietest terraces facing west.",
         "Bring a warm layer: it is ~10 °C cooler than town after sunset.",
-        "Leave by ~18:15 so the driver tackles the steep upper road soon after dark; back at Wua Lai Road ~19:30."
+        "Leave by ~18:15 so the driver tackles the steep road soon after dark; back at Wua Lai Road ~19:30."
        ],
-       "hours": "Open daily; best 16:30–18:30 (sunset ~18:04)",
-       "cost": "Entry ~20–30 THB (US$1); drinks/snacks 40–150 THB",
+       "hours": "Ridge open all day; Royal Project flower plots ~07:00–18:00; sunset ~18:04",
+       "cost": "Ridge free; flower plots ~40 THB; drinks/snacks 40–150 THB",
        "coords": [
         18.93952,
         98.8215
        ],
-       "from_previous": "By car ~45 km / 1h10 from Wat Ban Den via Mae Rim and the Mae Sa road (Route 1096), last 6 km steep; from the Botanic Garden 15 km / 30 min",
+       "from_previous": "3 km / 6 min from the coaster, but allow 30–45 min: the Mon Cham road queues on holiday weekends",
        "optional": false,
        "image": "images/cm-mon-cham.jpg",
        "image_credit": "::::=UT=::::, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%88%E0%B9%88%E0%B8%A1_%E0%B8%95%E0%B8%B3%E0%B8%9A%E0%B8%A5_%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%81%E0%B8%A3%E0%B8%A1_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94_%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2_-_panoramio.jpg",
@@ -3023,9 +3053,9 @@
        "links": [
         "https://en.wikipedia.org/wiki/Mon_Cham"
        ],
-       "warning": "Steep road; go by car with driver rather than scooter after dark.",
+       "warning": "Holiday queues on the last 3 km; go by car with driver rather than scooter after dark.",
        "score": 7,
-       "planned": false
+       "planned": true
       },
       {
        "id": "cm-silver-temple",
@@ -3043,7 +3073,7 @@
         18.77854,
         98.98332
        ],
-       "from_previous": "Driver drops you at Wua Lai Road, ~1h15 / 45 km from Mon Cham (allow longer with holiday traffic)",
+       "from_previous": "Driver drops you at Wua Lai Road, ~39 km / 50 min from Mon Cham (allow 70–75 min with holiday traffic)",
        "optional": false,
        "image": "images/cm-silver-temple.jpg",
        "image_credit": "Michael Jenselius from Chiang Mai, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Wat_Si_Suphan,_Chiang_Mai.jpg",
@@ -4719,6 +4749,13 @@
   }
  ],
  "backup_ideas": [
+  {
+   "name": "Wat Ban Den (Wat Den Sali Si Mueang Kaen)",
+   "region": "Chiang Mai",
+   "score": 8,
+   "note": "",
+   "blurb": "A sprawling hillside temple complex of dazzling Lanna-style halls, gilded roofs and 12 zodiac chedis, built over decades by a revered local abbot. Locals visit their birth-year chedi; you wander between ornate wooden and mirrored buildings with mountain views behind."
+  },
   {
    "name": "Khao Sok: Cheow Lan Lake floating bungalows",
    "region": "Wildcards",

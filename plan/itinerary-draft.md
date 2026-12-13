@@ -117,10 +117,10 @@ Wed 6 Jan: BKK → Chiang Mai. Default: morning flight. Option: overnight sleepe
 5. cm-wat-chedi-luang — Wat Chedi Luang & Wat Phan Tao after dark [9]
 
 ### CM2 · Thu 7 Jan · Mae Taeng & Mae Rim valleys
-1. cm-elephants — ethical elephant half-day (planned) — Mae Taeng area
-2. cm-wat-ban-den — Wat Ban Den [8]
+1. cm-elephants — Mae Sa Elephant Camp, The Chang half-day (planned) — Mae Sa valley
+2. cm-pongyang-coaster — Pongyang Jungle Coaster
 3. cm-botanic-garden — Queen Sirikit Botanic Garden & canopy walkway [7]
-4. cm-mon-cham — Mon Cham sunset [7]
+4. cm-mon-cham — Mon Cham sunset [7] (planned)
 (Transport: scooter or private driver for the day)
 
 ### CM3 · Fri 8 Jan · Doi Suthep (planned)
