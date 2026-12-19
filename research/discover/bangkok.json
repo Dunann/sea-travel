@@ -1,0 +1,750 @@
+[
+  {
+    "id": "bkk-d-wat-benchamabophit",
+    "region": "Bangkok",
+    "name": "Wat Benchamabophit (the Marble Temple)",
+    "area": "Dusit, Bangkok",
+    "distance": "15–20 min by taxi from the Old Town",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "grand",
+      "sacred",
+      "quiet"
+    ],
+    "blurb": "King Chulalongkorn's 1899 royal temple is built of white Carrara marble, with stacked orange-and-gold roofs and stained-glass windows in the ordination hall. Behind it, a cloister holds 52 Buddha images in every regional style, from India to Japan. It sits in the leafy royal Dusit quarter, a world away from the Grand Palace crowds.",
+    "why": "The same refined late-royal style as Wat Ratchabophit (one of your 8s), but bigger and brighter, and calm in the early morning.",
+    "touristiness": 3,
+    "time_needed": "1–1.5 h",
+    "getting_there": "Taxi or Grab from the Old Town, 15–20 min, about 80–120 THB.",
+    "cost": "50 THB for foreigners (some sources say 100 THB; unconfirmed)",
+    "best_time": "About 08:00–17:00 daily (sources vary; one says 10:00 start on Sundays and holidays). Go early for empty marble courtyards and soft light. Open on all the traveler's dates; 31 Dec may be busier.",
+    "coords": [
+      13.76617,
+      100.51381
+    ],
+    "image": "images/discover/bkk-d-wat-benchamabophit.jpg",
+    "image_credit": "Kriengsak Jirasirirojanakorn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Benjamabophit1.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Benchamabophit",
+      "https://www.thaizer.com/the-marble-temple-wat-benchamabophit-bangkok/",
+      "https://yourthaiguide.com/bangkok-big-list-of-entry-fees"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-ratchaorasaram",
+    "region": "Bangkok",
+    "name": "Wat Ratchaorasaram (Wat Ratcha Orot)",
+    "area": "Chom Thong, Thonburi side of Bangkok",
+    "distance": "30–45 min by taxi from the centre",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "quiet",
+      "sacred",
+      "local",
+      "unusual"
+    ],
+    "blurb": "The first temple Rama III built in his Chinese-Thai style: no flame-shaped roof finials, but gables covered in Chinese porcelain mosaics, stone guardian statues shipped from China, and porcelain flower decoration. It stands by Khlong Bang Khun Thian in an ordinary Thonburi neighbourhood and is usually close to empty.",
+    "why": "A royal temple of real grandeur that almost no foreigners visit, in a style you will not see at the big three temples.",
+    "touristiness": 1,
+    "time_needed": "1 h",
+    "getting_there": "Taxi or Grab from Silom or the Old Town, 30–45 min, about 150–250 THB.",
+    "cost": "Free",
+    "best_time": "About 08:00–17:00 daily (secondary sources only). Morning or late afternoon light. Open on all the traveler's dates.",
+    "coords": [
+      13.70245,
+      100.46449
+    ],
+    "image": "images/discover/bkk-d-wat-ratchaorasaram.jpg",
+    "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:หน้าวัดราชโอรส2.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/wat-ratchaorasaram-ratchaworawihan/",
+      "https://www.lovethailand.org/travel/en/17-Bangkok/934-Wat-Ratcha-Orasaram-Ratchaworawihan.html"
+    ]
+  },
+  {
+    "id": "bkk-d-phaya-thai-palace",
+    "region": "Bangkok",
+    "name": "Phaya Thai Palace (Phra Ratchawang Phaya Thai)",
+    "area": "Ratchathewi, Bangkok (inside Phramongkutklao Hospital grounds)",
+    "distance": "10 min walk from BTS Victory Monument",
+    "category": "Architecture",
+    "tags": [
+      "palace",
+      "colonial",
+      "grand",
+      "quiet",
+      "garden"
+    ],
+    "blurb": "A fairy-tale group of Gothic, Romanesque and Art Nouveau halls with a pointed red-roofed tower, begun in 1909 and expanded by King Vajiravudh. It later became a luxury hotel and is now hidden inside a military hospital. Weekend guided tours take you through painted throne halls and royal rooms; the old palace café, Café de Norasingha, still serves coffee in an original hall.",
+    "why": "A grand, little-known royal palace in the middle of Bangkok that feels like a secret, and the tour day fits your Sunday.",
+    "touristiness": 2,
+    "time_needed": "2–3 h",
+    "getting_there": "BTS to Victory Monument, then a 10-min walk into Phramongkutklao Hospital; or taxi.",
+    "cost": "Small fee or donation for the guided tour (40–60 THB reported; some sources say free; unconfirmed)",
+    "best_time": "Guided tours mainly Sat–Sun at about 09:30 and 13:30 (arrive 15 min early). Of the traveler's dates only Sun 27 Dec fits; call +66 2 354 7987 to confirm, as holiday schedules can change.",
+    "coords": [
+      13.76882,
+      100.53291
+    ],
+    "image": "images/discover/bkk-d-phaya-thai-palace.jpg",
+    "image_credit": "Berry, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Payathai_palace.jpg",
+    "links": [
+      "https://yourthaiguide.com/phaya-thai-palace-tourist-faq/",
+      "https://www.bangkokpost.com/travel/2058527/hidden-in-plain-sight",
+      "https://en.wikipedia.org/wiki/Phaya_Thai_Palace"
+    ]
+  },
+  {
+    "id": "bkk-d-suan-pakkad-palace",
+    "region": "Bangkok",
+    "name": "Suan Pakkad Palace (Wang Suan Phakkat)",
+    "area": "Ratchathewi, Bangkok",
+    "distance": "5 min walk from BTS Phaya Thai",
+    "category": "Museums & art",
+    "tags": [
+      "palace",
+      "garden",
+      "museum",
+      "art",
+      "quiet"
+    ],
+    "blurb": "Eight traditional teak houses on stilts in a shady garden beside a busy road, once a prince's home and now a private museum. The highlight is the Lacquer Pavilion, a small Ayutthaya-era building rescued from a temple, its walls covered in black-and-gold scenes of the Buddha's life and the Ramayana. Other houses hold Ban Chiang pottery and old Thai furniture and art.",
+    "why": "An unhurried, peaceful slice of old Siam in the city centre, with one of the finest surviving pieces of Ayutthaya art.",
+    "touristiness": 2,
+    "time_needed": "1–1.5 h",
+    "getting_there": "BTS to Phaya Thai, 5-min walk along Si Ayutthaya Road. Pairs well with Phaya Thai Palace (about 1.5 km away).",
+    "cost": "About 100 THB for foreigners",
+    "best_time": "Daily about 09:00–16:00. Morning is quietest. Open on the traveler's dates (check 31 Dec, a public holiday).",
+    "coords": [
+      13.75683,
+      100.5371
+    ],
+    "image": "images/discover/bkk-d-suan-pakkad-palace.jpg",
+    "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Suan_Pakkad_Palace_(II).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Suan_Pakkad_Palace",
+      "https://www.thaizer.com/suan-pakkad-palace-and-museum-bangkok/",
+      "https://museumthailand.com/en/museum/Suan-pakkad-palace-museum"
+    ]
+  },
+  {
+    "id": "bkk-d-assumption-cathedral",
+    "region": "Bangkok",
+    "name": "Assumption Cathedral (Asanawihan Atsamchan)",
+    "area": "Bang Rak, by the Oriental pier",
+    "distance": "10 min walk from BTS Saphan Taksin",
+    "category": "Architecture",
+    "tags": [
+      "colonial",
+      "grand",
+      "sacred",
+      "quiet"
+    ],
+    "blurb": "A red-brick and cream Romanesque cathedral from 1919, standing in a tiled square just behind the Mandarin Oriental and the old East Asiatic Company building. Inside, a deep-blue vaulted ceiling with gold stars arches over marble altars brought from France. Around it are the old French mission buildings of Bangkok's riverside trading quarter.",
+    "why": "A surprising, cool and silent European interior a few steps from the river, good for soaking up the old trading-port atmosphere.",
+    "touristiness": 2,
+    "time_needed": "30–45 min",
+    "getting_there": "BTS to Saphan Taksin, walk 10 min up Charoen Krung to Soi 40; or Chao Phraya boat to Oriental pier (N1).",
+    "cost": "Free",
+    "best_time": "Weekdays about 08:30–17:00; weekends possibly only to 12:00 (sources differ). Best on a weekday morning (28–30 Dec); Christmas decorations may still be up. Cover shoulders and knees; avoid Mass times.",
+    "coords": [
+      13.72311,
+      100.51514
+    ],
+    "image": "images/discover/bkk-d-assumption-cathedral.jpg",
+    "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Assumption_Cathedral_Bangkok_2023-10_อาสนวิหารอัสสัมชัญ.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Assumption_Cathedral,_Bangkok",
+      "https://timeout.com/bangkok/attractions/assumption-cathedral",
+      "https://theo-courant.com/en/assumption-cathedral-bangkok/"
+    ]
+  },
+  {
+    "id": "bkk-d-lhong-1919",
+    "region": "Bangkok",
+    "name": "Lhong 1919",
+    "area": "Khlong San, Thonburi riverbank",
+    "distance": "Short cross-river ferry from Si Phraya or Sathorn",
+    "category": "Neighbourhoods & life",
+    "tags": [
+      "river",
+      "street-life",
+      "art",
+      "sunset",
+      "local"
+    ],
+    "blurb": "A U-shaped Chinese steamship pier and merchant house from the 1850s, restored with its faded Chinese wall paintings intact. At its heart is a working shrine to Mazu, the sea goddess, facing the river. The old warehouses now hold small shops and cafés, and the waterfront is a fine place to watch boats and the Chinatown skyline at dusk.",
+    "why": "History and river atmosphere in one place, on the quiet side of the river opposite Talat Noi.",
+    "touristiness": 3,
+    "time_needed": "1–1.5 h",
+    "getting_there": "Cross-river ferry from Si Phraya or Tha Sathorn, or a short taxi ride from ICONSIAM (about 1 km).",
+    "cost": "Free",
+    "best_time": "Mazu shrine about 09:00–18:00; complex roughly 10:00–20:00 (sources vary). Late afternoon into sunset. Open on the traveler's dates; close to the New Year's Eve ICONSIAM plan, but expect big crowds nearby that night.",
+    "coords": [
+      13.7341,
+      100.508
+    ],
+    "image": "images/discover/bkk-d-lhong-1919.jpg",
+    "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:LHONG_1919_(II).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Lhong_1919",
+      "https://bangkokpost.com/life/social-and-lifestyle/2801438/faith-and-fortune",
+      "https://www.timeout.com/bangkok/attractions/lhong-1919"
+    ]
+  },
+  {
+    "id": "bkk-d-erawan-museum",
+    "region": "Bangkok",
+    "name": "Erawan Museum (Chang Erawan)",
+    "area": "Samut Prakan, southern edge of Bangkok",
+    "distance": "45–60 min by BTS from Siam",
+    "category": "Museums & art",
+    "tags": [
+      "unusual",
+      "grand",
+      "art",
+      "sacred",
+      "museum"
+    ],
+    "blurb": "A 29-metre, 250-tonne bronze three-headed elephant stands on top of a pink building, and you can climb inside it. The lower floor holds antiques; the middle floor is a dazzling hall of stained glass, ceramics and twisting staircases; a spiral stair leads up into the elephant's belly, a dark shrine to the Buddha. It was made by the same collector who built the Ancient City.",
+    "why": "One of the strangest and most striking buildings near Bangkok, and it sits right next to your Ancient City day.",
+    "touristiness": 3,
+    "time_needed": "1.5–2 h",
+    "getting_there": "BTS Sukhumvit line to Chang Erawan station (E17), then a 5-min walk. About 45–60 min from Siam.",
+    "cost": "500 THB adult on the official rate page (online resellers often cheaper)",
+    "best_time": "Daily 09:00–18:00, ticket counter closes 17:00. Late afternoon, when the sun lights the stained-glass ceiling. Open on all the traveler's dates.",
+    "coords": [
+      13.6285,
+      100.58954
+    ],
+    "image": "images/discover/bkk-d-erawan-museum.jpg",
+    "image_credit": "::::=UT=::::, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ช้างเอราวัณ_Sunset@ERAWAN_-_panoramio.jpg",
+    "links": [
+      "https://www.erawanmuseum.com/en/rate/",
+      "https://www.timeout.com/bangkok/attractions/erawan-museum",
+      "https://en.wikipedia.org/wiki/Erawan_Museum"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-asokaram",
+    "region": "Bangkok",
+    "name": "Wat Asokaram (Phra Thutangkha Chedi)",
+    "area": "Bang Pu, Samut Prakan, on the Gulf coast",
+    "distance": "About 1 h by car from central Bangkok",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "sea",
+      "quiet",
+      "sacred",
+      "sunset"
+    ],
+    "blurb": "A forest-tradition meditation monastery on the edge of the Gulf of Thailand, crowned by a stepped white chedi ringed by smaller white spires. A walkway leads from behind the temple through mangroves towards the sea. The place is used for meditation, so it is hushed, with monks in ochre crossing the white terraces.",
+    "why": "A grand, snow-white temple by the sea that feels nothing like the city an hour away, and very few foreigners make it here.",
+    "touristiness": 1,
+    "time_needed": "1–2 h",
+    "getting_there": "BTS to Kheha (end of the Sukhumvit line), then a 10-min taxi; or Grab from the centre, about 1 h, 350–450 THB. Close to Bang Pu, already on your plan, so it can join that day.",
+    "cost": "Free",
+    "best_time": "About 06:00/08:00–16:30/17:00 (sources vary). Late afternoon for warm light on the white chedi. Open on all the traveler's dates; keep quiet, it is a meditation centre.",
+    "coords": [
+      13.54746,
+      100.60797
+    ],
+    "image": "images/discover/bkk-d-wat-asokaram.jpg",
+    "image_credit": "PhotobyTawat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PhotobyTawat29102017-7-1.jpg",
+    "links": [
+      "https://theo-courant.com/en/wat-asokaram-samut-prakan-white-temple-near-bangkok/",
+      "https://ajarn.com/blogs/bangkok-phil/walk-along-coast-samut-prakan",
+      "https://www.lovethailand.org/travel/en/30-Samut-Prakan/1952-Wat-Asokaram.html"
+    ]
+  },
+  {
+    "id": "bkk-d-chulachomklao-fort",
+    "region": "Bangkok",
+    "name": "Phra Chulachomklao Fort and HTMS Maeklong",
+    "area": "Phra Samut Chedi, mouth of the Chao Phraya River",
+    "distance": "About 1 h by car from central Bangkok",
+    "category": "History & temples",
+    "tags": [
+      "ruin",
+      "river",
+      "sea",
+      "quiet",
+      "unusual"
+    ],
+    "blurb": "The naval fort where Siamese gunners fired on French gunboats in the 1893 Paknam Incident. You can walk through the vaulted cannon bunkers and see the original 1890s guns, then look over HTMS Maeklong, a 1937 warship preserved in a moat. A boardwalk runs through mangroves towards the river mouth, where the Chao Phraya meets the sea.",
+    "why": "An empty, atmospheric piece of history at the very end of the river you will watch the fireworks over.",
+    "touristiness": 1,
+    "time_needed": "1.5–2 h",
+    "getting_there": "Grab from the centre, about 50–60 min, 350–450 THB.",
+    "cost": "Free (donation or small fee may apply for the ship)",
+    "best_time": "About 08:00–16:00 daily (some listings say to 18:00; unconfirmed). Morning or late afternoon. Open on the traveler's dates; call +66 2 475 6260 to confirm.",
+    "coords": [
+      13.53783,
+      100.58377
+    ],
+    "image": "images/discover/bkk-d-chulachomklao-fort.jpg",
+    "image_credit": "Kittipong khunnen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chulachomklao_Fort_04.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Chulachomklao_Fort",
+      "https://en.wikipedia.org/wiki/HTMS_Maeklong",
+      "https://www.museumthailand.com/en/museum/Naval-Historical-Park"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-chaloem-phra-kiat",
+    "region": "Bangkok",
+    "name": "Wat Chaloem Phra Kiat and old Nonthaburi by river boat",
+    "area": "Nonthaburi, west bank of the Chao Phraya",
+    "distance": "About 1 h by Chao Phraya Express boat from central Bangkok",
+    "category": "Neighbourhoods & life",
+    "tags": [
+      "temple",
+      "river",
+      "boat",
+      "quiet",
+      "local"
+    ],
+    "blurb": "Ride the express boat upriver to its last stop at Nonthaburi, where an old wooden provincial hall stands by the pier. Cross the river by ferry to Wat Chaloem Phra Kiat, built by Rama III in honour of his mother inside white crenellated walls, with a tall white-columned ordination hall and Chinese-influenced decoration. Its riverside garden is a calm place to sit as evening chanting begins.",
+    "why": "Combines a long river journey with a royal temple almost no tourists reach.",
+    "touristiness": 1,
+    "time_needed": "Half a day",
+    "getting_there": "Chao Phraya Express boat (orange or green flag) to Nonthaburi pier (N30), about 1 h, 16–33 THB; then the cross-river ferry and a short walk or motorbike taxi.",
+    "cost": "Free (boat fares only)",
+    "best_time": "Temple about 08:00–17:00 (sources vary). Go mid-afternoon for evening chanting, and catch a boat back before the last departures. Express boats run less often on weekends and holidays (27 and 31 Dec).",
+    "coords": [
+      13.84786,
+      100.48429
+    ],
+    "image": "images/discover/bkk-d-wat-chaloem-phra-kiat.jpg",
+    "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:พระอุโบสถวัดเฉลิมพระเกียรติวรวิหาร2.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Chaloem_Phra_Kiat_Worawihan",
+      "https://bangkokpost.com/life/travel/400744/a-town-of-temples",
+      "https://www.thaiholidayguide.com/attraction/wat-chaloem-phra-kiat-worawiharn"
+    ]
+  },
+  {
+    "id": "bkk-d-phutthamonthon",
+    "region": "Bangkok",
+    "name": "Phutthamonthon (Buddhist park and walking Buddha)",
+    "area": "Salaya, Nakhon Pathom",
+    "distance": "40–60 min by car west of Bangkok",
+    "category": "Nature & views",
+    "tags": [
+      "sacred",
+      "garden",
+      "quiet",
+      "grand",
+      "bike"
+    ],
+    "blurb": "A 400-hectare Buddhist park centred on a 15.87-metre walking Buddha, said to be the tallest freestanding one in the world. Around it are lotus lakes, a hall with the whole Buddhist canon carved on marble slabs, and long tree-lined paths. On big Buddhist holidays thousands walk around it by candlelight.",
+    "why": "Vast, calm and green, with a monumental centrepiece: the kind of peaceful place you rate highly.",
+    "touristiness": 1,
+    "time_needed": "2–3 h",
+    "getting_there": "Grab from the centre, 40–60 min, 350–500 THB. The park is large; walk part of the 6 km loop or ask locally about bicycles.",
+    "cost": "Free",
+    "best_time": "Daily about 05:00–19:00 (some listings shorter). Early morning or late afternoon; leave before dark (little lighting, mosquitoes). Open on all the traveler's dates.",
+    "coords": [
+      13.77684,
+      100.32096
+    ],
+    "image": "images/discover/bkk-d-phutthamonthon.jpg",
+    "image_credit": "Leelaryonkul, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vesak_day_at_Buddha_Monthon,_Thailand.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Phutthamonthon",
+      "https://www.timeout.com/bangkok/attractions/phutthamonthon-park",
+      "https://www.lovethailand.org/travel/en/22-Nakhon-Pathom/1747-Buddhamonthon.html"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-niwet-thammaprawat",
+    "region": "Bangkok",
+    "name": "Wat Niwet Thammaprawat (the Gothic temple)",
+    "area": "Bang Pa-In, Ayutthaya province",
+    "distance": "About 1 h 15 by car north of Bangkok",
+    "category": "Architecture",
+    "tags": [
+      "temple",
+      "unusual",
+      "river",
+      "quiet",
+      "grand"
+    ],
+    "blurb": "A Buddhist temple finished in 1878 to look exactly like a Gothic church: pointed arches, a spire, stained-glass windows, even a stained-glass portrait of King Chulalongkorn. It sits on an island in the Chao Phraya, and you reach it in a small cable car run by the monks, swinging across the river.",
+    "why": "Possibly the oddest temple in Thailand, with an adventurous little crossing, right on the way to the Ayutthaya day already on your plan.",
+    "touristiness": 2,
+    "time_needed": "45 min–1 h",
+    "getting_there": "Car or Grab, about 1 h 15 (600–900 THB), or train to Bang Pa-In; the cable car leaves from beside the Bang Pa-In Palace car park.",
+    "cost": "Free (donation for the cable car)",
+    "best_time": "About 08:00–17:00/18:00 daily (sources vary). Open on all the traveler's dates. Easy to fit on the way to or from Ayutthaya.",
+    "coords": [
+      14.23265,
+      100.57649
+    ],
+    "image": "images/discover/bkk-d-wat-niwet-thammaprawat.jpg",
+    "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:พระอุโบสถวัดนิเวศธรรมประวัติราชวรวิหาร.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Niwet_Thammaprawat",
+      "https://thesmartlocal.com/thailand/wat-niwet-thammaprawat",
+      "https://www.thaizer.com/cable-car-across-chao-phraya-river-unique-temple-ayutthaya/"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-chedi-hoi",
+    "region": "Bangkok",
+    "name": "Wat Chedi Hoi (the fossil-shell temple)",
+    "area": "Lat Lum Kaeo, Pathum Thani",
+    "distance": "About 1 h by car north of Bangkok",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "unusual",
+      "local",
+      "quiet"
+    ],
+    "blurb": "Digging on this site, 50 km from today's coast, turned up huge fossil oyster shells left from when the sea reached this far inland. The monks built walls, a chedi and shrines entirely out of the fossil shells, some the size of dinner plates. Thai visitors come to make wishes at the shell chedi.",
+    "why": "A genuine 'wait, that exists?' place, geology and faith in one, with almost no foreign visitors.",
+    "touristiness": 1,
+    "time_needed": "1 h",
+    "getting_there": "Car or Grab, about 1 h, 500–700 THB. Can be combined with Wat Phra Dhammakaya (about 30 km) in one half-day.",
+    "cost": "Free",
+    "best_time": "About 07:00/08:00–16:30/17:00 daily (sources vary). Morning. Open on all the traveler's dates.",
+    "coords": [
+      14.11463,
+      100.38509
+    ],
+    "image": "images/discover/bkk-d-wat-chedi-hoi.jpg",
+    "image_credit": "กสิณธร ราชโอรส (Kasinthon Ratchaoros), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:วัดเจดีย์หอย_อ.ลาดหลุมแก้ว_จ.ปทุมธานี.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/wat-chedi-hoi",
+      "https://www.lovethailand.org/travel/en/25-Pathum-Thani/1908-Wat-Chedi-Hoi.html"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-phra-dhammakaya",
+    "region": "Bangkok",
+    "name": "Wat Phra Dhammakaya (the Dhammakaya Cetiya)",
+    "area": "Khlong Luang, Pathum Thani",
+    "distance": "About 1 h by car north of Bangkok",
+    "category": "Architecture",
+    "tags": [
+      "modern-architecture",
+      "grand",
+      "sacred",
+      "unusual"
+    ],
+    "blurb": "A giant golden dome covered with hundreds of thousands of small Buddha images sits on a vast stepped platform built for crowds of hundreds of thousands. The whole complex is laid out on a huge scale, like a space-age city of meditation halls. It belongs to a wealthy and controversial modern Buddhist movement, which adds to the strangeness.",
+    "why": "A modern marvel on a scale that is hard to believe, and a side of Thai Buddhism most visitors never see.",
+    "touristiness": 1,
+    "time_needed": "1.5–2 h",
+    "getting_there": "Car or Grab, about 1 h, 500–700 THB. Pair with Wat Chedi Hoi.",
+    "cost": "Free",
+    "best_time": "Unconfirmed for independent foreign visitors: the grounds are described as open to the public, and Sunday (27 Dec) is the main weekly gathering day; the temple's own page welcomes visitors. Expect a very large New Year's Eve ceremony on 31 Dec. Dress modestly (white is common).",
+    "coords": [
+      14.08246,
+      100.64744
+    ],
+    "image": "images/discover/bkk-d-wat-phra-dhammakaya.jpg",
+    "image_credit": "Honey Kochphon Onshawee, CC0, https://commons.wikimedia.org/wiki/File:The_Dhammakaya_Cetiya.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Dhammakaya_Temple",
+      "https://dhammakaya.or.th/activities/regular-activities/sunday-activities",
+      "https://theo-courant.com/en/wat-phra-dhammakaya-temple-bangkok/"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-muang",
+    "region": "Bangkok",
+    "name": "Wat Muang and the Great Buddha of Thailand",
+    "area": "Wiset Chai Chan, Ang Thong",
+    "distance": "About 1 h 45 by car north of Bangkok",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "grand",
+      "unusual",
+      "village"
+    ],
+    "blurb": "The tallest Buddha in Thailand, a 92-metre golden seated figure rising out of the rice fields, visible from miles away. Around it are a glass-mosaic ordination hall, a giant hand you can touch, and a vivid 'hell garden' of statues showing sinners being punished. Ang Thong is a quiet farming province few foreigners visit.",
+    "why": "Pure scale and surprise in the countryside, about 50 km from Ayutthaya.",
+    "touristiness": 2,
+    "time_needed": "1–1.5 h",
+    "getting_there": "Car or hired driver, about 1 h 45 (110 km), 1,500–2,000 THB one way; or combine with Ayutthaya in a driver day.",
+    "cost": "Free",
+    "best_time": "Roughly 07:00/09:00 to 17:00 daily (sources vary). Morning for sun on the Buddha's face. Open on all the traveler's dates.",
+    "coords": [
+      14.59298,
+      100.37876
+    ],
+    "image": "images/discover/bkk-d-wat-muang.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ang_Thong_-_Wiset_Chai_Chan_(2024)_Great_Buddha_of_Thailand,_Wat_Muang_-_img_01.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Great_Buddha_of_Thailand",
+      "https://atlasobscura.com/places/thailands-biggest-buddha",
+      "https://www.thaiholidayguide.com/attraction/wat-muang/"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-phra-phutthabat",
+    "region": "Bangkok",
+    "name": "Wat Phra Phutthabat (Temple of the Buddha's Footprint)",
+    "area": "Phra Phutthabat, Saraburi",
+    "distance": "About 2 h by car north-east of Bangkok",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "grand",
+      "sacred",
+      "mountain",
+      "quiet"
+    ],
+    "blurb": "One of Thailand's most sacred royal temples, built around a footprint in the rock that Ayutthaya kings travelled here to honour. Naga-lined stairs climb to a gilded, mirror-tiled mondop on a hilltop, with forested limestone hills behind. It is busy with Thai pilgrims but rarely with foreigners.",
+    "why": "A grand royal pilgrimage site with a hilltop setting, as ornate as anything in Bangkok without the tourist crowds.",
+    "touristiness": 1,
+    "time_needed": "1.5 h",
+    "getting_there": "Car or hired driver, about 2 h (130 km), 2,000–2,500 THB one way. Can be combined with Wat Muang on a long day.",
+    "cost": "Free",
+    "best_time": "Roughly 08:00–17:00 daily (sources vary). Weekday mornings are quietest (28–30 Dec). Cover shoulders and knees.",
+    "coords": [
+      14.71847,
+      100.78844
+    ],
+    "image": "images/discover/bkk-d-wat-phra-phutthabat.jpg",
+    "image_credit": "กสิณธร ราชโอรส (Kasinthon Ratchaoros), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:วัดพระพุทธบาทราชวรมหาวิหาร_อ.พระพุทธบาท_จ.สระบุรี_(12).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Phra_Phutthabat",
+      "https://www.thaiholidayguide.com/attraction/wat-phra-phutthabat-ratchaworamahawihan/"
+    ]
+  },
+  {
+    "id": "bkk-d-khao-ngu-stone-park",
+    "region": "Bangkok",
+    "name": "Khao Ngu Stone Park",
+    "area": "Mueang Ratchaburi",
+    "distance": "About 1 h 45 by car west of Bangkok",
+    "category": "Nature & views",
+    "tags": [
+      "nature",
+      "lake",
+      "mountain",
+      "cave",
+      "adventure"
+    ],
+    "blurb": "Jagged limestone cliffs rise straight out of a green lake, linked by a suspension bridge and a lakeside walk. Hermit caves in the cliffs hold Dvaravati-era Buddha reliefs carved into the rock more than 1,000 years ago. At dusk, columns of bats pour out of the mountain.",
+    "why": "Dramatic scenery, old rock carvings and a touch of adventure, with mostly Thai weekend visitors.",
+    "touristiness": 1,
+    "time_needed": "2–3 h",
+    "getting_there": "Car or hired driver, about 1 h 45 (100 km), 1,500–2,000 THB one way; or train to Ratchaburi and a 15-min taxi. Pair with Tham Khao Bin (about 12 km).",
+    "cost": "Free (paddle boats about 40–60 THB)",
+    "best_time": "About 08:00/09:00–17:00/18:00 (sources vary). Arrive around 16:00 to stay for the bat flight at about 17:30–18:00. Open on all the traveler's dates.",
+    "coords": [
+      13.56903,
+      99.77565
+    ],
+    "image": "images/discover/bkk-d-khao-ngu-stone-park.jpg",
+    "image_credit": "Panuwat Tansui, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:สะพานแขวนเทือกเขางู.jpg",
+    "links": [
+      "https://yourthaiguide.com/khao-ngu-stone-park-limestone-scenery-and-ancient-carvings/",
+      "https://www.bangkokpost.com/life/social-and-lifestyle/1831764/a-stones-throw",
+      "https://www.thaiholidayguide.com/attraction/khao-ngu-stone-park/"
+    ]
+  },
+  {
+    "id": "bkk-d-tham-khao-bin",
+    "region": "Bangkok",
+    "name": "Tham Khao Bin (Khao Bin Cave)",
+    "area": "Hin Kong, Ratchaburi",
+    "distance": "About 2 h by car west of Bangkok",
+    "category": "Adventure",
+    "tags": [
+      "cave",
+      "adventure",
+      "nature",
+      "quiet"
+    ],
+    "blurb": "A large limestone cave of several chambers full of stalactites and stalagmites, some shaped like animals and curtains, lit in colour. Local staff and volunteer guides lead you down through the rooms, sometimes stooping through low passages. It is cool and silent inside, a contrast to the hot plains outside.",
+    "why": "A real cave adventure within reach of Bangkok, and an easy add-on to Khao Ngu.",
+    "touristiness": 1,
+    "time_needed": "1 h",
+    "getting_there": "Car or hired driver, about 2 h (110 km); about 12 km from Khao Ngu Stone Park along Route 3087.",
+    "cost": "20 THB adult; tip the volunteer guide",
+    "best_time": "About 08:00–16:30 (weekends and holidays to 17:00; sources vary). Open on all the traveler's dates. Wear shoes with grip.",
+    "coords": [
+      13.59236,
+      99.66683
+    ],
+    "image": "images/discover/bkk-d-tham-khao-bin.jpg",
+    "image_credit": "Ahoerstemeier, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Khao_Binn_2.jpg",
+    "links": [
+      "https://showcaves.com/english/th/showcaves/KhaoBin.html",
+      "https://www.thaiholidayguide.com/attraction/khao-bin-cave/",
+      "https://thailandtourismdirectory.go.th/en/attraction/1507"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-bang-kung",
+    "region": "Bangkok",
+    "name": "Wat Bang Kung (the temple inside a tree)",
+    "area": "Bang Khonthi, Samut Songkhram",
+    "distance": "About 1 h 20 by car south-west of Bangkok",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "forest",
+      "unusual",
+      "sacred",
+      "river"
+    ],
+    "blurb": "A small brick ordination hall from the late Ayutthaya period, completely swallowed by the roots of banyan and bodhi trees, so the walls seem to be made of living wood. Inside, a golden Buddha sits in the green half-light. The grounds were once a camp of the Thai army fighting the Burmese, recalled by a large garden of statues of Thai boxers.",
+    "why": "Like a small Angkor tree temple an hour from Bangkok, a place of real atmosphere.",
+    "touristiness": 2,
+    "time_needed": "1 h",
+    "getting_there": "Car or Grab, about 1 h 20 (75 km), 900–1,200 THB one way. It is near Amphawa (which you ruled out), so go for this on its own.",
+    "cost": "Free",
+    "best_time": "About 08:00–16:30 daily. Morning, before Thai day-trippers. Open on all the traveler's dates.",
+    "coords": [
+      13.44611,
+      99.94108
+    ],
+    "image": "images/discover/bkk-d-wat-bang-kung.jpg",
+    "image_credit": "Khunkay, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_bangkung_02.jpg",
+    "links": [
+      "https://www.travelfish.org/sight_profile/thailand/bangkok_and_surrounds/samut_songkram/amphawa/1635",
+      "https://www.thaiholidayguide.com/attraction/wat-bang-kung/",
+      "https://www.nomadays.com/destinations/thailand/guide/wat-bang-kung"
+    ]
+  },
+  {
+    "id": "bkk-d-dragon-descendants-museum",
+    "region": "Bangkok",
+    "name": "Dragon Descendants Museum",
+    "area": "Mueang Suphan Buri, next to the City Pillar Shrine",
+    "distance": "About 1 h 45–2 h by car north-west of Bangkok",
+    "category": "Museums & art",
+    "tags": [
+      "unusual",
+      "grand",
+      "museum",
+      "art"
+    ],
+    "blurb": "The museum sits inside a giant golden Chinese dragon, about 135 metres long, that coils around the building with water pouring from its mouth. Inside, a guided walk with lighting and sound effects tells the history of China and of the Chinese in Thailand. Next door is Suphan Buri's Chinese-style city pillar shrine.",
+    "why": "A gloriously over-the-top building in a provincial town that foreign tourists almost never reach.",
+    "touristiness": 1,
+    "time_needed": "2–3 h",
+    "getting_there": "Car or hired driver, about 1 h 45–2 h (100 km), 1,500–2,000 THB one way; or bus from Bangkok's Northern Bus Terminal.",
+    "cost": "499 THB adult (unconfirmed for 2026)",
+    "best_time": "Wed–Sun about 10:00–16:00 (weekends from 09:00); closed Mon–Tue. On the traveler's dates: Sun 27, Wed 30, or Thu 31 Dec (public holiday, check). Visits are in timed guided groups.",
+    "coords": [
+      14.47787,
+      100.11062
+    ],
+    "image": "images/discover/bkk-d-dragon-descendants-museum.jpg",
+    "image_credit": "ScorpianPK, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dragon_descendants_museum.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/museum-of-the-descendants-of-the-dragon-heaven-dragon-park/",
+      "https://theo-courant.com/en/thailand-suphanburi-giant-dragon-descendants-museum/",
+      "https://www.lovethailand.org/travel/en/35-Suphan-Buri/2147-Dragon-Descendants-Museum.html"
+    ]
+  },
+  {
+    "id": "bkk-d-phra-ram-ratchaniwet",
+    "region": "Bangkok",
+    "name": "Phra Ram Ratchaniwet (Ban Puen Palace)",
+    "area": "Phetchaburi town",
+    "distance": "About 2 h by car south-west of Bangkok",
+    "category": "Architecture",
+    "tags": [
+      "palace",
+      "colonial",
+      "grand",
+      "garden",
+      "quiet"
+    ],
+    "blurb": "A pale German Jugendstil palace begun in 1910 for King Chulalongkorn as a rainy-season retreat, designed by a German architect, with a domed tower, tall arched windows and glazed tiles inside. Its wide, nearly empty halls open onto formal gardens. It is about 2 km from the Khao Wang hill palace.",
+    "why": "You rated Phetchaburi's hill palace and cave an 8; this is the town's other palace, grand and very quiet.",
+    "touristiness": 1,
+    "time_needed": "1–1.5 h",
+    "getting_there": "Car or hired driver, about 2 h (125 km), 1,800–2,500 THB one way; or train or van to Phetchaburi and a short tuk-tuk. Combine with Khao Wang and Khao Luang if you do that day trip.",
+    "cost": "50–100 THB (sources vary)",
+    "best_time": "About 08:30–16:00 daily (some sources say 09:00–15:30). Morning. Open on the traveler's dates; hours may change on public holidays. No photos inside.",
+    "coords": [
+      13.09302,
+      99.94837
+    ],
+    "image": "images/discover/bkk-d-phra-ram-ratchaniwet.jpg",
+    "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Phra_Ram_Ratchaniwet_Palace_(I).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Phra_Ram_Ratchaniwet",
+      "https://www.thaizer.com/phra-ram-ratchaniwet-royal-palace-phetchaburi/",
+      "https://www.lovethailand.org/travel/en/11-Phetchaburi/7056-Phra-Ram-Ratchaniwet.html"
+    ]
+  },
+  {
+    "id": "bkk-d-wat-saman-rattanaram",
+    "region": "Bangkok",
+    "name": "Wat Saman Rattanaram (the giant pink Ganesh)",
+    "area": "Bang Kaeo, Chachoengsao, on the Bang Pakong River",
+    "distance": "About 1 h 30 by car east of Bangkok",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "unusual",
+      "river",
+      "grand"
+    ],
+    "blurb": "A huge pink Ganesh, about 16 metres high and 22 metres long, lies on its side by the Bang Pakong River, near a white four-faced Brahma and dozens of smaller Hindu deities. Thai visitors whisper wishes into the ears of small rat statues that carry messages to the god. Chachoengsao town, with the vast white ordination hall of Wat Sothon, is nearby.",
+    "why": "A surreal sight on a quiet river, mixing Hindu and Thai Buddhist worship in a way few tourists see.",
+    "touristiness": 2,
+    "time_needed": "1 h",
+    "getting_there": "Car or Grab, about 1 h 30 (80 km), 1,000–1,400 THB one way; or train from Bangkok to Chachoengsao (about 1.5 h) and a taxi.",
+    "cost": "Free",
+    "best_time": "About 08:00–17:00 daily. Weekdays (28–30 Dec) are much quieter than weekends and holidays.",
+    "coords": [
+      13.70192,
+      101.14074
+    ],
+    "image": "images/discover/bkk-d-wat-saman-rattanaram.jpg",
+    "image_credit": "กสิณธร ราชโอรส (Kasinthon Ratchaoros), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(70).jpg",
+    "links": [
+      "https://theo-courant.com/en/giant-pink-ganesh-chachoengsao/",
+      "https://www.thaiholidayguide.com/attraction/wat-saman-ratanaram/",
+      "https://www.lovethailand.org/travel/en/56-Chachoengsao/1350-Wat-Saman-Rattanaram-(Wat-Mai-Khun-Saman).html"
+    ]
+  },
+  {
+    "id": "bkk-d-ko-si-chang",
+    "region": "Bangkok",
+    "name": "Ko Si Chang and the Phra Chudadhut summer palace",
+    "area": "Ko Si Chang island, off Sri Racha, Chonburi",
+    "distance": "About 1 h 30 by car to Sri Racha, then about 45 min by ferry",
+    "category": "Adventure",
+    "tags": [
+      "island",
+      "sea",
+      "palace",
+      "boat",
+      "viewpoint"
+    ],
+    "blurb": "A small, rocky fishing island in the Gulf where King Chulalongkorn built a seaside summer palace in the 1890s. The palace grounds have white wooden pavilions, old stone terraces and the Atsadang Bridge, a long white jetty reaching into blue-green water. Elsewhere on the island are a cliffside Chinese shrine with views over cargo ships at anchor, and quiet coves.",
+    "why": "An island trip with royal history and sea views, without the Pattaya crowds further down the coast.",
+    "touristiness": 2,
+    "time_needed": "Full day",
+    "getting_there": "Car or bus to Sri Racha (about 1 h 30, 110 km), then ferry from Ko Loi pier (about 45 min, roughly hourly, around 120 THB return; last boat back about 18:00). Rent a tuk-tuk or scooter on the island.",
+    "cost": "Palace museum free; ferry about 120 THB return",
+    "best_time": "Palace museum about 09:00–17:00; recent sources say closed Mon–Tue (older ones say only Mon), so go Sun 27, Wed 30 or Thu 31 Dec. Morning light is best on the jetty. Ferry times unconfirmed; check at Ko Loi pier.",
+    "coords": [
+      13.14908,
+      100.81759
+    ],
+    "image": "images/discover/bkk-d-ko-si-chang.jpg",
+    "image_credit": "Peerawat Buranapanit, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:สะพานอัษฎางค์.jpg",
+    "links": [
+      "https://www.cuartculture.chula.ac.th/en/about/departments/phra-chudhadhuj-ratchasthan-palace-museum",
+      "https://en.wikipedia.org/wiki/Phra_Chuthathut_Palace",
+      "https://www.traveldojo.com/ko-si-chang/"
+    ]
+  }
+]

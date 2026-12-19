@@ -1,0 +1,531 @@
+[
+  {
+    "id": "sr-d-preah-pithu",
+    "region": "Siem Reap",
+    "name": "Preah Pithu",
+    "area": "Angkor Thom, in the forest east of the Terrace of the Leper King",
+    "distance": "11 km (25 min by tuk-tuk) north of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "ruin",
+      "temple",
+      "forest",
+      "quiet",
+      "sacred"
+    ],
+    "blurb": "A cluster of five 12th- to 14th-century temples hidden in a patch of forest behind the Royal Square, a few minutes' walk from the crowds at the Terrace of the Elephants. Raised terraces guarded by naga serpents lead to mossy sanctuaries with finely carved lintels, some lying where they fell, and a small moat and pond sit between the trees.",
+    "why": "The most atmospheric 'lost' ruins inside Angkor Thom: big enough to wander for an hour, yet most groups walk straight past the path that leads in.",
+    "touristiness": 2,
+    "time_needed": "45 min–1 h",
+    "getting_there": "Tuk-tuk from town ($15–20 for a day in the park) or bicycle; walk in from the north end of the Terrace of the Leper King.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30. Late afternoon for soft light through the trees. Open every day, including the 7 Jan public holiday.",
+    "coords": [
+      13.44889,
+      103.86139
+    ],
+    "image": "images/discover/sr-d-preah-pithu.jpg",
+    "image_credit": "JJ Harrison, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Preah_Pithu_T_Monks_-_Siem_Reap.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Preah_Pithu",
+      "https://www.lonelyplanet.com/cambodia/angkor-thom/attractions/preah-pithu/a/poi-sig/1526605/1318768",
+      "https://www.cambodianess.com/index.php/article/the-preah-pithu-temples-reflecting-centuries-of-khmer-ability-and-change"
+    ]
+  },
+  {
+    "id": "sr-d-spean-thma",
+    "region": "Siem Reap",
+    "name": "Spean Thma (the stone bridge)",
+    "area": "Angkor park, beside the road between Angkor Thom's Victory Gate and Ta Keo",
+    "distance": "11 km (25 min by tuk-tuk) north of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "ruin",
+      "unusual",
+      "river",
+      "forest"
+    ],
+    "blurb": "The ruins of a stone bridge with narrow corbelled arches, rebuilt around the 16th century from blocks taken from older temples. The Siem Reap River has since moved away, so the bridge now stands over dry ground, with huge tree roots wrapped through its arches. The real river flows in a deep cut a few metres away.",
+    "why": "A strange, almost surreal ruin: a bridge to nowhere being swallowed by trees, a quick stop most people only glimpse from the road.",
+    "touristiness": 2,
+    "time_needed": "15–20 min",
+    "getting_there": "On the road east from Angkor Thom's Victory Gate, about 400 m before Ta Keo, right beside the road on the north side.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "Daylight; any time.",
+    "coords": [
+      13.44621,
+      103.8796
+    ],
+    "image": "images/discover/sr-d-spean-thma.jpg",
+    "image_credit": "Michael Gunther, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Spean_Thma_Angkor1328.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Spean_Thma",
+      "https://commons.wikimedia.org/wiki/Category:Spean_Thma"
+    ]
+  },
+  {
+    "id": "sr-d-angkor-thom-moat-boat",
+    "region": "Siem Reap",
+    "name": "Sunset paddle boat on the Angkor Thom moat",
+    "area": "Moat of Angkor Thom, from the South Gate to the south-west corner",
+    "distance": "8 km (20 min by tuk-tuk) north of the Old Market",
+    "category": "Nature & views",
+    "tags": [
+      "boat",
+      "sunset",
+      "quiet",
+      "river",
+      "grand"
+    ],
+    "blurb": "A boatman paddles a long wooden boat with a carved dragon prow along the 100 m-wide moat below the walls of Angkor Thom. The ride follows the jungle-covered wall to the south-west corner, where you can climb up to the small corner temple of Prasat Chrung and watch the sun go down over the water.",
+    "why": "Angkor's walls seen from the water, in silence, at the hour when the crowds at Bakheng are fighting for space.",
+    "touristiness": 2,
+    "time_needed": "1–1.5 h",
+    "getting_there": "Book through a hotel or agent (boats leave near the South Gate); combine with a pass day.",
+    "cost": "Roughly $15–30 per person for the boat (current price unconfirmed); Angkor Pass needed.",
+    "best_time": "Depart about an hour before sunset (sunset about 17:50 in early January).",
+    "coords": [
+      13.427,
+      103.857
+    ],
+    "image": "images/discover/sr-d-angkor-thom-moat-boat.jpg",
+    "image_credit": "Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Fosa_przy_bramie_po%C5%82udniowej_(01).jpg",
+    "links": [
+      "https://www.exotravel.com/daytrips/cambodia/champagne-sunset-gondola-boat-at-angkor/",
+      "https://kouprey-adventures.com/experiences/ancient-sunset-cruise/"
+    ]
+  },
+  {
+    "id": "sr-d-prasat-suor-prat",
+    "region": "Siem Reap",
+    "name": "Prasat Suor Prat & the North Khleang",
+    "area": "Angkor Thom, east side of the Royal Square, facing the Terrace of the Elephants",
+    "distance": "11 km (25 min by tuk-tuk) north of the Old Market",
+    "category": "Architecture",
+    "tags": [
+      "ruin",
+      "grand",
+      "quiet",
+      "unusual"
+    ],
+    "blurb": "Twelve laterite towers stand in a row along the edge of the old royal parade ground. Their Khmer name means 'towers of the tightrope dancers': legend says ropes were strung between them for acrobats during royal festivals. Behind them stand the two Khleangs, long 10th–11th-century sandstone halls whose real purpose is still unknown.",
+    "why": "A strange, almost modern-looking piece of royal stage design that most visitors only see from the terrace opposite; walking between the towers and halls gives the Royal Square its real scale.",
+    "touristiness": 2,
+    "time_needed": "30–45 min",
+    "getting_there": "Same stop as the Terrace of the Elephants; cross the grass east of the road. Combine with Preah Pithu, 200 m north.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30; early morning, when the low sun lights the tower fronts.",
+    "coords": [
+      13.44694,
+      103.86028
+    ],
+    "image": "images/discover/sr-d-prasat-suor-prat.jpg",
+    "image_credit": "Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Prasat_Suor_Prat,_Angkor_Thom,_Camboya,_2013-08-16,_DD_01.JPG",
+    "links": [
+      "https://en.wikipedia.org/wiki/Prasat_Suor_Prat",
+      "https://en.wikipedia.org/wiki/Khleangs"
+    ]
+  },
+  {
+    "id": "sr-d-prasat-kravan",
+    "region": "Siem Reap",
+    "name": "Prasat Kravan",
+    "area": "Angkor park, south of Banteay Kdei and Srah Srang",
+    "distance": "7.5 km (20 min by tuk-tuk) north-east of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "art",
+      "quiet",
+      "unusual"
+    ],
+    "blurb": "Five brick towers in a row, built in 921. From outside they look plain, but step into the central and north towers and the inner walls are covered with large figures of Vishnu and his wife Lakshmi carved directly into the brick, something found almost nowhere else in the Khmer world.",
+    "why": "A hidden art gallery inside an unassuming building: the brick reliefs are unique at Angkor and you often have them to yourself.",
+    "touristiness": 2,
+    "time_needed": "30 min",
+    "getting_there": "On the small-circuit road between Angkor Wat and Banteay Kdei; any tuk-tuk will stop.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30; morning, when light comes through the east doors onto the reliefs.",
+    "coords": [
+      13.41969,
+      103.89988
+    ],
+    "image": "images/discover/sr-d-prasat-kravan.jpg",
+    "image_credit": "Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Prasat_Kravan,_Angkor,_Camboya,_2013-08-16,_DD_05.JPG",
+    "links": [
+      "https://en.wikipedia.org/wiki/Prasat_Kravan",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/03/beyond-angkor-wat-three-remarkable-temples-worth-exploring-in-siem-reap"
+    ]
+  },
+  {
+    "id": "sr-d-royal-gardens-bats",
+    "region": "Siem Reap",
+    "name": "Royal Gardens shrine & fruit bats at dusk",
+    "area": "Royal Gardens, in front of the Royal Residence by the Siem Reap river",
+    "distance": "1 km (15 min walk) north of the Old Market",
+    "category": "Night",
+    "tags": [
+      "night",
+      "sacred",
+      "street-life",
+      "local",
+      "sunset"
+    ],
+    "blurb": "At sunset, local families and newlyweds crowd the small shrine of Preah Ang Chek Preah Ang Chorm, two statues said to be Angkorian princesses, lighting incense, buying lotus offerings and often hiring musicians. Above them, the tall trees of the Royal Gardens hold a colony of large fruit bats (flying foxes) that wake and circle the canopy as it gets dark.",
+    "why": "Siem Reap's own evening ritual, mixing worship, wildlife and colonial architecture, free and right in town.",
+    "touristiness": 2,
+    "time_needed": "45 min–1 h",
+    "getting_there": "Walk or $1–2 tuk-tuk from the Old Market up Pokambor Avenue along the river.",
+    "cost": "Free (offerings $1–2 if you want)",
+    "best_time": "Shrine open about 6:00–22:00; arrive 15 min before sunset (about 17:50 in early January). Bat colony size not confirmed for 2027.",
+    "coords": [
+      13.36242,
+      103.85885
+    ],
+    "image": "images/discover/sr-d-royal-gardens-bats.jpg",
+    "image_credit": "LittleT889, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Preah_Ang_Chek_Preah_Ang_Chorm_shrine.jpg",
+    "links": [
+      "https://www.lonelyplanet.com/points-of-interest/preah-ang-chek-preah-ang-chorm/1582401",
+      "https://www.lonelyplanet.fr/poi/cambodge-siemreapcambodgecg-preah-ang-chek-preah-ang-chorm"
+    ]
+  },
+  {
+    "id": "sr-d-banteay-prei",
+    "region": "Siem Reap",
+    "name": "Banteay Prei & Prasat Prei",
+    "area": "Angkor park, forest just north of Preah Khan",
+    "distance": "13 km (30 min by tuk-tuk) north of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "ruin",
+      "temple",
+      "forest",
+      "quiet"
+    ],
+    "blurb": "Two small late-12th-century Bayon-style temples in the trees off the Grand Circuit road. Banteay Prei is a single sanctuary wrapped in a low, roofed gallery with carved devatas, and Prasat Prei, a short walk away, is a lone tower on a mossy platform, half-held together by roots.",
+    "why": "Proper jungle-ruin atmosphere without the Ta Prohm crowds, and a five-minute detour from Preah Khan.",
+    "touristiness": 1,
+    "time_needed": "30–45 min",
+    "getting_there": "Ask the tuk-tuk to stop on the Grand Circuit road just north of Preah Khan's north gate; a dirt path leads in.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30; any time, shaded by forest.",
+    "coords": [
+      13.46939,
+      103.877
+    ],
+    "image": "images/discover/sr-d-banteay-prei.jpg",
+    "image_credit": "Stefan Fussan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Banteay_Prei_0001.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Banteay_Prei",
+      "https://en.wikipedia.org/wiki/Prasat_Prei"
+    ]
+  },
+  {
+    "id": "sr-d-ang-trapeang-thmor",
+    "region": "Siem Reap",
+    "name": "Ang Trapeang Thmor sarus crane reserve",
+    "area": "Phnom Srok district, Banteay Meanchey province",
+    "distance": "About 100 km (2 h by car) north-west of Siem Reap",
+    "category": "Nature & views",
+    "tags": [
+      "lake",
+      "nature",
+      "quiet",
+      "adventure",
+      "sunrise"
+    ],
+    "blurb": "A huge reservoir that looks like a sea, first built in Angkor times and greatly enlarged by the Khmer Rouge using forced labour. In the dry season around 300–400 sarus cranes, the world's tallest flying birds, feed in its wet grasslands, alongside storks, eagles and Eld's deer. A small temple tops the nearby hill of Phnom Kaun Khleang.",
+    "why": "A vast, empty landscape with a dark history and a spectacle of giant cranes, far from any tour bus.",
+    "touristiness": 1,
+    "time_needed": "Full day",
+    "getting_there": "Car ($80–100 return) via National Road 6 and Kralanh, or a birding day trip with a guide (Sam Veasna Center and others, pickup around 5:30). Last stretch is a good dirt road.",
+    "cost": "No entry fee reported; guided birding trips cost more.",
+    "best_time": "Dry season (Dec–Mar) is best for cranes; arrive early morning. About 50 km from the Thai border, outside the 20 km advisory zone.",
+    "coords": [
+      13.86877,
+      103.30131
+    ],
+    "image": "images/discover/sr-d-ang-trapeang-thmor.jpg",
+    "image_credit": "Luc Viatour / https://Lucnix.be, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Grus_antigone_Luc_viatour.jpg (generic sarus crane photo, not taken at the reserve)",
+    "links": [
+      "https://en.wikipedia.org/wiki/Ang_Trapeang_Thma",
+      "https://cambodia.wcs.org/wildlife/sarus-crane/conservation-at-ang-trapeang-thmor.aspx",
+      "https://helloangkor.com/siem-reap-day-trip-phnom-kon-khlaeng-ang-trapeang-thmor/"
+    ]
+  },
+  {
+    "id": "sr-d-mangalartha",
+    "region": "Siem Reap",
+    "name": "Mangalartha (Monument 487)",
+    "area": "Angkor Thom, forest east of the Bayon on the road to the Victory Gate",
+    "distance": "10 km (25 min by tuk-tuk) north of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "ruin",
+      "forest",
+      "quiet"
+    ],
+    "blurb": "A small cross-shaped shrine on a stepped platform, standing in forest about 1 km east of the Bayon. Its inscription dates it to 1295, which makes it the last dated stone temple built at Angkor, dedicated by King Jayavarman VIII to a Brahmin scholar. Moss and fallen leaves cover the steps, and you are usually alone.",
+    "why": "The very last chapter of Angkor's temple building, hidden in the trees next to its most famous temple.",
+    "touristiness": 1,
+    "time_needed": "15–20 min",
+    "getting_there": "About 1 km east of the Bayon on the road to the Victory Gate (15 min walk, or ask the tuk-tuk to stop); a short path leads into the trees.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30; any time, shaded.",
+    "coords": [
+      13.44361,
+      103.86778
+    ],
+    "image": "images/discover/sr-d-mangalartha.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mangalartha1.JPG",
+    "links": [
+      "https://en.wikipedia.org/wiki/Mangalartha",
+      "https://www.theangkorguide.com/text/part-two/angkorthom/monument486.htm"
+    ]
+  },
+  {
+    "id": "sr-d-baksei-chamkrong",
+    "region": "Siem Reap",
+    "name": "Baksei Chamkrong",
+    "area": "Angkor park, just outside Angkor Thom's South Gate, below Phnom Bakheng",
+    "distance": "8 km (20 min by tuk-tuk) north of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "viewpoint",
+      "quiet",
+      "sunset"
+    ],
+    "blurb": "A compact four-tier pyramid of red laterite topped by a brick shrine, finished in 947. Its name means 'the bird that shelters under its wings', after a legend of a giant bird that spread its wings over a fleeing king. A very steep staircase leads to the top, where you sit level with the tree canopy.",
+    "why": "A real temple-mountain climb with no queue, a minute from the crowded South Gate and Phnom Bakheng.",
+    "touristiness": 2,
+    "time_needed": "20–30 min",
+    "getting_there": "Stop on the road between Angkor Wat and the South Gate of Angkor Thom, on the left before the gate.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30; morning is emptiest. Some climbers come for sunset, but the top is low and trees block much of the view.",
+    "coords": [
+      13.42524,
+      103.85827
+    ],
+    "image": "images/discover/sr-d-baksei-chamkrong.jpg",
+    "image_credit": "Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Baksei_Chamkrong_(05).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Baksei_Chamkrong",
+      "https://www.traveldojo.com/baksei-chamkrong/"
+    ]
+  },
+  {
+    "id": "sr-d-grand-hotel-dangkor",
+    "region": "Siem Reap",
+    "name": "Raffles Grand Hotel d'Angkor & the Elephant Bar",
+    "area": "Charles de Gaulle Road, facing the Royal Gardens",
+    "distance": "1 km (15 min walk) north of the Old Market",
+    "category": "Architecture",
+    "tags": [
+      "colonial",
+      "night",
+      "garden",
+      "grand"
+    ],
+    "blurb": "Siem Reap's grand colonial hotel, opened in 1932 for the first wave of Angkor tourists and designed by French architect Ernest Hébrard. Non-guests can walk the formal gardens, ride the original iron cage lift and have a drink in the wood-panelled Elephant Bar, where Charlie Chaplin and Jacqueline Kennedy are said to have stayed.",
+    "why": "Pure 1930s atmosphere, a slow evening drink in the building that started Angkor tourism.",
+    "touristiness": 3,
+    "time_needed": "1–1.5 h",
+    "getting_there": "Walk up the river from the Old Market, or $1–2 tuk-tuk; pair with the Royal Gardens bats at dusk across the road.",
+    "cost": "Free to enter; cocktails about $12–18 (unconfirmed)",
+    "best_time": "Evening, after sunset at the Royal Gardens; bar hours unconfirmed (usually afternoon to late).",
+    "coords": [
+      13.36436,
+      103.8598
+    ],
+    "image": "images/discover/sr-d-grand-hotel-dangkor.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Grand_Hotel_d%27Angkor.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Raffles_Grand_Hotel_d%27Angkor",
+      "https://commons.wikimedia.org/wiki/Category:Grand_Hotel_d%27Angkor"
+    ]
+  },
+  {
+    "id": "sr-d-krol-ko",
+    "region": "Siem Reap",
+    "name": "Krol Ko",
+    "area": "Angkor park, Grand Circuit, just east of Neak Pean",
+    "distance": "15 km (35 min by tuk-tuk) north-east of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "ruin",
+      "forest",
+      "quiet"
+    ],
+    "blurb": "The 'Ox Park' is a small late-12th-century Buddhist temple inside two laterite walls, with a single sandstone sanctuary, carved female guardians and a library. Two fallen pediments lie in the grass, one showing Krishna holding up Mount Govardhana to shelter the cowherds.",
+    "why": "A tiny, half-collapsed jewel a few steps from busy Neak Pean that almost everyone drives past.",
+    "touristiness": 1,
+    "time_needed": "20–30 min",
+    "getting_there": "On the Grand Circuit road a few hundred metres east of the Neak Pean car park; ask the tuk-tuk to stop.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30; morning or late afternoon.",
+    "coords": [
+      13.46828,
+      103.89548
+    ],
+    "image": "images/discover/sr-d-krol-ko.jpg",
+    "image_credit": "Ken Marshall, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Krol_Ko_(5984979200).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Krol_Ko"
+    ]
+  },
+  {
+    "id": "sr-d-bat-chum",
+    "region": "Siem Reap",
+    "name": "Bat Chum",
+    "area": "Angkor park, in the woods 500 m south of Srah Srang",
+    "distance": "9.5 km (25 min by tuk-tuk) north-east of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "ruin",
+      "forest",
+      "quiet"
+    ],
+    "blurb": "Three brick towers on a shared platform at the end of a sandy track, built in 953 as a Buddhist shrine by Kavindrarimathana, King Rajendravarman's minister and builder. Stone lions guard the steps and the doorframes carry long Sanskrit inscriptions. There is usually no one here but a guard in a hammock.",
+    "why": "Five minutes from the sunrise crowds at Srah Srang, yet almost always empty: a quiet place to sit in the forest.",
+    "touristiness": 1,
+    "time_needed": "20–30 min",
+    "getting_there": "From Srah Srang, take the dirt track south (about 500 m) by tuk-tuk, bike or on foot.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30; early morning straight after sunrise at Srah Srang.",
+    "coords": [
+      13.4249,
+      103.90778
+    ],
+    "image": "images/discover/sr-d-bat-chum.jpg",
+    "image_credit": "Mx. Granger, CC0, https://commons.wikimedia.org/wiki/File:Bat_Chum_2020_-_13.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Bat_Chum"
+    ]
+  },
+  {
+    "id": "sr-d-preah-dak",
+    "region": "Siem Reap",
+    "name": "Preah Dak village noodle stalls",
+    "area": "Preah Dak, on Road 67 to Banteay Srei",
+    "distance": "20 km (35 min by tuk-tuk) north-east of the Old Market",
+    "category": "Neighbourhoods & life",
+    "tags": [
+      "village",
+      "food",
+      "local",
+      "street-life"
+    ],
+    "blurb": "A village of stilt houses and palm-sugar stalls famous across Cambodia for num banh chok: fresh rice noodles pressed by hand each morning, served with green fish curry and piles of herbs and banana flower at long tables. It was one of Cambodia's candidates for UN Tourism's Best Tourism Villages in 2024.",
+    "why": "The best breakfast stop on the road north, where Cambodian families eat, not tour groups.",
+    "touristiness": 2,
+    "time_needed": "45 min",
+    "getting_there": "On the way to Banteay Srei/Kbal Spean; tell the driver 'num banh chok Preah Dak'.",
+    "cost": "About $1–2 a bowl",
+    "best_time": "7:00–11:00 (stalls sell out after the morning).",
+    "coords": [
+      13.43425,
+      103.95184
+    ],
+    "image": "images/discover/sr-d-preah-dak.jpg",
+    "image_credit": "Thomas Wanhoff, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Num_Banh_Chok_(cropped).jpg (num banh chok photographed in Siem Reap town, not in Preah Dak)",
+    "links": [
+      "https://cambodianess.com/article/preah-dak-bids-for-best-tourism-village",
+      "https://www-lonelyplanet-com-57e2.imagizer.com/cambodia/banteay-srei-district/restaurants/naom-banchok-noodle-stalls/a/poi-eat/1530580/1340791",
+      "https://thebettercambodia.com/two-popular-bantey-srei-preah-dak-community-dishes"
+    ]
+  },
+  {
+    "id": "sr-d-ta-prohm-kel",
+    "region": "Siem Reap",
+    "name": "Ta Prohm Kel (hospital chapel)",
+    "area": "Angkor park, opposite the west entrance of Angkor Wat",
+    "distance": "7 km (20 min by tuk-tuk) north of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "ruin",
+      "temple",
+      "quiet",
+      "unusual"
+    ],
+    "blurb": "A single ruined sandstone tower among sugar palms, the chapel of one of the 102 hospitals that King Jayavarman VII built across his empire around 1200. The wooden hospital buildings are long gone; inscriptions from these sites list the doctors, cooks and medicines each one received.",
+    "why": "A quiet, little-known reminder that Angkor ran a public health system, 200 m from the busiest spot in the park.",
+    "touristiness": 2,
+    "time_needed": "15 min",
+    "getting_there": "Walk across the road from Angkor Wat's west causeway, slightly north; easy to add before or after Angkor Wat.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "Early morning or late afternoon, before or after an Angkor Wat visit.",
+    "coords": [
+      13.41561,
+      103.85864
+    ],
+    "image": "images/discover/sr-d-ta-prohm-kel.jpg",
+    "image_credit": "Gary Todd, CC0, https://commons.wikimedia.org/wiki/File:Ta_Prohm_Kel_(9719166348).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Ta_Prohm_Kel"
+    ]
+  },
+  {
+    "id": "sr-d-apopo-herorats",
+    "region": "Siem Reap",
+    "name": "APOPO HeroRAT Visitor Center",
+    "area": "Preah Norodom Sihamoni Road, north of town",
+    "distance": "3.5 km (10 min by tuk-tuk) north of the Old Market",
+    "category": "Museums & art",
+    "tags": [
+      "museum",
+      "unusual",
+      "local"
+    ],
+    "blurb": "APOPO trains African giant pouched rats to sniff out landmines; they are too light to set them off and clear ground far faster than people with metal detectors. The tour explains Cambodia's mine problem and ends with a live demonstration on a practice minefield, where you can hold one of the rats.",
+    "why": "One of the most unusual and hopeful sights in Cambodia: a rat that has saved lives sitting in your hands.",
+    "touristiness": 3,
+    "time_needed": "1 h",
+    "getting_there": "Tuk-tuk $2–3; it is on the way to the Angkor ticket office area.",
+    "cost": "$10 per person (official site); book online.",
+    "best_time": "Daily 8:30–17:00, last tour 16:30; mornings, when the rats are most active. Open on the 7 Jan holiday unconfirmed.",
+    "coords": [
+      13.38515,
+      103.86082
+    ],
+    "image": "images/discover/sr-d-apopo-herorats.jpg",
+    "image_credit": "Ellywa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siem_Reap_-_Apopo_mine_clairing_demonstration_with_rats.jpg",
+    "links": [
+      "https://apopo.org/?p=9883",
+      "https://booking.apopo.org/"
+    ]
+  },
+  {
+    "id": "sr-d-kutisvara",
+    "region": "Siem Reap",
+    "name": "Kutisvara",
+    "area": "Angkor park, rice fields 300 m north of Banteay Kdei",
+    "distance": "9 km (25 min by tuk-tuk) north-east of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "ruin",
+      "temple",
+      "quiet",
+      "village"
+    ],
+    "blurb": "Three ruined brick towers of the 9th–10th centuries standing alone in a field, on a site even older than nearby Banteay Kdei. There are no signs, no stalls and usually no visitors, only cows and palm trees.",
+    "why": "An almost forgotten fragment of early Angkor that most guides have never been to, a short walk from a famous temple.",
+    "touristiness": 1,
+    "time_needed": "20 min",
+    "getting_there": "From Banteay Kdei's north side, take the dirt track north about 300 m (by bike or on foot).",
+    "cost": "Angkor Pass area (not usually checked at the site)",
+    "best_time": "Daylight; combine with Banteay Kdei or Srah Srang.",
+    "coords": [
+      13.43419,
+      103.89991
+    ],
+    "image": "images/discover/sr-d-kutisvara.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kutisvara3.JPG",
+    "links": [
+      "https://en.wikipedia.org/wiki/Kutisvara"
+    ]
+  }
+]

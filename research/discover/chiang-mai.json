@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cm-d-wat-chet-yot",
+    "region": "Chiang Mai",
+    "name": "Wat Chet Yot (Wat Photharam Maha Wihan)",
+    "area": "Chang Phueak, just north-west of the old city near the superhighway",
+    "distance": "10 min by car or Grab from the old city (3 km)",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "ruin",
+      "grand",
+      "quiet",
+      "sacred"
+    ],
+    "blurb": "A 15th-century temple built by King Tilokarat, whose main hall is a square brick block crowned by seven spires, copied from the Mahabodhi Temple in Bodh Gaya, India. Its outer walls still carry rows of weathered stucco angels. In 1477 it hosted a world Buddhist council, and the grounds are a shady park of old trees, brick chedis and mossy ruins.",
+    "why": "One of the most unusual and historic buildings in northern Thailand, yet most visitors drive straight past it.",
+    "touristiness": 2,
+    "time_needed": "1 h",
+    "getting_there": "Grab or red songthaew from the old city, about 60–100 THB; 10 min.",
+    "cost": "Free (donations welcome; unconfirmed)",
+    "best_time": "Usually open about 06:00–18:00 (unconfirmed). Late afternoon light is warm on the brick. Open on all of 1–4 Jan.",
+    "coords": [
+      18.80911,
+      98.97215
+    ],
+    "image": "images/discover/cm-d-wat-chet-yot.jpg",
+    "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chet_Yod_(I).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Chet_Yot",
+      "https://www.lovethailand.org/travel/de/1-%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/24-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94.html"
+    ]
+  },
+  {
+    "id": "cm-d-wat-ku-tao",
+    "region": "Chiang Mai",
+    "name": "Wat Ku Tao (watermelon chedi)",
+    "area": "Chang Phueak, 10–15 min walk north of the old city wall",
+    "distance": "10–15 min walk or 5 min by car from Chang Phueak Gate",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "unusual",
+      "quiet",
+      "sacred"
+    ],
+    "blurb": "A Shan-Burmese temple whose 17th-century chedi is built as a stack of five shrinking spheres, like piled-up watermelons, studded with fragments of coloured porcelain. Around it are a carved teak hall with naga bargeboards and a quiet pond. It sits in a residential lane that few tourists find.",
+    "why": "A chedi shape you will not see anywhere else in Thailand, a short walk from the old city.",
+    "touristiness": 1,
+    "time_needed": "30–45 min",
+    "getting_there": "Walk from Chang Phueak Gate (north side of the moat) or a short Grab ride, about 50 THB.",
+    "cost": "Free",
+    "best_time": "Daytime, roughly 07:00–17:00 (unconfirmed). Morning is quietest. Open 1–4 Jan.",
+    "coords": [
+      18.80261,
+      98.98865
+    ],
+    "image": "images/discover/cm-d-wat-ku-tao.jpg",
+    "image_credit": "Ariya 95, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Ku_Tao_1801765495_n_2.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Ku_Tao",
+      "https://www.nickkembel.com/best-temples-chiang-mai/"
+    ]
+  },
+  {
+    "id": "cm-d-wat-pa-pao",
+    "region": "Chiang Mai",
+    "name": "Wat Pa Pao (Shan temple)",
+    "area": "Just outside the north-east corner of the moat (Si Phum corner)",
+    "distance": "5 min walk from the Si Phum corner of the old city",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "quiet",
+      "sacred",
+      "local"
+    ],
+    "blurb": "Founded in 1883 as the first temple of Chiang Mai's Shan community, it has a dark, Burmese-style chedi ringed by guardian figures and a tiered wooden hall that looks nothing like the Lanna temples around it. The grounds are shaded and calm, with monks and a few Shan families going about their day.",
+    "why": "A glimpse of the Shan world hidden right behind the busy moat road, with almost no visitors.",
+    "touristiness": 1,
+    "time_needed": "30 min",
+    "getting_there": "Walk from the north-east corner of the moat (Si Phum), or Grab for about 40 THB.",
+    "cost": "Free",
+    "best_time": "About 06:00–18:00 (sources differ: some say 08:00–17:00). Early morning or late afternoon. Open 1–4 Jan.",
+    "coords": [
+      18.796,
+      98.99236
+    ],
+    "image": "images/discover/cm-d-wat-pa-pao.jpg",
+    "image_credit": "Јованвб, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Pa_Pao_05.jpg",
+    "links": [
+      "https://www.renown-travel.com/temples/wat-pa-pao.html",
+      "https://www.thaiholidayguide.com/attraction/wat-pa-pao/",
+      "https://www.gt-rider.com/se-asia-motorcycling/threads/wat-pa-pao-the-shan-temple-chiang-mai.13219"
+    ]
+  },
+  {
+    "id": "cm-d-wat-ram-poeng",
+    "region": "Chiang Mai",
+    "name": "Wat Ram Poeng (Tapotaram) meditation temple",
+    "area": "Suthep, west of the old city near Canal Road",
+    "distance": "15 min by car from the old city (5 km)",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "quiet",
+      "sacred",
+      "forest"
+    ],
+    "blurb": "A working insight-meditation centre since 1975, where foreigners and Thais in white robes do walking meditation under big trees. At its heart is a rare round chedi of stacked rings, from the late 15th century, rising out of the forest canopy. Visitors may walk the grounds quietly; the courses themselves last 10+ days.",
+    "why": "The most genuinely peaceful temple near the city: you share it with meditators, not tour groups.",
+    "touristiness": 1,
+    "time_needed": "45 min",
+    "getting_there": "Grab from the old city, about 80–120 THB; 15 min.",
+    "cost": "Free",
+    "best_time": "About 06:00–17:00 (unconfirmed). Dress modestly and keep quiet near meditators. Open 1–4 Jan.",
+    "coords": [
+      18.7749,
+      98.94856
+    ],
+    "image": "images/discover/cm-d-wat-ram-poeng.jpg",
+    "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:เจดีย์วัดร่ำเปิง_2562_ธค.jpg",
+    "links": [
+      "https://www.wikiwand.com/en/articles/Wat_Ram_Poeng",
+      "https://www.nomadotravel.app/en/attractions/rampoeng-meditation-center"
+    ]
+  },
+  {
+    "id": "cm-d-wat-phuak-hong",
+    "region": "Chiang Mai",
+    "name": "Wat Phuak Hong (round stepped chedi)",
+    "area": "Samlarn Road, south-west corner of the old city",
+    "distance": "Inside the old city; 10 min walk from Wat Phra Singh",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "unusual",
+      "quiet",
+      "ruin"
+    ],
+    "blurb": "A tiny neighbourhood temple holding one of only a handful of round, stepped chedis in northern Thailand: seven shrinking brick tiers wrapped by 52 niches, each once holding a Buddha. Built around the early 16th century, it is partly crumbled and stands in a quiet yard behind the street.",
+    "why": "A strange, almost Javanese-looking 500-year-old tower that most people walk past in the old city.",
+    "touristiness": 1,
+    "time_needed": "20–30 min",
+    "getting_there": "Walk; it is inside the old city walls, off Samlarn Road.",
+    "cost": "Free",
+    "best_time": "Daytime; any time. Open 1–4 Jan.",
+    "coords": [
+      18.78303,
+      98.98112
+    ],
+    "image": "images/discover/cm-d-wat-phuak-hong.jpg",
+    "image_credit": "Kokunut555, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ancient_stupa_in_Wat_Puag_Hong_,_Chiangmai_,Thailand.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Phuak_Hong",
+      "https://renown-travel.com/temples/wat-phuak-hong.html"
+    ]
+  },
+  {
+    "id": "cm-d-wat-buppharam",
+    "region": "Chiang Mai",
+    "name": "Wat Buppharam and the Burmese temples of Tha Phae Road",
+    "area": "Tha Phae Road, between Tha Phae Gate and the river",
+    "distance": "5 min walk east of Tha Phae Gate",
+    "category": "Architecture",
+    "tags": [
+      "temple",
+      "street-life",
+      "unusual",
+      "grand"
+    ],
+    "blurb": "On one stretch of Tha Phae Road stand three temples paid for by Burmese and Shan teak merchants: Wat Buppharam, Wat Chetawan and Wat Mahawan. Buppharam has an old dark-teak hall with tiered Burmese roofs beside a grand gilded hall, plus guardian lions and carved doors; Chetawan and Mahawan add more Burmese chedis and stucco animals a few steps away.",
+    "why": "A compact walk through Chiang Mai's teak-trade past, with richer carving than many famous temples.",
+    "touristiness": 2,
+    "time_needed": "1 h for all three",
+    "getting_there": "Walk from Tha Phae Gate.",
+    "cost": "Buppharam about 20 THB (older report; unconfirmed); the other two free",
+    "best_time": "Daytime, about 07:00–17:00 (unconfirmed). Open 1–4 Jan.",
+    "coords": [
+      18.7879,
+      98.99814
+    ],
+    "image": "images/discover/cm-d-wat-buppharam.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Buppharam,_Chiang_Mai.jpg",
+    "links": [
+      "https://www.nickkembel.com/best-temples-chiang-mai/",
+      "https://renown-travel.com/temples/wat-mahawan.html"
+    ]
+  },
+  {
+    "id": "cm-d-ang-kaew",
+    "region": "Chiang Mai",
+    "name": "Ang Kaew Reservoir at sunset",
+    "area": "Chiang Mai University campus, foot of Doi Suthep",
+    "distance": "15 min by car from the old city (6 km)",
+    "category": "Nature & views",
+    "tags": [
+      "lake",
+      "sunset",
+      "mountain",
+      "quiet",
+      "local"
+    ],
+    "blurb": "A lake inside the university campus with Doi Suthep rising straight behind it. A path circles the water, students jog and picnic on the grass, and at dusk the mountain turns blue and its reflection fills the lake.",
+    "why": "The best easy sunset in the city, full of local life instead of tourists.",
+    "touristiness": 2,
+    "time_needed": "1 h",
+    "getting_there": "Grab to the CMU gate on Huay Kaew Road, about 80 THB; walk in.",
+    "cost": "Free",
+    "best_time": "Late afternoon to sunset (about 17:30–18:15 in early January). Reported open about 05:00–22:00 (unconfirmed). Campus is open on the holiday.",
+    "coords": [
+      18.80729,
+      98.95045
+    ],
+    "image": "images/discover/cm-d-ang-kaew.jpg",
+    "image_credit": "::::=UT=::::, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:อ่างแก้ว_มหาวิทยาลัยเชียงใหม่_-_panoramio.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Ang_Kaew_Reservoir",
+      "https://www.nomadotravel.app/en/attractions/ang-kaew-reservoir"
+    ]
+  },
+  {
+    "id": "cm-d-wat-phra-that-doi-saket",
+    "region": "Chiang Mai",
+    "name": "Wat Phra That Doi Saket",
+    "area": "Doi Saket town, north-east of Chiang Mai",
+    "distance": "35 min by car from the old city (25 km)",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "viewpoint",
+      "sacred",
+      "art",
+      "quiet"
+    ],
+    "blurb": "A hilltop temple above a small market town, reached by about 350 steps or by road. The main hall is covered inside with vivid modern Buddhist murals by Chaiwat Wannanon, painted over four years in the 1990s, and the terrace looks out over rice fields and hills.",
+    "why": "A big hilltop temple with Doi Suthep's views and dramatic murals, but almost none of its crowds.",
+    "touristiness": 2,
+    "time_needed": "1–1.5 h",
+    "getting_there": "Grab or hired car, about 350–450 THB each way; easy to combine with the Mae Kuang reservoir.",
+    "cost": "Free",
+    "best_time": "About 06:00–18:00 (unconfirmed). Late afternoon for the valley light. Open 1–4 Jan.",
+    "coords": [
+      18.87203,
+      99.14047
+    ],
+    "image": "images/discover/cm-d-wat-phra-that-doi-saket.jpg",
+    "image_credit": "ManoiCMU, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Saket.jpg",
+    "links": [
+      "https://hill-temples.blogspot.com/2016/04/wat-phrathat-doi-saket.html",
+      "https://wanderlog.com/place/details/217739"
+    ]
+  },
+  {
+    "id": "cm-d-mae-kuang-dam",
+    "region": "Chiang Mai",
+    "name": "Mae Kuang Udom Thara reservoir and suspension bridge",
+    "area": "Doi Saket district, north-east of Chiang Mai",
+    "distance": "40 min by car from the old city (30 km)",
+    "category": "Nature & views",
+    "tags": [
+      "lake",
+      "mountain",
+      "quiet",
+      "local",
+      "food"
+    ],
+    "blurb": "A long reservoir wrapped in forested hills, with a slightly swaying suspension bridge across a narrow arm. Thai families eat grilled fish at simple shore restaurants; at weekends you can rent kayaks or a longtail boat into the quieter back bays.",
+    "why": "A calm, local lake escape that pairs easily with Doi Saket's hilltop temple.",
+    "touristiness": 2,
+    "time_needed": "1.5–2 h",
+    "getting_there": "Car, motorbike or Grab; no direct public transport. About 400–500 THB each way by Grab.",
+    "cost": "Free entry and parking",
+    "best_time": "06:00–18:00. Late afternoon is softest; little shade at midday. Busier with Thai families on 1–3 Jan.",
+    "coords": [
+      18.9388,
+      99.13829
+    ],
+    "image": "images/discover/cm-d-mae-kuang-dam.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mae_Kuang_Dam_Suspension_Bridge_(1)_P_20190207.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/mae-kuang-udom-thara-dam/",
+      "https://wanderlog.com/place/details/2100124/diga-di-mae-kuang-udom-thara"
+    ]
+  },
+  {
+    "id": "cm-d-ob-khan",
+    "region": "Chiang Mai",
+    "name": "Ob Khan National Park gorge",
+    "area": "Hang Dong / Samoeng road, south-west of the city",
+    "distance": "45 min by car from the old city (30 km)",
+    "category": "Nature & views",
+    "tags": [
+      "river",
+      "forest",
+      "nature",
+      "hike",
+      "quiet"
+    ],
+    "blurb": "The Khan River squeezes through a narrow gorge of smooth grey granite, forming pools and small rapids. A short loop trail (about 1.3 km) follows the water through forest, with rocks to sit on and listen to the river.",
+    "why": "A peaceful granite-river gorge close to the city, mostly visited by locals.",
+    "touristiness": 2,
+    "time_needed": "2 h",
+    "getting_there": "Hired car or motorbike via Hang Dong; no public bus. About 500–600 THB each way by Grab.",
+    "cost": "Free according to most sources; one tour listing says 100 THB (unconfirmed)",
+    "best_time": "08:30–16:30. Morning is coolest. Rocks are slippery; wear grippy shoes. Busier on 1–3 Jan.",
+    "coords": [
+      18.72267,
+      98.82118
+    ],
+    "image": "images/discover/cm-d-ob-khan.jpg",
+    "image_credit": "Luketaibai, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stream_flowing_through_Op_Khan_Gorge,_Op_Khan_National_Park,_Chiang_Mai,_Thailand.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/ob-khan-national-park/",
+      "https://www.alltrails.com/parks/thailand/chiang-mai/ob-khan-national-park"
+    ]
+  },
+  {
+    "id": "cm-d-tham-muang-on",
+    "region": "Chiang Mai",
+    "name": "Tham Muang On (Muang On Cave) and Crazy Horse Buttress",
+    "area": "Mae On district, east of San Kamphaeng",
+    "distance": "45 min by car from the old city (35 km)",
+    "category": "Adventure",
+    "tags": [
+      "cave",
+      "sacred",
+      "adventure",
+      "viewpoint",
+      "unusual"
+    ],
+    "blurb": "About 180 steps lead up a limestone hill into a lit cave, where a giant stalactite column, shaped like a stupa, is worshipped as a relic shrine. More steps (600+ in all) continue to a hilltop viewpoint. Next door is Crazy Horse Buttress, Chiang Mai's limestone climbing crag, where guided half-day climbs run.",
+    "why": "A cave shrine, a stair climb and a real climbing crag in one hidden valley.",
+    "touristiness": 2,
+    "time_needed": "2–3 h (half day with climbing)",
+    "getting_there": "Hired car or Grab, about 500–600 THB each way; climbing trips include transport.",
+    "cost": "About 20 THB (unconfirmed); guided climbing extra",
+    "best_time": "About 08:00–17:00; be at the cave mouth by about 16:00. Open 1–4 Jan.",
+    "coords": [
+      18.78612,
+      99.23801
+    ],
+    "image": "images/discover/cm-d-tham-muang-on.jpg",
+    "image_credit": "Joe628, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:พระธาตุนมผา_ถ้ำเมืองออน.jpg",
+    "links": [
+      "https://www.lovethailand.org/travel/en/1-Chiang-Mai/11000-Muang-Aon-Cave.html",
+      "https://www.theblondtravels.com/muang-on-cave-viewpoint-chiang-mai",
+      "https://www.ukclimbing.com/articles/destinations/climbing_in_northern_thailand-3677"
+    ]
+  },
+  {
+    "id": "cm-d-wat-chamadevi",
+    "region": "Chiang Mai",
+    "name": "Wat Chamadevi (Wat Ku Kut), Lamphun",
+    "area": "Lamphun old town, west side",
+    "distance": "40 min by car from Chiang Mai (28 km)",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "ruin",
+      "sacred",
+      "quiet",
+      "grand"
+    ],
+    "blurb": "A stepped, five-tier brick pyramid with 60 standing Buddhas in niches, from the Mon kingdom of Hariphunchai about 900 years ago. It is one of the last surviving Dvaravati-style chedis in Thailand, and legend says Queen Chamadevi's ashes are inside. The top is said to have broken off, giving the name Ku Kut ('topless chedi').",
+    "why": "Older than any Thai kingdom, and unlike any other chedi in the north.",
+    "touristiness": 2,
+    "time_needed": "45 min (2–3 h with Lamphun old town)",
+    "getting_there": "Car or Grab (about 450–550 THB), blue songthaew from Warorot area, or the local train to Lamphun station then a short ride.",
+    "cost": "Free",
+    "best_time": "Daytime, roughly 06:00–18:00 (unconfirmed). Open 1–4 Jan.",
+    "coords": [
+      18.58151,
+      98.99626
+    ],
+    "image": "images/discover/cm-d-wat-chamadevi.jpg",
+    "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:เจดีย์กู่กุด_วัดจามเทวี.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Chamadevi",
+      "https://renown-travel.com/temples/wat-ku-kut.html",
+      "https://holeinthedonut.com/2018/09/22/hariphunchai-kingdom-thailand/"
+    ]
+  },
+  {
+    "id": "cm-d-mae-taeng-rafting",
+    "region": "Chiang Mai",
+    "name": "Mae Taeng River white-water rafting",
+    "area": "Mae Taeng valley, north of Chiang Mai",
+    "distance": "1 h 15 by car (hotel pickup) from the city",
+    "category": "Adventure",
+    "tags": [
+      "river",
+      "adventure",
+      "forest",
+      "boat"
+    ],
+    "blurb": "The Mae Taeng runs through jungle gorges north of the city with about 10 km of class III–IV rapids, the best white water in northern Thailand. Trips start from camps near Ban Sop Kai and include a guide in every raft, helmet and lunch.",
+    "why": "Pure adrenaline in jungle scenery, a real contrast to temple days.",
+    "touristiness": 3,
+    "time_needed": "Half to full day",
+    "getting_there": "Book with an operator; hotel pickup included.",
+    "cost": "About 2,200–2,600 THB (about US$70) per person for the full run",
+    "best_time": "Morning departures. Dry-season water in January is lower; ask the operator which section is running (unconfirmed). Runs on 1–4 Jan.",
+    "coords": [
+      19.23526,
+      98.78323
+    ],
+    "image": "images/discover/cm-d-mae-taeng-rafting.jpg",
+    "image_credit": "Deror Avi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai_Province_P1110495.JPG",
+    "links": [
+      "https://www.aaa.com/tripcanvas/thing-to-do/worldclass-whitewater-rafting-on-the-mae-taeng-river-90546P169",
+      "https://www.travelocity.com/things-to-do/world-class-whitewater-rafting-on-the-mae-taeng-river.a582625.activity-details"
+    ]
+  },
+  {
+    "id": "cm-d-pha-chor",
+    "region": "Chiang Mai",
+    "name": "Pha Chor canyon (Mae Wang National Park)",
+    "area": "Doi Lo district, south-west of Chiang Mai",
+    "distance": "1 h by car from the old city (50 km)",
+    "category": "Nature & views",
+    "tags": [
+      "nature",
+      "hike",
+      "unusual",
+      "viewpoint",
+      "river"
+    ],
+    "blurb": "Cliffs of orange earth, about 30 m tall, carved by wind and rain into fluted columns and pinnacles, like a small Grand Canyon. A 400 m path leads from the car park down stairs into the narrow canyon floor and along the base of the walls, near the Ping River.",
+    "why": "An otherworldly landscape most visitors to Chiang Mai never hear about.",
+    "touristiness": 2,
+    "time_needed": "1.5 h (plus travel)",
+    "getting_there": "Hired car or motorbike via Highway 108; no public transport. Easy to pair with Wat Phra That Si Chom Thong.",
+    "cost": "100 THB adults (foreigner rate) plus a small vehicle fee",
+    "best_time": "08:30–16:30 daily. Late afternoon gives the warmest colour on the cliffs. Expect Thai holiday crowds 1–3 Jan; Mon 4 Jan is quieter.",
+    "coords": [
+      18.51761,
+      98.73708
+    ],
+    "image": "images/discover/cm-d-pha-chor.jpg",
+    "image_credit": "Doreme21150, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Phachor_(Mae_Wang_National_Park).jpg",
+    "links": [
+      "https://www.thainationalparks.com/mae-wang-national-park",
+      "https://www.chiangmaicitylife.com/citynews/general/fascinating-erosion-formations-at-mae-wang-national-parks-pha-chor/"
+    ]
+  },
+  {
+    "id": "cm-d-wat-phra-that-si-chom-thong",
+    "region": "Chiang Mai",
+    "name": "Wat Phra That Si Chom Thong",
+    "area": "Chom Thong town, Highway 108",
+    "distance": "1 h by car from the old city (58 km)",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "sacred",
+      "grand",
+      "quiet"
+    ],
+    "blurb": "A royal temple founded in the mid-15th century, with a gleaming gold Burmese-Lanna chedi and a large cruciform hall. Unusually, its relic (said to be part of the Buddha's skull) is kept in a gilded shrine inside the hall rather than in the chedi. It is a pilgrimage temple for people born in the Year of the Rat.",
+    "why": "A grand, gilded Lanna temple on the way to the mountains, visited almost only by Thai pilgrims.",
+    "touristiness": 2,
+    "time_needed": "45 min",
+    "getting_there": "Hired car via Highway 108, or yellow songthaew/bus from Chiang Mai Gate (about 1.5 h).",
+    "cost": "Free",
+    "best_time": "About 07:00–18:00. Women may not enter the inner relic area. Open 1–4 Jan.",
+    "coords": [
+      18.42101,
+      98.67895
+    ],
+    "image": "images/discover/cm-d-wat-phra-that-si-chom-thong.jpg",
+    "image_credit": "LannaPhoto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:JormThongTemple1.jpg",
+    "links": [
+      "https://renown-travel.com/temples/wat-phra-that-si-chom-thong.html",
+      "https://www.thaiholidayguide.com/attraction/wat-phra-that-si-chom-thong/"
+    ]
+  },
+  {
+    "id": "cm-d-wat-phra-phutthabat-tak-pha",
+    "region": "Chiang Mai",
+    "name": "Wat Phra Phutthabat Tak Pha",
+    "area": "Pa Sang district, Lamphun",
+    "distance": "55 min by car from the old city (45 km)",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "viewpoint",
+      "sacred",
+      "hike",
+      "grand"
+    ],
+    "blurb": "A large temple at the foot of two hills, holding a Buddha footprint and a rock said to show the print of the Buddha's robe. Its halls glitter with coloured glass mosaic, and a naga staircase of 469 steps climbs to a golden chedi on the summit with wide views over the Lamphun plain.",
+    "why": "A real climb to a hilltop chedi, with glasswork as rich as anything in the city and almost no foreigners.",
+    "touristiness": 1,
+    "time_needed": "1.5–2 h",
+    "getting_there": "Hired car; can be combined with Lamphun and Wat Chamadevi on the way.",
+    "cost": "Free",
+    "best_time": "About 08:00–17:00 (unconfirmed). Climb in the morning or late afternoon. Open 1–4 Jan.",
+    "coords": [
+      18.45498,
+      98.92208
+    ],
+    "image": "images/discover/cm-d-wat-phra-phutthabat-tak-pha.jpg",
+    "image_credit": "Photo Dharma, CC BY 2.0, https://commons.wikimedia.org/wiki/File:008_Chedi_and_Building_(9204027165).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Phra_Phutthabat_Tak_Pha",
+      "https://photodharma.net/Thailand/Phra-Putthabat-Tak-Pha/index.htm",
+      "https://www.lovethailand.org/travel/en/4-Lamphun/263-Wat-Phra-Phutthabat-Tak-Pha.html"
+    ]
+  },
+  {
+    "id": "cm-d-doi-khun-tan",
+    "region": "Chiang Mai",
+    "name": "Doi Khun Tan: Thailand's longest rail tunnel and mountain trail",
+    "area": "Doi Khun Tan National Park, Lamphun–Lampang border",
+    "distance": "1 h 20 by car or about 1 h 30 by train from Chiang Mai",
+    "category": "Adventure",
+    "tags": [
+      "mountain",
+      "hike",
+      "forest",
+      "viewpoint",
+      "unusual"
+    ],
+    "blurb": "The northern railway climbs to Khun Tan, Thailand's highest station (578 m), then dives into a 1.35 km tunnel dug from 1907 under a German engineer. From the station a steep trail climbs 1.3 km to the park headquarters, then on along a forested ridge to viewpoints and the 1,373 m summit.",
+    "why": "A train ride, a century-old tunnel and a mountain hike in one unguided day.",
+    "touristiness": 1,
+    "time_needed": "Full day",
+    "getting_there": "Local train 408 leaves Chiang Mai about 09:30 and reaches Khun Tan about 11:00; the train back passes about 13:30, so for a longer hike go by car (about 70 km via Lamphun) or take the train out and a car back.",
+    "cost": "Park entry about 100 THB (foreigners); train a few dozen baht (unconfirmed)",
+    "best_time": "Park about 06:00–18:00. Start early. Trains often run late; check SRT times. Open 1–4 Jan.",
+    "coords": [
+      18.50056,
+      99.26521
+    ],
+    "image": "images/discover/cm-d-doi-khun-tan.jpg",
+    "image_credit": "DocRiver555, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:North_western_portal_at_Khun_Tan,_Lampang-Lamphun.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Khun_Tan_Tunnel",
+      "https://www.thaiholidayguide.com/attraction/doi-khun-tan-national-park/",
+      "https://thaitrainguide.com/?p=3108"
+    ]
+  },
+  {
+    "id": "cm-d-wat-tham-pha-plong",
+    "region": "Chiang Mai",
+    "name": "Wat Tham Pha Plong",
+    "area": "Chiang Dao, below Doi Luang Chiang Dao",
+    "distance": "1 h 30 by car from the old city (75 km)",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "forest",
+      "cave",
+      "hike",
+      "sacred",
+      "quiet"
+    ],
+    "blurb": "A forest monastery founded in 1967 by the revered monk Luang Pu Sim. About 500 steps climb through tall jungle to a cave shrine and a white-and-gold chedi set against the limestone cliffs of Doi Luang Chiang Dao, Thailand's third-highest peak. Only a few monks and their dogs live up here.",
+    "why": "Peace, forest and a mountain view at the end of a jungle stair: the opposite of a tourist temple.",
+    "touristiness": 1,
+    "time_needed": "1.5 h (half day with travel)",
+    "getting_there": "Hired car, or bus to Chiang Dao town then a songthaew to the foot of the steps. It is about 5 km from Wat Tham Chiang Dao.",
+    "cost": "Free",
+    "best_time": "Morning (sources give 10:00–18:00 or open all day; unconfirmed). Dress modestly; silence is expected. Open 1–4 Jan.",
+    "coords": [
+      19.40217,
+      98.91807
+    ],
+    "image": "images/discover/cm-d-wat-tham-pha-plong.jpg",
+    "image_credit": "Andrea Schaffer, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Wat_Tham_Pha_Plong_(11899653855).jpg",
+    "links": [
+      "https://www.lonelyplanet.com/points-of-interest/wat-tham-pha-plong/1524821",
+      "https://www.thailandee.com/en/visit-thailand/wat-tham-pha-plong-chiang-dao-318"
+    ]
+  },
+  {
+    "id": "cm-d-ob-luang",
+    "region": "Chiang Mai",
+    "name": "Ob Luang gorge (Op Luang National Park)",
+    "area": "Hot district, Highway 108 toward Mae Sariang",
+    "distance": "1 h 45 by car from the old city (105 km)",
+    "category": "Nature & views",
+    "tags": [
+      "river",
+      "nature",
+      "adventure",
+      "forest",
+      "viewpoint"
+    ],
+    "blurb": "The Mae Chaem River forces its way through a slot of rock only a few metres wide, and a suspension bridge spans the narrowest point so you look straight down into the rushing water. Trails lead along the gorge, and further along Highway 108 lies the Bo Kaeo pine forest.",
+    "why": "A dramatic gorge on the long scenic road west, far from any tour bus route.",
+    "touristiness": 2,
+    "time_needed": "1.5–2 h (full day with travel)",
+    "getting_there": "Hired car via Chom Thong and Hot; about 17 km past Hot town. Pairs with Si Chom Thong and Pha Chor on the same road.",
+    "cost": "About 100 THB (foreigner park fee; unconfirmed)",
+    "best_time": "About 08:00–16:30 (sources differ). Some viewing spots have no railings. Busier 1–3 Jan.",
+    "coords": [
+      18.22439,
+      98.48475
+    ],
+    "image": "images/discover/cm-d-ob-luang.jpg",
+    "image_credit": "Ditsakul, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Obluang_national_park,_Chiangmai_province,_Thailand.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/ob-luang-national-park/",
+      "https://wandervlogs.com/thailand/chiang-mai/ob-luang-national-park"
+    ]
+  },
+  {
+    "id": "cm-d-wat-lai-hin",
+    "region": "Chiang Mai",
+    "name": "Wat Lai Hin Luang (Wat Sela Rattana Papphataram)",
+    "area": "Ko Kha district, Lampang",
+    "distance": "1 h 20 by car from Chiang Mai (about 100 km via the Lampang superhighway)",
+    "category": "Architecture",
+    "tags": [
+      "temple",
+      "village",
+      "quiet",
+      "sacred"
+    ],
+    "blurb": "A small village temple built by craftsmen from Chiang Tung, with a low, steeply layered Lanna hall, carved and stuccoed gables and a crumbling stucco gateway. It is a registered national monument and still keeps old palm-leaf manuscripts. It is a separate place from the famous Wat Phra That Lampang Luang, about 10 km away.",
+    "why": "One of the purest surviving examples of old Lanna temple building, in a quiet village.",
+    "touristiness": 1,
+    "time_needed": "45 min",
+    "getting_there": "Hired car; songthaews do not stop at the gate. Pair with Wat Pong Yang Khok on the same drive.",
+    "cost": "Free (donations welcome)",
+    "best_time": "07:30–17:00. Open 1–4 Jan.",
+    "coords": [
+      18.21296,
+      99.33855
+    ],
+    "image": "images/discover/cm-d-wat-lai-hin.jpg",
+    "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:วิหารวัดไหล่หิน.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/wat-lai-hin/",
+      "https://www.lonelyplanet.com/points-of-interest/wat-lai-hin/1244957"
+    ]
+  },
+  {
+    "id": "cm-d-wat-pong-yang-khok",
+    "region": "Chiang Mai",
+    "name": "Wat Pong Yang Khok (open-sided Chamadevi hall)",
+    "area": "Hang Chat district, Lampang",
+    "distance": "1 h 15 by car from Chiang Mai (about 90 km)",
+    "category": "Architecture",
+    "tags": [
+      "temple",
+      "quiet",
+      "sacred",
+      "village"
+    ],
+    "blurb": "An old teak hall with no walls, just a low sweeping roof on red pillars painted with gold stencil patterns, open on all sides to the courtyard. Inside is a weathered shrine instead of a big altar, and the wood still bears sword cuts from wars in the 1730s–1750s.",
+    "why": "An almost secret Lanna masterpiece of light and shadow, usually empty.",
+    "touristiness": 1,
+    "time_needed": "30–45 min",
+    "getting_there": "Hired car; about 25 km south-west of Lampang town, close to Wat Lai Hin.",
+    "cost": "Free",
+    "best_time": "08:00–18:00. Late afternoon light through the open sides. Open 1–4 Jan.",
+    "coords": [
+      18.28111,
+      99.38438
+    ],
+    "image": "images/discover/cm-d-wat-pong-yang-khok.jpg",
+    "image_credit": "คีโต, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:พระวิหารเจ้าแม่จามเทวี.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/wat-pong-yang-khok/",
+      "https://www.tourismlampang-lamphun.com/lampang/pong-yang-khok-temple/"
+    ]
+  },
+  {
+    "id": "cm-d-wat-phra-that-doi-noi",
+    "region": "Chiang Mai",
+    "name": "Wat Phra That Doi Noi",
+    "area": "Doi Lo district, Highway 108 south of the city",
+    "distance": "50 min by car from the old city (40 km)",
+    "category": "Nature & views",
+    "tags": [
+      "temple",
+      "viewpoint",
+      "sacred",
+      "quiet"
+    ],
+    "blurb": "A golden hilltop chedi reached by a naga staircase of 241 steps, looking out over the Ping River valley. Local legend links it to Queen Chamadevi in the 7th century, and the hill is scattered with old remains.",
+    "why": "A short climb to a quiet valley view on the same road as Pha Chor and Si Chom Thong.",
+    "touristiness": 1,
+    "time_needed": "45 min",
+    "getting_there": "Hired car via Hang Dong and San Pa Tong, on Highway 108 near km 43–44.",
+    "cost": "Free",
+    "best_time": "About 06:00–17:00 (sources differ). Late afternoon. Open 1–4 Jan.",
+    "coords": [
+      18.46499,
+      98.8035
+    ],
+    "image": "images/discover/cm-d-wat-phra-that-doi-noi.jpg",
+    "image_credit": "Mr Atsadang Katwibun, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Phrathat_Doi_Noi,_Doi_Lo,_Chiang_Mai.jpg",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/wat-phra-that-doi-noi/",
+      "https://www.lovethailand.org/travel/en/1-Chiang-Mai/30-Wat-Phra-That-Doi-Noi.html"
+    ]
+  }
+]

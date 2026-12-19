@@ -1,0 +1,645 @@
+[
+  {
+    "id": "kl-d-masjid-negara",
+    "region": "Kuala Lumpur",
+    "name": "Masjid Negara (National Mosque)",
+    "area": "Lake Gardens edge, central KL",
+    "distance": "10 min by Grab from KLCC; 10 min walk from KL Sentral",
+    "category": "Architecture",
+    "tags": [
+      "modern-architecture",
+      "sacred",
+      "grand",
+      "quiet"
+    ],
+    "blurb": "Malaysia's 1965 national mosque swaps the usual domes for a folded concrete roof shaped like a half-closed umbrella with 18 points, next to a 73 m minaret. Long marble verandas, reflecting pools and screens of geometric lattice make it feel more like a calm modernist pavilion than a monument. Visitors are lent robes at the door and can walk the courtyards and halls outside prayer times.",
+    "why": "A world-class piece of tropical modernism that most visitors skip for the Petronas Towers.",
+    "touristiness": 3,
+    "time_needed": "45 min - 1 h",
+    "getting_there": "Walk 10 min from KL Sentral or Pasar Seni MRT via the pedestrian bridges; Grab about RM 8-12 from Bukit Bintang.",
+    "cost": "Free (robes and headscarves lent free)",
+    "best_time": "Non-Muslim visiting windows are usually 9:00-12:00, 15:00-16:00 and 17:30-18:30 Sat-Thu; on Friday (25 Dec) only about 15:00-16:00 and 17:30-18:30 (times vary by source, unconfirmed). Go Thu 24 or Sat 26 Dec in the morning.",
+    "coords": [
+      3.14205,
+      101.69179
+    ],
+    "image": "images/discover/kl-d-masjid-negara.jpg",
+    "image_credit": "Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Kuala_Lumpur,_Meczet_Narodowy_Malezji_(04).jpg",
+    "links": [
+      "https://www.visitselangor.com/?p=3206",
+      "https://www.traveldojo.com/national-mosque-of-malaysia",
+      "https://en.wikipedia.org/wiki/National_Mosque_of_Malaysia"
+    ]
+  },
+  {
+    "id": "kl-d-shah-alam-blue-mosque",
+    "region": "Kuala Lumpur",
+    "name": "Sultan Salahuddin Abdul Aziz Mosque (Blue Mosque)",
+    "area": "Shah Alam, Selangor",
+    "distance": "40 min by car west of central KL",
+    "category": "History & temples",
+    "tags": [
+      "sacred",
+      "grand",
+      "lake",
+      "modern-architecture"
+    ],
+    "blurb": "One of the largest mosques in Southeast Asia, with a blue-and-silver dome about 51 m across and four 142 m minarets, among the tallest in the world. It sits above a lake and gardens, so the classic view is the dome reflected across the water. Free guided visits take you into the vast prayer hall under the patterned dome.",
+    "why": "Truly grand scale with very few foreign tourists, and a lake setting made for photos.",
+    "touristiness": 2,
+    "time_needed": "1-2 h",
+    "getting_there": "Grab about RM 35-50 each way (40 min); or KTM Komuter to Shah Alam then Grab 10 min.",
+    "cost": "Free",
+    "best_time": "Tourist visits roughly 10:00-12:00 and 14:00-16:00 Sat-Thu; closed to tourists on Fridays, so not 25 Dec (unconfirmed - check mssaas.gov.my). Late afternoon light on the lake is best.",
+    "coords": [
+      3.07874,
+      101.52111
+    ],
+    "image": "images/discover/kl-d-shah-alam-blue-mosque.jpg",
+    "image_credit": "Algazel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:SA-masjid-sultan-salahuddin-tasik.jpg",
+    "links": [
+      "https://selangor.travel/listing/sultan-salahuddin-abdul-aziz-mosque/",
+      "https://www.lonelyplanet.com/points-of-interest/masjid-sultan-salahuddin-abdul-aziz-shah/1219773",
+      "https://bernama.com/en/news.php?id=2507462"
+    ]
+  },
+  {
+    "id": "kl-d-klia-mosque",
+    "region": "Kuala Lumpur",
+    "name": "Sultan Abdul Samad Mosque (KLIA Mosque)",
+    "area": "Sepang, next to KL International Airport",
+    "distance": "10 min from KLIA; 50 min from central KL",
+    "category": "Architecture",
+    "tags": [
+      "sacred",
+      "quiet",
+      "grand",
+      "modern-architecture"
+    ],
+    "blurb": "A huge blue-domed mosque set in palm gardens beside the airport, built as the 'international mosque' for travellers and holding up to 8,000 people. Long colonnaded walkways and an open courtyard lead to the dome, and it is almost silent between prayers. Because it is open around the clock, it is an easy first stop on the morning you land.",
+    "why": "A calm, grand first hour in Malaysia on arrival day, on the way into the city.",
+    "touristiness": 1,
+    "time_needed": "30-45 min",
+    "getting_there": "Grab from KLIA about RM 15 (10 min), then continue to KL by Grab (about RM 70-90) instead of the KLIA Ekspres.",
+    "cost": "Free",
+    "best_time": "Reported open 24 h; avoid prayer times (around 13:15 and 16:30). Arrival morning Thu 24 Dec works well. Dress modestly; visitor rules for non-Muslims unconfirmed.",
+    "coords": [
+      2.78786,
+      101.67606
+    ],
+    "image": "images/discover/kl-d-klia-mosque.jpg",
+    "image_credit": "Zahirulnukman, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Masjid_Sultan_Abdul_Samad_KLIA_23_Julai_2023_2.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Sultan_Abdul_Samad_Mosque",
+      "https://au.trip.com/moments/poi-masjid-sultan-abdul-samad-klia-141745125",
+      "https://penang-traveltips.com/malaysia/selangor/klia-mosque.htm"
+    ]
+  },
+  {
+    "id": "kl-d-dong-zen-temple",
+    "region": "Kuala Lumpur",
+    "name": "Fo Guang Shan Dong Zen Temple",
+    "area": "Jenjarom, Kuala Langat, Selangor",
+    "distance": "1 h by car south-west of KL",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "garden",
+      "quiet",
+      "sacred"
+    ],
+    "blurb": "A large Taiwanese Buddhist monastery spread over landscaped grounds: a long avenue of Buddha statues, rock gardens with ponds and willows, a pagoda and a great hall with a towering golden Buddha. Outside Chinese New Year it is quiet, with nuns tending the gardens and a vegetarian cafe on site.",
+    "why": "A peaceful, large-scale temple garden that almost no foreign visitors reach.",
+    "touristiness": 2,
+    "time_needed": "1-1.5 h",
+    "getting_there": "Grab about RM 50-70 each way (1 h); easy to pair with Tanjung Sepat on the coast 35 min further.",
+    "cost": "Free",
+    "best_time": "Roughly 9:00/10:00-18:00 daily (sources differ, unconfirmed). Morning or late afternoon; any of 24-26 Dec.",
+    "coords": [
+      2.86894,
+      101.49141
+    ],
+    "image": "images/discover/kl-d-dong-zen-temple.jpg",
+    "image_credit": "Marufish from Alor Setar, Malaysia, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Dong_Chan_Temple_(8362625021).jpg",
+    "links": [
+      "https://www.visitselangor.com/?p=205",
+      "https://www.holidaygogogo.com/?p=28099"
+    ]
+  },
+  {
+    "id": "kl-d-masjid-jamek-river-of-life",
+    "region": "Kuala Lumpur",
+    "name": "Masjid Jamek and the Blue Pool (River of Life) at night",
+    "area": "Confluence of the Klang and Gombak rivers, old KL",
+    "distance": "In the centre; LRT Masjid Jamek",
+    "category": "Night",
+    "tags": [
+      "night",
+      "river",
+      "sacred",
+      "skyline"
+    ],
+    "blurb": "KL was founded where two muddy rivers meet; today the confluence is lit electric blue at night, with fountains and drifting artificial mist around the 1909 Masjid Jamek, its white domes and red-brick arches framed by glass towers. Walk the riverside promenade from Medan Pasar to the mosque after dark.",
+    "why": "The city's birthplace turned into an atmospheric night scene, a 2-minute walk from busier sights.",
+    "touristiness": 4,
+    "time_needed": "45 min",
+    "getting_there": "LRT Masjid Jamek station is right beside it; or walk 10 min from Merdeka Square.",
+    "cost": "Free",
+    "best_time": "After sunset, about 19:30-22:00; mist and lights run on and off through the evening (show times unconfirmed). Fine on all three nights.",
+    "coords": [
+      3.14893,
+      101.69568
+    ],
+    "image": "images/discover/kl-d-masjid-jamek-river-of-life.jpg",
+    "image_credit": "Balon Greyjoy, CC0, https://commons.wikimedia.org/wiki/File:20190822_Jamek_Mosque_Kolam_Biru-1.jpg",
+    "links": [
+      "https://kualalumpurcity.my/river-of-life/",
+      "https://www.thestar.com.my/metro/community/2017/08/30/a-blue-waterfront-for-kl-launch-of-masjid-jamek-fountain-marks-completion-of-first-phase-of-rol-proj",
+      "https://nashaplaneta.net/asia/malaysia/kuala-lumpur-river-of-life_en"
+    ]
+  },
+  {
+    "id": "kl-d-wat-chetawan",
+    "region": "Kuala Lumpur",
+    "name": "Wat Chetawan",
+    "area": "Jalan Gasing, Petaling Jaya",
+    "distance": "20 min by car south-west of central KL",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "quiet",
+      "sacred",
+      "local"
+    ],
+    "blurb": "Selangor's only Thai Buddhist temple, opened in 1962 and visited by King Bhumibol. A sharply tiered gold-and-white shrine hall, a gilded spirit pavilion and shady courtyards sit in a quiet suburban street, with monks and local families coming and going.",
+    "why": "A slice of Thai temple art in a calm neighbourhood setting, without the crowds.",
+    "touristiness": 2,
+    "time_needed": "45 min",
+    "getting_there": "Grab about RM 20-25 (20 min); or LRT Taman Jaya then 15 min walk.",
+    "cost": "Free",
+    "best_time": "7:00-21:30 daily (per 2020-2025 guides). Morning chanting or golden late afternoon.",
+    "coords": [
+      3.10267,
+      101.65161
+    ],
+    "image": "images/discover/kl-d-wat-chetawan.jpg",
+    "image_credit": "Lim Yuen Chun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thai_temple.jpg",
+    "links": [
+      "https://www.freemalaysiatoday.com/category/leisure/2025/05/12/welcome-to-wat-chetawan-selangors-only-thai-buddhist-temple",
+      "https://en.wikipedia.org/wiki/Wat_Chetawan",
+      "https://selangor.travel/listing/wat-chetawan-petaling-jaya/"
+    ]
+  },
+  {
+    "id": "kl-d-stadium-merdeka",
+    "region": "Kuala Lumpur",
+    "name": "Stadium Merdeka (Independence Stadium)",
+    "area": "Presint Merdeka 118, old KL",
+    "distance": "In the centre; MRT Merdeka",
+    "category": "History & temples",
+    "tags": [
+      "colonial",
+      "grand",
+      "skyline",
+      "unusual"
+    ],
+    "blurb": "The open-air stadium where Tunku Abdul Rahman shouted 'Merdeka!' seven times on 31 August 1957 to declare independence. Restored to its 1957 look and reopened in 2024, it now sits directly under Merdeka 118, the world's second-tallest building, so you stand in the 1950s grandstand looking up at a 679 m spire.",
+    "why": "The country's founding moment and its newest giant tower in a single view.",
+    "touristiness": 2,
+    "time_needed": "45 min - 1 h",
+    "getting_there": "MRT Merdeka station, or 10 min walk from Chinatown.",
+    "cost": "Free (heritage tours have been free with online booking)",
+    "best_time": "Reported 9:00-18:00, but access can be limited outside events; heritage tour slots need booking ahead (unconfirmed for late Dec 2026). Pair with the View at 118.",
+    "coords": [
+      3.13927,
+      101.70077
+    ],
+    "image": "images/discover/kl-d-stadium-merdeka.jpg",
+    "image_credit": "Fazley01, CC BY 4.0, https://commons.wikimedia.org/wiki/File:StadiumMerdeka_GrandstandFromNorth_Sep2024_2.jpg",
+    "links": [
+      "https://www.nst.com.my/amp/news/nation/2026/08/1522392/restoring-home-merdeka",
+      "https://www.malaymail.com/news/malaysia/2024/08/25/stadium-merdeka-is-open-now-enjoy-heritage-tours-community-markets-and-more-this-merdeka-week-video/148044",
+      "https://www.thestar.com.my/news/nation/2026/08/26/stepping-into-kls-history"
+    ]
+  },
+  {
+    "id": "kl-d-istana-budaya",
+    "region": "Kuala Lumpur",
+    "name": "Istana Budaya (National Theatre)",
+    "area": "Jalan Tun Razak, north-central KL",
+    "distance": "10 min by car from KLCC",
+    "category": "Architecture",
+    "tags": [
+      "modern-architecture",
+      "grand",
+      "art",
+      "night"
+    ],
+    "blurb": "Malaysia's national theatre, finished in 1999, is shaped like a giant traditional Malay roof and a sirih junjung (betel-leaf offering), with a turquoise tiled roof sweeping up over pools and palms. Next door, the National Library wears a roof shaped like a woven songket headdress. Reopened in 2026 after two years of repairs, it stages dance, musicals and opera.",
+    "why": "Bold Malay-modern architecture that few visitors see, with the chance of a show.",
+    "touristiness": 1,
+    "time_needed": "30 min outside; 2-3 h with a show",
+    "getting_there": "Grab about RM 8-12 from Bukit Bintang; LRT Titiwangsa is 10 min walk.",
+    "cost": "Free to see outside; shows typically RM 50-300",
+    "best_time": "Exterior any time, best at dusk when lit. Shows 19-20 Dec 2026 are confirmed; nothing confirmed yet for 24-26 Dec - check istanabudaya.gov.my.",
+    "coords": [
+      3.17436,
+      101.70367
+    ],
+    "image": "images/discover/kl-d-istana-budaya.jpg",
+    "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kuala-Lumpur_Malaysia_Istana-Budaya-01.jpg",
+    "links": [
+      "https://malaymail.com/news/life/2026/10/18/the-show-must-go-on-istana-budaya-gets-a-new-lease-of-life/239256",
+      "https://www.freemalaysiatoday.com/category/leisure/2026/12/03/curtains-up-local-performing-arts-highlights-in-december",
+      "https://en.wikipedia.org/wiki/Istana_Budaya"
+    ]
+  },
+  {
+    "id": "kl-d-gurdwara-tatt-khalsa",
+    "region": "Kuala Lumpur",
+    "name": "Gurdwara Sahib Tatt Khalsa Diwan",
+    "area": "Jalan Raja Alang, Chow Kit",
+    "distance": "In the centre; 10 min walk from Medan Tuanku monorail",
+    "category": "History & temples",
+    "tags": [
+      "sacred",
+      "local",
+      "food",
+      "quiet"
+    ],
+    "blurb": "The largest Sikh temple in Southeast Asia, founded in 1918, with a bright yellow-and-white facade and golden domes. Visitors cover their heads, leave shoes and can sit in the prayer hall while hymns play, then share the free communal vegetarian meal (langar) served to anyone at long floor mats.",
+    "why": "A warm, unguided cultural experience that almost no tourists know about.",
+    "touristiness": 1,
+    "time_needed": "1 h",
+    "getting_there": "Monorail to Medan Tuanku or Chow Kit then 10 min walk; Grab RM 8 from Bukit Bintang.",
+    "cost": "Free (donations welcome)",
+    "best_time": "Open daily; langar usually around lunchtime (exact times unconfirmed). Head scarves are provided.",
+    "coords": [
+      3.16429,
+      101.70022
+    ],
+    "image": "images/discover/kl-d-gurdwara-tatt-khalsa.jpg",
+    "image_credit": "Vano111ru, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gurdwara_Guru_Nanak_Darbar_Tat_Khalsa_Dewan.jpg",
+    "links": [
+      "https://www.freemalaysiatoday.com/category/leisure/2026/04/14/vaisakhi-at-southeast-asias-largest-gurdwara",
+      "https://www.lonelyplanet.com/points-of-interest/tatt-khalsa-diwan-gurdwara/391003"
+    ]
+  },
+  {
+    "id": "kl-d-sky-mirror",
+    "region": "Kuala Lumpur",
+    "name": "Sky Mirror (Pantai Sasaran sandbar)",
+    "area": "Straits of Malacca off Kuala Selangor",
+    "distance": "1 h 15 by car to Kuala Selangor, then 30 min by boat",
+    "category": "Nature & views",
+    "tags": [
+      "sea",
+      "boat",
+      "adventure",
+      "unusual",
+      "sunrise"
+    ],
+    "blurb": "A sandbar out in the Straits of Malacca that appears only at the lowest tides. A thin film of water stays on the sand, so when the wind drops the whole flat mirrors the sky and people seem to walk on clouds. Boats leave the old town jetty in Kuala Selangor and you get about an hour on the sand before the sea returns.",
+    "why": "A rare natural illusion, and the 24 Dec 2026 supermoon brings exactly the low tides it needs.",
+    "touristiness": 3,
+    "time_needed": "Half day (5-6 h door to door)",
+    "getting_there": "Self-arranged: Grab/car 1 h 15 to the Sky Mirror jetty, boat ticket about RM 70-110. Or a tour from KL with transfers (about USD 50-155).",
+    "cost": "Boat about RM 70-110 (USD 18-31 on Klook/GlobalTix); private tours more",
+    "best_time": "Trips run only for a few days around full and new moon. Full moon is 24 Dec 2026, so 23-27 Dec should have morning departures - confirm the tide schedule when booking.",
+    "coords": [
+      3.34246,
+      101.25088
+    ],
+    "image": "images/discover/kl-d-sky-mirror.jpg",
+    "image_credit": "Fuzheado, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sandbar_and_tourist_attraction_in_the_Straits_of_Malacca.jpg",
+    "links": [
+      "https://klook.com/en-AU/blog/sky-mirror-sasaran-kuala-selangor",
+      "https://www.klook.com/en-SG/activity/34530-sky-mirror-sasaran-beach-experience-kuala-selangor/",
+      "https://www.moongiant.com/moonphases/december/2026/"
+    ]
+  },
+  {
+    "id": "kl-d-istana-lama-seri-menanti",
+    "region": "Kuala Lumpur",
+    "name": "Istana Lama Seri Menanti (Old Royal Palace)",
+    "area": "Seri Menanti, Kuala Pilah, Negeri Sembilan",
+    "distance": "1 h 30 by car south-east of KL",
+    "category": "History & temples",
+    "tags": [
+      "palace",
+      "village",
+      "mountain",
+      "quiet",
+      "grand"
+    ],
+    "blurb": "A four-storey royal palace built from 1902 to 1908 entirely of timber, held up by 99 carved pillars and pegged together without nails - the largest all-wood palace in Malaysia. It stands on a lawn in a green valley ringed by hills, near the current royal palace and the royal mausoleum of the Minangkabau-descended state.",
+    "why": "A grand wooden palace in a quiet royal valley, with almost no other visitors.",
+    "touristiness": 1,
+    "time_needed": "1-1.5 h (plus drive)",
+    "getting_there": "Car or Grab for the day (about RM 300-400 return); no practical public transport. Pair with Seremban's Istana Ampang Tinggi on the way.",
+    "cost": "Free when the museum is open",
+    "best_time": "The museum inside was reported closed for repairs in 2024 and reopening is unconfirmed; the exterior and grounds remain viewable. Morning light with the hills behind.",
+    "coords": [
+      2.69793,
+      102.15691
+    ],
+    "image": "images/discover/kl-d-istana-lama-seri-menanti.jpg",
+    "image_credit": "Megat asyraf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:GOPR0624.jpg",
+    "links": [
+      "https://malaysia-traveller.com/royal-museum-seri-menanti.html",
+      "https://en.wikipedia.org/wiki/Istana_Seri_Menanti",
+      "https://www.lonelyplanet.com/points-of-interest/muzium-diraja-istana-lama-sri-menanti/1152632"
+    ]
+  },
+  {
+    "id": "kl-d-istana-ampang-tinggi",
+    "region": "Kuala Lumpur",
+    "name": "Istana Ampang Tinggi and the Minangkabau houses (Negeri Sembilan State Museum)",
+    "area": "Seremban, Negeri Sembilan",
+    "distance": "1 h by car south of KL",
+    "category": "History & temples",
+    "tags": [
+      "palace",
+      "village",
+      "quiet",
+      "museum"
+    ],
+    "blurb": "A 19th-century carved timber palace, moved piece by piece to the state museum grounds, sits beside traditional Minangkabau houses with sweeping buffalo-horn rooflines. You can walk around the stilted wooden buildings and into the museum hall, which is itself shaped like a giant Minangkabau roof.",
+    "why": "Real royal Malay timber architecture in an uncrowded park, an easy stop on the way to Seri Menanti.",
+    "touristiness": 1,
+    "time_needed": "1 h",
+    "getting_there": "Car or Grab 1 h; or KTM Komuter to Seremban (about 1 h 30) then Grab 10 min.",
+    "cost": "Grounds free; some galleries charge a small fee since 2025 (unconfirmed amount)",
+    "best_time": "Reported 10:00-18:00 daily, with a Friday midday break (unconfirmed for public holidays such as 25 Dec).",
+    "coords": [
+      2.71729,
+      101.92034
+    ],
+    "image": "images/discover/kl-d-istana-ampang-tinggi.jpg",
+    "image_credit": "Zahirulnukman, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Istana_Ampang_Tinggi_2.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Istana_Ampang_Tinggi",
+      "https://www.thestar.com.my/metro/metro-news/2025/03/14/negri-museum-charging-entry-fee-for-galleries",
+      "https://www.lonelyplanet.com/malaysia/seremban/attractions/muzium-negeri-sembilan/a/poi-sig/1152626/1317196"
+    ]
+  },
+  {
+    "id": "kl-d-pengkalan-kempas",
+    "region": "Kuala Lumpur",
+    "name": "Pengkalan Kempas megaliths and Kota Lukut fort",
+    "area": "Near Port Dickson, Negeri Sembilan",
+    "distance": "1 h 30 by car south of KL",
+    "category": "History & temples",
+    "tags": [
+      "ruin",
+      "unusual",
+      "quiet",
+      "sacred"
+    ],
+    "blurb": "Three carved granite standing stones, nicknamed the sword, the spoon and the rudder, stand beside the 15th-century tomb of Sheikh Ahmad Majnun, thought to be one of the oldest Muslim graves in Malaya, with inscriptions in both Jawi and older Kawi script. Half an hour north, the hilltop earthworks of Kota Lukut, an 1840s tin-trade fort, overlook the coast.",
+    "why": "Mysterious ancient stones that even most Malaysians have never heard of.",
+    "touristiness": 1,
+    "time_needed": "2-3 h with Kota Lukut",
+    "getting_there": "Car or Grab for the day (about RM 300 return); combine with Port Dickson's coast.",
+    "cost": "Free (unconfirmed)",
+    "best_time": "Daytime; opening hours unconfirmed (managed by the Negeri Sembilan Museum Board). Morning before the heat.",
+    "coords": [
+      2.4503,
+      102.015
+    ],
+    "image": "images/discover/kl-d-pengkalan-kempas.jpg",
+    "image_credit": "Pakbelang, CC0, https://commons.wikimedia.org/wiki/File:Pengkalan_Kempas_megaliths.jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Pengkalan_Kempas_Historical_Complex",
+      "https://museumvolunteersjmm.com/2021/09/20/a-very-rough-guide-to-pengkalan-kempas-and-kuala-linggi/",
+      "https://www.lonelyplanet.com/points-of-interest/pengkalan-kempas-megalith-site/1604571"
+    ]
+  },
+  {
+    "id": "kl-d-lata-kinjang",
+    "region": "Kuala Lumpur",
+    "name": "Lata Kinjang waterfall",
+    "area": "Chenderiang, near Tapah, Perak",
+    "distance": "1 h 45 by car north of KL",
+    "category": "Nature & views",
+    "tags": [
+      "waterfall",
+      "forest",
+      "hike",
+      "nature",
+      "village"
+    ],
+    "blurb": "One of the tallest waterfalls in Peninsular Malaysia, dropping in long white steps down a granite face high above the jungle - you can even see it from the North-South Highway. A path climbs beside the cascades to pools and a viewpoint, and the site is run by the local Semai Orang Asli community.",
+    "why": "A huge, little-known waterfall in Perak, outside Selangor's monsoon closures.",
+    "touristiness": 2,
+    "time_needed": "2-3 h (plus drive)",
+    "getting_there": "Car or Grab for the day (about RM 350-450 return); exit the highway at Tapah or Bidor. Combine with Gua Tempurung 25 min north.",
+    "cost": "About RM 3 (sources differ)",
+    "best_time": "About 8:00/9:00-17:00/18:00 daily (sources differ). Perak is not under Selangor's closure, but check for weather closures in December rains; go in the morning before afternoon storms.",
+    "coords": [
+      4.30069,
+      101.25449
+    ],
+    "image": "images/discover/kl-d-lata-kinjang.jpg",
+    "image_credit": "Kaveri08, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lata_kinjang_waterfall.jpg",
+    "links": [
+      "https://www.malaymail.com/news/life/2025/05/11/lata-kinjang-more-than-a-waterfall-a-vital-lifeline-sustaining-orang-asli-heritage-economy-and-traditions/176382",
+      "https://www.thestar.com.my/lifestyle/travel/2021/06/03/the-magic-of-lata-kinjang-waterfall-in-perak",
+      "https://www.tahanoutdoor.com/blogs/camping/lata-kinjang-campsite-review"
+    ]
+  },
+  {
+    "id": "kl-d-gua-tempurung",
+    "region": "Kuala Lumpur",
+    "name": "Gua Tempurung cave",
+    "area": "Gopeng, Kampar, Perak",
+    "distance": "2 h by car north of KL",
+    "category": "Adventure",
+    "tags": [
+      "cave",
+      "adventure",
+      "river",
+      "grand"
+    ],
+    "blurb": "The longest limestone cave in Peninsular Malaysia, running about 3 km through a hill with five great domed chambers, flowstone 'golden' formations and an underground river. Dry tours follow walkways up to the 'Top of the World' chamber; the wet Grand Tour has you wading and crawling through the river passage with a headlamp.",
+    "why": "Real caving through giant chambers, a big step up from Batu Caves.",
+    "touristiness": 2,
+    "time_needed": "2-4 h depending on tour (plus drive)",
+    "getting_there": "Car or Grab for the day (about RM 400-500 return); 2 h each way. Pair with Lata Kinjang.",
+    "cost": "Foreigners about RM 40-50 depending on tour (unconfirmed for 2026)",
+    "best_time": "About 9:00-16:00 daily, last long tour around noon; closed on Hari Raya. Wet tours depend on river level after rain - call ahead (+60 14-220 4142).",
+    "coords": [
+      4.417,
+      101.18815
+    ],
+    "image": "images/discover/kl-d-gua-tempurung.jpg",
+    "image_credit": "andre oortgijs, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gua_Tempurung_-_panoramio_(5).jpg",
+    "links": [
+      "https://www.tourismperakmalaysia.com/?p=3676",
+      "https://showcaves.com/english/my/showcaves/Tempurung.html",
+      "https://www.trustedmalaysia.com/guide-to-spelunking-in-gua-tempurung"
+    ]
+  },
+  {
+    "id": "kl-d-teluk-intan",
+    "region": "Kuala Lumpur",
+    "name": "Leaning Tower of Teluk Intan and Pasir Salak",
+    "area": "Teluk Intan, Hilir Perak",
+    "distance": "2 h by car north-west of KL",
+    "category": "Architecture",
+    "tags": [
+      "unusual",
+      "colonial",
+      "river",
+      "night",
+      "village"
+    ],
+    "blurb": "An 1885 Chinese-built water tower and clock tower that has leaned visibly since the soft riverside soil gave way - Malaysia's own Pisa, painted with Chinese pagoda details and lit gold at night. Half an hour upriver, Pasir Salak's historical complex has carved Malay houses on the Perak River where the first British Resident was killed in 1875.",
+    "why": "A quirky, genuinely leaning landmark in a sleepy river town, plus a dramatic piece of colonial history.",
+    "touristiness": 1,
+    "time_needed": "2-3 h (plus drive)",
+    "getting_there": "Car or Grab for the day (about RM 400-500 return).",
+    "cost": "Square free; tower interior about RM 2 when open (unconfirmed)",
+    "best_time": "Tower about 8:00-17:00 weekdays, 9:00-18:00 weekends and holidays (unconfirmed). Stay until dusk to see it lit.",
+    "coords": [
+      4.02519,
+      101.01938
+    ],
+    "image": "images/discover/kl-d-teluk-intan.jpg",
+    "image_credit": "Williamtklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_Leaning_Clock_Tower_of_Teluk_Intan_After_Dark_(pic.2).jpg",
+    "links": [
+      "https://www.thestar.com.my/lifestyle/travel/2023/08/28/you-can-visit-this-leaning-tower-in-teluk-intan",
+      "https://en.wikipedia.org/wiki/Leaning_Tower_of_Teluk_Intan",
+      "https://en.wikipedia.org/wiki/Pasir_Salak_Historical_Complex"
+    ]
+  },
+  {
+    "id": "kl-d-sungai-selangor-dam",
+    "region": "Kuala Lumpur",
+    "name": "Sungai Selangor Dam and Kuala Kubu Bharu",
+    "area": "Hulu Selangor",
+    "distance": "1 h 15 by car north of KL",
+    "category": "Nature & views",
+    "tags": [
+      "lake",
+      "viewpoint",
+      "mountain",
+      "quiet",
+      "village"
+    ],
+    "blurb": "A winding road above the old planned town of Kuala Kubu Bharu climbs to a huge reservoir that drowned a whole valley in 2002, now a still green lake ringed by forested ridges of the Titiwangsa Range. Stop at the viewpoints and the SPLASH information centre, then wander KKB's 1930s shophouses on the way back.",
+    "why": "Big, quiet mountain-lake views on the road to Fraser's Hill, without the full trip.",
+    "touristiness": 1,
+    "time_needed": "3-4 h with the drive",
+    "getting_there": "Car or Grab (about RM 200-250 return); or KTM Komuter to Kuala Kubu Bharu (about 1 h 30) then taxi to the dam (about RM 15 each way).",
+    "cost": "Free",
+    "best_time": "Roadside viewpoints any time in daylight. The dam is not a forest eco park, but forest trails nearby are closed until 31 Jan 2027; check the road is open after heavy rain.",
+    "coords": [
+      3.57707,
+      101.7016
+    ],
+    "image": "images/discover/kl-d-sungai-selangor-dam.jpg",
+    "image_credit": "Slleong, CC0, https://commons.wikimedia.org/wiki/File:Sungai_Selangor_Dam_1.jpg",
+    "links": [
+      "https://en.wikivoyage.org/wiki/Kuala_Kubu_Bahru",
+      "https://nst.com.my/amp/lifestyle/jom/2024/05/1051866/jom-kuala-kubu-barus-hidden-treasures",
+      "https://malaysia.travel/explore/kuala-kubu-bharu"
+    ]
+  },
+  {
+    "id": "kl-d-tanjung-sepat",
+    "region": "Kuala Lumpur",
+    "name": "Tanjung Sepat Lovers' Bridge at sunset",
+    "area": "Tanjung Sepat, Kuala Langat, Selangor",
+    "distance": "1 h 15 by car south-west of KL",
+    "category": "Nature & views",
+    "tags": [
+      "sea",
+      "sunset",
+      "village",
+      "quiet",
+      "food"
+    ],
+    "blurb": "A long timber jetty runs out over the Straits of Malacca from a small Chinese fishing town, ideal for watching the sun drop into the sea. Around it are coffee and dragon-fruit farms, a seafood waterfront and local bakeries selling the town's famous pau buns.",
+    "why": "An unhurried coastal sunset in a real fishing village, easy to pair with Dong Zen Temple.",
+    "touristiness": 2,
+    "time_needed": "2-3 h",
+    "getting_there": "Car or Grab (about RM 80-100 each way); combine with Dong Zen Temple (35 min).",
+    "cost": "Free",
+    "best_time": "Sunset around 19:15; any of 24-26 Dec. Weekend crowds are local and light.",
+    "coords": [
+      2.65572,
+      101.55563
+    ],
+    "image": "images/discover/kl-d-tanjung-sepat.jpg",
+    "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jambatan_Cinta_Tanjung_Sepat_(211128).jpg",
+    "links": [
+      "https://en.wikipedia.org/wiki/Tanjung_Sepat",
+      "https://says.com/my/lifestyle/best-road-trips-in-malaysia"
+    ]
+  },
+  {
+    "id": "kl-d-gunung-datuk",
+    "region": "Kuala Lumpur",
+    "name": "Gunung Datuk summit",
+    "area": "Rembau, Negeri Sembilan",
+    "distance": "1 h 30 by car south-east of KL",
+    "category": "Adventure",
+    "tags": [
+      "hike",
+      "mountain",
+      "viewpoint",
+      "forest",
+      "adventure"
+    ],
+    "blurb": "An 885 m peak whose top is a pile of giant granite boulders poking out of the rainforest. A steep 2 km jungle trail leads up, and steel ladders take you onto the rocks for a 360-degree view over Negeri Sembilan's hills and, on clear days, to the Straits of Malacca. Legend says a giant footprint is carved into one boulder.",
+    "why": "The best adventure summit within reach, in a state not covered by Selangor's closures.",
+    "touristiness": 1,
+    "time_needed": "4-5 h hike (plus drive)",
+    "getting_there": "Car or Grab for the day (about RM 300 return) to Taman Eko Rimba Gunung Datuk; register at the entrance booth.",
+    "cost": "About RM 5 for Malaysians; one source says RM 20 for foreigners",
+    "best_time": "Start by 7:00-8:00 to beat heat and afternoon storms. Unconfirmed: a June 2026 visitor report says foreigners may be refused or asked to hire a costly guide - call the Negeri Sembilan Forestry Department first.",
+    "coords": [
+      2.55087,
+      102.18257
+    ],
+    "image": "images/discover/kl-d-gunung-datuk.jpg",
+    "image_credit": "Izudin101, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gunung_Datuk_Rocky_Peak.jpg",
+    "links": [
+      "https://www.tahanoutdoor.com/blogs/camping/gunung-datuk-hikers-guide",
+      "https://www.freemalaysiatoday.com/category/top-lifestyle/2021/06/12/gunung-datuk-a-jewel-of-negeri-sembilan/",
+      "https://en.wikivoyage.org/wiki/Mount_Datuk"
+    ]
+  },
+  {
+    "id": "kl-d-bukit-tinggi-japanese-village",
+    "region": "Kuala Lumpur",
+    "name": "Japanese Village and Botanical Garden, Bukit Tinggi",
+    "area": "Berjaya Hills, Bentong, Pahang",
+    "distance": "50 min by car north-east of KL",
+    "category": "Nature & views",
+    "tags": [
+      "garden",
+      "mountain",
+      "quiet",
+      "forest"
+    ],
+    "blurb": "At about 800 m in the cool hills, a Japanese garden of mossy stones, ponds, bridges and a tea house sits in the cloud forest above the Colmar Tropicale French village. Up 88 steps, the botanical garden has bamboo groves and highland plants, and mist often rolls through in the afternoon.",
+    "why": "Cool, misty hill air and a quiet garden less than an hour from the city.",
+    "touristiness": 3,
+    "time_needed": "2-3 h",
+    "getting_there": "Car or Grab (about RM 100-120 each way, 50 min) via the Karak Highway; tours from KL also stop here.",
+    "cost": "About RM 14 (unconfirmed)",
+    "best_time": "10:00-17:00 daily (2025 sources). Weekday mornings are quietest; 25 Dec will be busier with local holidaymakers.",
+    "coords": [
+      3.41982,
+      101.84185
+    ],
+    "image": "images/discover/kl-d-bukit-tinggi-japanese-village.jpg",
+    "image_credit": "Cerevisae, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Japanese_Botanical_Garden.jpg",
+    "links": [
+      "https://says.com/my/lifestyle/this-hidden-village-in-pahang-lets-you-experience-japan-without-leaving-malaysia",
+      "https://thesmartlocal.my/colmar-tropicale/amp/"
+    ]
+  }
+]

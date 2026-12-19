@@ -1,0 +1,257 @@
+[
+  {
+    "id": "sr-d-banteay-thom",
+    "name": "Banteay Thom",
+    "area": "Angkor park, forest north-west of Angkor Thom",
+    "distance": "14 km north of the Old Market; 40 min by motorbike or bicycle, the last part on a dirt track",
+    "category": "Adventure",
+    "tags": [
+      "ruin",
+      "temple",
+      "forest",
+      "bike",
+      "adventure",
+      "quiet"
+    ],
+    "blurb": "A medium-sized Buddhist temple from the reign of Jayavarman VII, lost in scrub forest beyond the north-west corner of Angkor Thom's wall. Inside a laterite wall and old water basins are three towers, two libraries and galleries, with reliefs of the Buddha leaving his palace and the attack of the demon Mara. It is overgrown, partly looted and rarely visited.",
+    "why": "The closest you get to discovering an Angkor ruin yourself: you have to find it, and you will almost certainly be alone.",
+    "touristiness": 1,
+    "time_needed": "2–3 h including the ride",
+    "getting_there": "Rent a mountain bike ($2–10/day) or take a motorbike driver; tuk-tuks cannot use the track. Take an offline map; ask at the Angkor Thom North Gate if unsure. Stay on paths.",
+    "cost": "Free by most reports (no ticket check at the site); the roads there pass Angkor Pass checkpoints, so carry yours.",
+    "best_time": "Morning (cooler, better light). Dry in January. Directions and track condition unconfirmed for 2027.",
+    "coords": [
+      13.47354,
+      103.84462
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-prasat-top-west",
+    "name": "Western Prasat Top (Monument 486)",
+    "area": "Angkor Thom, forest 500 m south-west of the Bayon",
+    "distance": "9.5 km (25 min by tuk-tuk) north of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "forest",
+      "quiet",
+      "sacred"
+    ],
+    "blurb": "Three slim sandstone sanctuaries on a single base, sitting in quiet forest a short walk from the Bayon. Built as a Hindu shrine around the 10th century, it was turned into a Buddhist temple and kept in use into the 1600s; Japanese archaeologists found Buddha statues buried in the terrace in front. Standing Buddhas are carved on the false doors.",
+    "why": "A peaceful, little-known shrine where you can see Angkor's change from Hinduism to Buddhism in one building, steps from the busiest temple in the park.",
+    "touristiness": 1,
+    "time_needed": "20–30 min",
+    "getting_there": "From the Bayon, take the road towards the West Gate; a small signed path leads south into the trees.",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+    "best_time": "7:30–17:30; midday is fine as the site is shaded.",
+    "coords": [
+      13.43916,
+      103.85186
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-sihanouk-angkor-museum",
+    "name": "Preah Norodom Sihanouk-Angkor Museum",
+    "area": "Charles de Gaulle Road, on the way to Angkor Wat",
+    "distance": "4 km (10 min by tuk-tuk) north of the Old Market",
+    "category": "Museums & art",
+    "tags": [
+      "museum",
+      "art",
+      "quiet",
+      "unusual"
+    ],
+    "blurb": "A small, calm museum built to hold a hoard of 274 Buddha statues that a Japanese team dug up at Banteay Kdei in 2001. They had been deliberately buried around the 13th century, probably during a Hindu backlash, and the rows of headless and intact Buddhas are displayed together like a crowd.",
+    "why": "A real archaeological mystery, told in one room, with a fraction of the visitors of the National Museum.",
+    "touristiness": 1,
+    "time_needed": "45 min–1 h",
+    "getting_there": "Tuk-tuk ($2–3) or bicycle; easy to add on the way to or from the park.",
+    "cost": "About $3 (unconfirmed for 2027)",
+    "best_time": "Tue–Sun 8:30–16:30 (APSARA); closed Mondays. Opening on the 7 Jan public holiday unconfirmed.",
+    "coords": [
+      13.38211,
+      103.88082
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-angkor-zipline",
+    "name": "Angkor Zipline",
+    "area": "Inside Angkor park, forest east of Angkor Thom (near Ta Nei)",
+    "distance": "12 km (30 min by car) north of the Old Market",
+    "category": "Adventure",
+    "tags": [
+      "adventure",
+      "forest",
+      "nature"
+    ],
+    "blurb": "A canopy course of ziplines, sky bridges and abseils built inside the protected forest of the Angkor park, with platforms up to about 35 m high and a single line of about 135 m. Pileated gibbons have been reintroduced into the same forest, and you may hear them calling.",
+    "why": "The only way to see Angkor's forest from above the trees, mixing adrenaline with real jungle, 10 minutes from Angkor Thom.",
+    "touristiness": 3,
+    "time_needed": "2–4 h including transfer",
+    "getting_there": "Book with free hotel pickup (then no Angkor Pass is needed), or go yourself on a pass day.",
+    "cost": "About $45–110 depending on course and seller (official prices not published online)",
+    "best_time": "Daily 7:00–16:00; morning slots are cooler.",
+    "coords": [
+      13.45309,
+      103.88335
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-angkor-botanical-garden",
+    "name": "Angkor Botanical Garden (now open at night)",
+    "area": "Between the Siem Reap river and Charles de Gaulle Road, north of town",
+    "distance": "3.5 km (10 min by tuk-tuk) north of the Old Market",
+    "category": "Night",
+    "tags": [
+      "garden",
+      "night",
+      "nature",
+      "quiet",
+      "local"
+    ],
+    "blurb": "A free botanical garden run by the APSARA heritage authority, with forest trails, lotus ponds and bamboo and wooden bridges. Since 7 December 2026 a new lighting system lets visitors walk it after dark, and local families come out for the cool evening air.",
+    "why": "A brand-new night walk that almost no foreign visitors know about yet, and a green break between temple days.",
+    "touristiness": 2,
+    "time_needed": "1–2 h",
+    "getting_there": "Tuk-tuk $2–3 from town, or cycle along the river road.",
+    "cost": "Free (small parking fee for bikes)",
+    "best_time": "Daytime and evening; exact night hours unconfirmed. Go around sunset to see it both lit and in daylight.",
+    "coords": [
+      13.38546,
+      103.86235
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-prei-monti",
+    "name": "Prasat Prei Monti",
+    "area": "Roluos, forest 2 km south of Bakong",
+    "distance": "15 km (35 min by tuk-tuk) south-east of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "ruin",
+      "temple",
+      "forest",
+      "quiet",
+      "village"
+    ],
+    "blurb": "Three 9th-century brick towers in a forest clearing inside a large moated enclosure, possibly the royal palace of Hariharalaya, the first capital of the Angkor era. The path in crosses rice fields and village gardens, and even tuk-tuk drivers sometimes get lost finding it.",
+    "why": "The quiet, forgotten corner of the oldest Angkor capital, where you may be the only visitor all day.",
+    "touristiness": 1,
+    "time_needed": "30–45 min (plus the ride)",
+    "getting_there": "Tuk-tuk or bike via National Road 6 to Roluos, then the dirt road south from Bakong; download an offline map.",
+    "cost": "Free (no ticket check reported)",
+    "best_time": "Morning; open daylight hours.",
+    "coords": [
+      13.32808,
+      103.97154
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-chau-srei-vibol",
+    "name": "Chau Srei Vibol (Wat Trach)",
+    "area": "Hilltop 26 km east of town, off Road 66",
+    "distance": "26 km (45 min by car or tuk-tuk) east of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "ruin",
+      "viewpoint",
+      "sacred",
+      "quiet"
+    ],
+    "blurb": "An 11th-century temple on top of a small hill, ringed by a moat and a laterite wall. A 150 m stone stair shaded by trees climbs to the collapsed sanctuary, with a big tree growing out of the ruins, scattered lions and a lotus pond, and a small working monastery sits just behind it.",
+    "why": "Hilltop ruin, forest and living monastery in one, with views over rice fields to Phnom Kulen, and very few other visitors.",
+    "touristiness": 1,
+    "time_needed": "1–1.5 h (plus 1.5 h return drive)",
+    "getting_there": "Car ($35–45 return) or tuk-tuk ($20–25): National Road 6 east 16 km, then left on Road 66 for 9 km. Pairs well with Banteay Ampil (15 km further east).",
+    "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72) (stated by Cambodianess, Jan 2026)",
+    "best_time": "7:30–17:30; late afternoon for warm light (Lonely Planet suggests sunset).",
+    "coords": [
+      13.41817,
+      104.02208
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-banteay-ampil",
+    "name": "Banteay Ampil",
+    "area": "Soutr Nikom district, among rice fields 30–40 km east of town",
+    "distance": "About 35 km (50 min–1 h by car) east of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "ruin",
+      "village",
+      "quiet",
+      "forest"
+    ],
+    "blurb": "A 12th-century Angkor Wat-era temple in a forest clearing surrounded by rice fields. Laterite walls enclose a central sanctuary partly collapsed under tree roots, with fallen roof slabs all around, and two libraries with crisp floral carving. Newly improved roads have made it reachable, but it still sees very few foreigners.",
+    "why": "A well-preserved, almost unknown Angkor-period temple with no ticket and no crowd, set in classic Cambodian countryside.",
+    "touristiness": 1,
+    "time_needed": "1 h (plus 2 h return drive)",
+    "getting_there": "Car with driver ($40–50 return); search 'Prasat Banteay Ampil, Soutr Nikom'. Combine with Chau Srei Vibol on the way.",
+    "cost": "Free (no Angkor Pass needed per Cambodianess, Aug 2025)",
+    "best_time": "Daylight; morning or late afternoon. Bring water and grippy shoes.",
+    "coords": [
+      13.4212,
+      104.09323
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-accb",
+    "name": "Angkor Centre for Conservation of Biodiversity (ACCB)",
+    "area": "Foot of Phnom Kulen, at the Kbal Spean car park",
+    "distance": "45 km (1 h 15 by car) north-east of the Old Market",
+    "category": "Nature & views",
+    "tags": [
+      "nature",
+      "forest",
+      "unusual",
+      "quiet"
+    ],
+    "blurb": "Cambodia's main rescue and breeding centre for rare wildlife, hidden in the forest at the foot of Phnom Kulen. A conservation guide walks you past enclosures of animals you will almost never see in the wild, such as pangolins, slow lorises, leopard cats, hornbills, storks and rare turtles.",
+    "why": "A rare look at Cambodia's wildlife, run by conservationists rather than as a zoo, and visitable only twice a day.",
+    "touristiness": 1,
+    "time_needed": "1.5–2 h",
+    "getting_there": "Car ($40–50 return) or tuk-tuk ($25–30); pairs with Kbal Spean or Banteay Srei on the same road.",
+    "cost": "Donation, minimum about $3 (unconfirmed for 2027)",
+    "best_time": "Guided tours only, Mon–Sat at 9:00 and 13:00; closed Sundays. Arrive on time (latecomers are turned away). Running on the 7 Jan holiday unconfirmed.",
+    "coords": [
+      13.67816,
+      104.02586
+    ],
+    "region": "Siem Reap"
+  },
+  {
+    "id": "sr-d-preah-enkosei",
+    "name": "Wat Preah Enkosei",
+    "area": "East bank of the Siem Reap river, north of the centre",
+    "distance": "2.5 km (8 min by tuk-tuk) north of the Old Market",
+    "category": "History & temples",
+    "tags": [
+      "temple",
+      "sacred",
+      "local",
+      "quiet"
+    ],
+    "blurb": "Two weathered 10th-century brick towers from 968 stand in the grounds of a busy working pagoda, between monks' houses and a modern gilded prayer hall. The old lintels still carry carvings of Indra on his three-headed elephant.",
+    "why": "A thousand-year-old temple you can reach on foot from town, free and wrapped in everyday monastery life.",
+    "touristiness": 1,
+    "time_needed": "30 min",
+    "getting_there": "Walk or cycle up the east-bank river road from the Old Market.",
+    "cost": "Free (donation welcome)",
+    "best_time": "Early morning (monks' chanting) or late afternoon; daylight hours.",
+    "coords": [
+      13.37261,
+      103.86636
+    ],
+    "region": "Siem Reap"
+  }
+]

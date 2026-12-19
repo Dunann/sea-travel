@@ -1,0 +1,2622 @@
+[
+ {
+  "id": "kl-d-masjid-negara",
+  "region": "Kuala Lumpur",
+  "name": "Masjid Negara (National Mosque)",
+  "area": "Lake Gardens edge, central KL",
+  "distance": "10 min by Grab from KLCC; 10 min walk from KL Sentral",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "sacred",
+   "grand",
+   "quiet"
+  ],
+  "blurb": "Malaysia's 1965 national mosque swaps the usual domes for a folded concrete roof shaped like a half-closed umbrella with 18 points, next to a 73 m minaret. Long marble verandas, reflecting pools and screens of geometric lattice make it feel more like a calm modernist pavilion than a monument. Visitors are lent robes at the door and can walk the courtyards and halls outside prayer times.",
+  "why": "A world-class piece of tropical modernism that most visitors skip for the Petronas Towers.",
+  "touristiness": 3,
+  "time_needed": "45 min - 1 h",
+  "getting_there": "Walk 10 min from KL Sentral or Pasar Seni MRT via the pedestrian bridges; Grab about RM 8-12 from Bukit Bintang.",
+  "cost": "Free (robes and headscarves lent free)",
+  "best_time": "Non-Muslim visiting windows are usually 9:00-12:00, 15:00-16:00 and 17:30-18:30 Sat-Thu; on Friday (25 Dec) only about 15:00-16:00 and 17:30-18:30 (times vary by source, unconfirmed). Go Thu 24 or Sat 26 Dec in the morning.",
+  "coords": [
+   3.14205,
+   101.69179
+  ],
+  "image": "images/kl-d-masjid-negara.jpg",
+  "image_credit": "Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Kuala_Lumpur,_Meczet_Narodowy_Malezji_(04).jpg",
+  "links": [
+   "https://www.visitselangor.com/?p=3206",
+   "https://www.traveldojo.com/national-mosque-of-malaysia",
+   "https://en.wikipedia.org/wiki/National_Mosque_of_Malaysia"
+  ]
+ },
+ {
+  "id": "kl-d-shah-alam-blue-mosque",
+  "region": "Kuala Lumpur",
+  "name": "Sultan Salahuddin Abdul Aziz Mosque (Blue Mosque)",
+  "area": "Shah Alam, Selangor",
+  "distance": "40 min by car west of central KL",
+  "category": "History & temples",
+  "tags": [
+   "sacred",
+   "grand",
+   "lake",
+   "modern-architecture"
+  ],
+  "blurb": "One of the largest mosques in Southeast Asia, with a blue-and-silver dome about 51 m across and four 142 m minarets, among the tallest in the world. It sits above a lake and gardens, so the classic view is the dome reflected across the water. Free guided visits take you into the vast prayer hall under the patterned dome.",
+  "why": "Truly grand scale with very few foreign tourists, and a lake setting made for photos.",
+  "touristiness": 2,
+  "time_needed": "1-2 h",
+  "getting_there": "Grab about RM 35-50 each way (40 min); or KTM Komuter to Shah Alam then Grab 10 min.",
+  "cost": "Free",
+  "best_time": "Tourist visits roughly 10:00-12:00 and 14:00-16:00 Sat-Thu; closed to tourists on Fridays, so not 25 Dec (unconfirmed - check mssaas.gov.my). Late afternoon light on the lake is best.",
+  "coords": [
+   3.07874,
+   101.52111
+  ],
+  "image": "images/kl-d-shah-alam-blue-mosque.jpg",
+  "image_credit": "Algazel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:SA-masjid-sultan-salahuddin-tasik.jpg",
+  "links": [
+   "https://selangor.travel/listing/sultan-salahuddin-abdul-aziz-mosque/",
+   "https://www.lonelyplanet.com/points-of-interest/masjid-sultan-salahuddin-abdul-aziz-shah/1219773",
+   "https://bernama.com/en/news.php?id=2507462"
+  ]
+ },
+ {
+  "id": "kl-d-klia-mosque",
+  "region": "Kuala Lumpur",
+  "name": "Sultan Abdul Samad Mosque (KLIA Mosque)",
+  "area": "Sepang, next to KL International Airport",
+  "distance": "10 min from KLIA; 50 min from central KL",
+  "category": "Architecture",
+  "tags": [
+   "sacred",
+   "quiet",
+   "grand",
+   "modern-architecture"
+  ],
+  "blurb": "A huge blue-domed mosque set in palm gardens beside the airport, built as the 'international mosque' for travellers and holding up to 8,000 people. Long colonnaded walkways and an open courtyard lead to the dome, and it is almost silent between prayers. Because it is open around the clock, it is an easy first stop on the morning you land.",
+  "why": "A calm, grand first hour in Malaysia on arrival day, on the way into the city.",
+  "touristiness": 1,
+  "time_needed": "30-45 min",
+  "getting_there": "Grab from KLIA about RM 15 (10 min), then continue to KL by Grab (about RM 70-90) instead of the KLIA Ekspres.",
+  "cost": "Free",
+  "best_time": "Reported open 24 h; avoid prayer times (around 13:15 and 16:30). Arrival morning Thu 24 Dec works well. Dress modestly; visitor rules for non-Muslims unconfirmed.",
+  "coords": [
+   2.78786,
+   101.67606
+  ],
+  "image": "images/kl-d-klia-mosque.jpg",
+  "image_credit": "Zahirulnukman, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Masjid_Sultan_Abdul_Samad_KLIA_23_Julai_2023_2.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Sultan_Abdul_Samad_Mosque",
+   "https://au.trip.com/moments/poi-masjid-sultan-abdul-samad-klia-141745125",
+   "https://penang-traveltips.com/malaysia/selangor/klia-mosque.htm"
+  ]
+ },
+ {
+  "id": "kl-d-dong-zen-temple",
+  "region": "Kuala Lumpur",
+  "name": "Fo Guang Shan Dong Zen Temple",
+  "area": "Jenjarom, Kuala Langat, Selangor",
+  "distance": "1 h by car south-west of KL",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "garden",
+   "quiet",
+   "sacred"
+  ],
+  "blurb": "A large Taiwanese Buddhist monastery spread over landscaped grounds: a long avenue of Buddha statues, rock gardens with ponds and willows, a pagoda and a great hall with a towering golden Buddha. Outside Chinese New Year it is quiet, with nuns tending the gardens and a vegetarian cafe on site.",
+  "why": "A peaceful, large-scale temple garden that almost no foreign visitors reach.",
+  "touristiness": 2,
+  "time_needed": "1-1.5 h",
+  "getting_there": "Grab about RM 50-70 each way (1 h); easy to pair with Tanjung Sepat on the coast 35 min further.",
+  "cost": "Free",
+  "best_time": "Roughly 9:00/10:00-18:00 daily (sources differ, unconfirmed). Morning or late afternoon; any of 24-26 Dec.",
+  "coords": [
+   2.86894,
+   101.49141
+  ],
+  "image": "images/kl-d-dong-zen-temple.jpg",
+  "image_credit": "Marufish from Alor Setar, Malaysia, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Dong_Chan_Temple_(8362625021).jpg",
+  "links": [
+   "https://www.visitselangor.com/?p=205",
+   "https://www.holidaygogogo.com/?p=28099"
+  ]
+ },
+ {
+  "id": "kl-d-masjid-jamek-river-of-life",
+  "region": "Kuala Lumpur",
+  "name": "Masjid Jamek and the Blue Pool (River of Life) at night",
+  "area": "Confluence of the Klang and Gombak rivers, old KL",
+  "distance": "In the centre; LRT Masjid Jamek",
+  "category": "Night",
+  "tags": [
+   "night",
+   "river",
+   "sacred",
+   "skyline"
+  ],
+  "blurb": "KL was founded where two muddy rivers meet; today the confluence is lit electric blue at night, with fountains and drifting artificial mist around the 1909 Masjid Jamek, its white domes and red-brick arches framed by glass towers. Walk the riverside promenade from Medan Pasar to the mosque after dark.",
+  "why": "The city's birthplace turned into an atmospheric night scene, a 2-minute walk from busier sights.",
+  "touristiness": 4,
+  "time_needed": "45 min",
+  "getting_there": "LRT Masjid Jamek station is right beside it; or walk 10 min from Merdeka Square.",
+  "cost": "Free",
+  "best_time": "After sunset, about 19:30-22:00; mist and lights run on and off through the evening (show times unconfirmed). Fine on all three nights.",
+  "coords": [
+   3.14893,
+   101.69568
+  ],
+  "image": "images/kl-d-masjid-jamek-river-of-life.jpg",
+  "image_credit": "Balon Greyjoy, CC0, https://commons.wikimedia.org/wiki/File:20190822_Jamek_Mosque_Kolam_Biru-1.jpg",
+  "links": [
+   "https://kualalumpurcity.my/river-of-life/",
+   "https://www.thestar.com.my/metro/community/2017/08/30/a-blue-waterfront-for-kl-launch-of-masjid-jamek-fountain-marks-completion-of-first-phase-of-rol-proj",
+   "https://nashaplaneta.net/asia/malaysia/kuala-lumpur-river-of-life_en"
+  ]
+ },
+ {
+  "id": "kl-d-wat-chetawan",
+  "region": "Kuala Lumpur",
+  "name": "Wat Chetawan",
+  "area": "Jalan Gasing, Petaling Jaya",
+  "distance": "20 min by car south-west of central KL",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "quiet",
+   "sacred",
+   "local"
+  ],
+  "blurb": "Selangor's only Thai Buddhist temple, opened in 1962 and visited by King Bhumibol. A sharply tiered gold-and-white shrine hall, a gilded spirit pavilion and shady courtyards sit in a quiet suburban street, with monks and local families coming and going.",
+  "why": "A slice of Thai temple art in a calm neighbourhood setting, without the crowds.",
+  "touristiness": 2,
+  "time_needed": "45 min",
+  "getting_there": "Grab about RM 20-25 (20 min); or LRT Taman Jaya then 15 min walk.",
+  "cost": "Free",
+  "best_time": "7:00-21:30 daily (per 2020-2025 guides). Morning chanting or golden late afternoon.",
+  "coords": [
+   3.10267,
+   101.65161
+  ],
+  "image": "images/kl-d-wat-chetawan.jpg",
+  "image_credit": "Lim Yuen Chun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thai_temple.jpg",
+  "links": [
+   "https://www.freemalaysiatoday.com/category/leisure/2025/05/12/welcome-to-wat-chetawan-selangors-only-thai-buddhist-temple",
+   "https://en.wikipedia.org/wiki/Wat_Chetawan",
+   "https://selangor.travel/listing/wat-chetawan-petaling-jaya/"
+  ]
+ },
+ {
+  "id": "kl-d-stadium-merdeka",
+  "region": "Kuala Lumpur",
+  "name": "Stadium Merdeka (Independence Stadium)",
+  "area": "Presint Merdeka 118, old KL",
+  "distance": "In the centre; MRT Merdeka",
+  "category": "History & temples",
+  "tags": [
+   "colonial",
+   "grand",
+   "skyline",
+   "unusual"
+  ],
+  "blurb": "The open-air stadium where Tunku Abdul Rahman shouted 'Merdeka!' seven times on 31 August 1957 to declare independence. Restored to its 1957 look and reopened in 2024, it now sits directly under Merdeka 118, the world's second-tallest building, so you stand in the 1950s grandstand looking up at a 679 m spire.",
+  "why": "The country's founding moment and its newest giant tower in a single view.",
+  "touristiness": 2,
+  "time_needed": "45 min - 1 h",
+  "getting_there": "MRT Merdeka station, or 10 min walk from Chinatown.",
+  "cost": "Free (heritage tours have been free with online booking)",
+  "best_time": "Reported 9:00-18:00, but access can be limited outside events; heritage tour slots need booking ahead (unconfirmed for late Dec 2026). Pair with the View at 118.",
+  "coords": [
+   3.13927,
+   101.70077
+  ],
+  "image": "images/kl-d-stadium-merdeka.jpg",
+  "image_credit": "Fazley01, CC BY 4.0, https://commons.wikimedia.org/wiki/File:StadiumMerdeka_GrandstandFromNorth_Sep2024_2.jpg",
+  "links": [
+   "https://www.nst.com.my/amp/news/nation/2026/08/1522392/restoring-home-merdeka",
+   "https://www.malaymail.com/news/malaysia/2024/08/25/stadium-merdeka-is-open-now-enjoy-heritage-tours-community-markets-and-more-this-merdeka-week-video/148044",
+   "https://www.thestar.com.my/news/nation/2026/08/26/stepping-into-kls-history"
+  ]
+ },
+ {
+  "id": "kl-d-istana-budaya",
+  "region": "Kuala Lumpur",
+  "name": "Istana Budaya (National Theatre)",
+  "area": "Jalan Tun Razak, north-central KL",
+  "distance": "10 min by car from KLCC",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "grand",
+   "art",
+   "night"
+  ],
+  "blurb": "Malaysia's national theatre, finished in 1999, is shaped like a giant traditional Malay roof and a sirih junjung (betel-leaf offering), with a turquoise tiled roof sweeping up over pools and palms. Next door, the National Library wears a roof shaped like a woven songket headdress. Reopened in 2026 after two years of repairs, it stages dance, musicals and opera.",
+  "why": "Bold Malay-modern architecture that few visitors see, with the chance of a show.",
+  "touristiness": 1,
+  "time_needed": "30 min outside; 2-3 h with a show",
+  "getting_there": "Grab about RM 8-12 from Bukit Bintang; LRT Titiwangsa is 10 min walk.",
+  "cost": "Free to see outside; shows typically RM 50-300",
+  "best_time": "Exterior any time, best at dusk when lit. Shows 19-20 Dec 2026 are confirmed; nothing confirmed yet for 24-26 Dec - check istanabudaya.gov.my.",
+  "coords": [
+   3.17436,
+   101.70367
+  ],
+  "image": "images/kl-d-istana-budaya.jpg",
+  "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kuala-Lumpur_Malaysia_Istana-Budaya-01.jpg",
+  "links": [
+   "https://malaymail.com/news/life/2026/10/18/the-show-must-go-on-istana-budaya-gets-a-new-lease-of-life/239256",
+   "https://www.freemalaysiatoday.com/category/leisure/2026/12/03/curtains-up-local-performing-arts-highlights-in-december",
+   "https://en.wikipedia.org/wiki/Istana_Budaya"
+  ]
+ },
+ {
+  "id": "kl-d-gurdwara-tatt-khalsa",
+  "region": "Kuala Lumpur",
+  "name": "Gurdwara Sahib Tatt Khalsa Diwan",
+  "area": "Jalan Raja Alang, Chow Kit",
+  "distance": "In the centre; 10 min walk from Medan Tuanku monorail",
+  "category": "History & temples",
+  "tags": [
+   "sacred",
+   "local",
+   "food",
+   "quiet"
+  ],
+  "blurb": "The largest Sikh temple in Southeast Asia, founded in 1918, with a bright yellow-and-white facade and golden domes. Visitors cover their heads, leave shoes and can sit in the prayer hall while hymns play, then share the free communal vegetarian meal (langar) served to anyone at long floor mats.",
+  "why": "A warm, unguided cultural experience that almost no tourists know about.",
+  "touristiness": 1,
+  "time_needed": "1 h",
+  "getting_there": "Monorail to Medan Tuanku or Chow Kit then 10 min walk; Grab RM 8 from Bukit Bintang.",
+  "cost": "Free (donations welcome)",
+  "best_time": "Open daily; langar usually around lunchtime (exact times unconfirmed). Head scarves are provided.",
+  "coords": [
+   3.16429,
+   101.70022
+  ],
+  "image": "images/kl-d-gurdwara-tatt-khalsa.jpg",
+  "image_credit": "Vano111ru, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gurdwara_Guru_Nanak_Darbar_Tat_Khalsa_Dewan.jpg",
+  "links": [
+   "https://www.freemalaysiatoday.com/category/leisure/2026/04/14/vaisakhi-at-southeast-asias-largest-gurdwara",
+   "https://www.lonelyplanet.com/points-of-interest/tatt-khalsa-diwan-gurdwara/391003"
+  ]
+ },
+ {
+  "id": "kl-d-sky-mirror",
+  "region": "Kuala Lumpur",
+  "name": "Sky Mirror (Pantai Sasaran sandbar)",
+  "area": "Straits of Malacca off Kuala Selangor",
+  "distance": "1 h 15 by car to Kuala Selangor, then 30 min by boat",
+  "category": "Nature & views",
+  "tags": [
+   "sea",
+   "boat",
+   "adventure",
+   "unusual",
+   "sunrise"
+  ],
+  "blurb": "A sandbar out in the Straits of Malacca that appears only at the lowest tides. A thin film of water stays on the sand, so when the wind drops the whole flat mirrors the sky and people seem to walk on clouds. Boats leave the old town jetty in Kuala Selangor and you get about an hour on the sand before the sea returns.",
+  "why": "A rare natural illusion, and the 24 Dec 2026 supermoon brings exactly the low tides it needs.",
+  "touristiness": 3,
+  "time_needed": "Half day (5-6 h door to door)",
+  "getting_there": "Self-arranged: Grab/car 1 h 15 to the Sky Mirror jetty, boat ticket about RM 70-110. Or a tour from KL with transfers (about USD 50-155).",
+  "cost": "Boat about RM 70-110 (USD 18-31 on Klook/GlobalTix); private tours more",
+  "best_time": "Trips run only for a few days around full and new moon. Full moon is 24 Dec 2026, so 23-27 Dec should have morning departures - confirm the tide schedule when booking.",
+  "coords": [
+   3.34246,
+   101.25088
+  ],
+  "image": "images/kl-d-sky-mirror.jpg",
+  "image_credit": "Fuzheado, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sandbar_and_tourist_attraction_in_the_Straits_of_Malacca.jpg",
+  "links": [
+   "https://klook.com/en-AU/blog/sky-mirror-sasaran-kuala-selangor",
+   "https://www.klook.com/en-SG/activity/34530-sky-mirror-sasaran-beach-experience-kuala-selangor/",
+   "https://www.moongiant.com/moonphases/december/2026/"
+  ]
+ },
+ {
+  "id": "kl-d-istana-lama-seri-menanti",
+  "region": "Kuala Lumpur",
+  "name": "Istana Lama Seri Menanti (Old Royal Palace)",
+  "area": "Seri Menanti, Kuala Pilah, Negeri Sembilan",
+  "distance": "1 h 30 by car south-east of KL",
+  "category": "History & temples",
+  "tags": [
+   "palace",
+   "village",
+   "mountain",
+   "quiet",
+   "grand"
+  ],
+  "blurb": "A four-storey royal palace built from 1902 to 1908 entirely of timber, held up by 99 carved pillars and pegged together without nails - the largest all-wood palace in Malaysia. It stands on a lawn in a green valley ringed by hills, near the current royal palace and the royal mausoleum of the Minangkabau-descended state.",
+  "why": "A grand wooden palace in a quiet royal valley, with almost no other visitors.",
+  "touristiness": 1,
+  "time_needed": "1-1.5 h (plus drive)",
+  "getting_there": "Car or Grab for the day (about RM 300-400 return); no practical public transport. Pair with Seremban's Istana Ampang Tinggi on the way.",
+  "cost": "Free when the museum is open",
+  "best_time": "The museum inside was reported closed for repairs in 2024 and reopening is unconfirmed; the exterior and grounds remain viewable. Morning light with the hills behind.",
+  "coords": [
+   2.69793,
+   102.15691
+  ],
+  "image": "images/kl-d-istana-lama-seri-menanti.jpg",
+  "image_credit": "Megat asyraf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:GOPR0624.jpg",
+  "links": [
+   "https://malaysia-traveller.com/royal-museum-seri-menanti.html",
+   "https://en.wikipedia.org/wiki/Istana_Seri_Menanti",
+   "https://www.lonelyplanet.com/points-of-interest/muzium-diraja-istana-lama-sri-menanti/1152632"
+  ]
+ },
+ {
+  "id": "kl-d-istana-ampang-tinggi",
+  "region": "Kuala Lumpur",
+  "name": "Istana Ampang Tinggi and the Minangkabau houses (Negeri Sembilan State Museum)",
+  "area": "Seremban, Negeri Sembilan",
+  "distance": "1 h by car south of KL",
+  "category": "History & temples",
+  "tags": [
+   "palace",
+   "village",
+   "quiet",
+   "museum"
+  ],
+  "blurb": "A 19th-century carved timber palace, moved piece by piece to the state museum grounds, sits beside traditional Minangkabau houses with sweeping buffalo-horn rooflines. You can walk around the stilted wooden buildings and into the museum hall, which is itself shaped like a giant Minangkabau roof.",
+  "why": "Real royal Malay timber architecture in an uncrowded park, an easy stop on the way to Seri Menanti.",
+  "touristiness": 1,
+  "time_needed": "1 h",
+  "getting_there": "Car or Grab 1 h; or KTM Komuter to Seremban (about 1 h 30) then Grab 10 min.",
+  "cost": "Grounds free; some galleries charge a small fee since 2025 (unconfirmed amount)",
+  "best_time": "Reported 10:00-18:00 daily, with a Friday midday break (unconfirmed for public holidays such as 25 Dec).",
+  "coords": [
+   2.71729,
+   101.92034
+  ],
+  "image": "images/kl-d-istana-ampang-tinggi.jpg",
+  "image_credit": "Zahirulnukman, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Istana_Ampang_Tinggi_2.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Istana_Ampang_Tinggi",
+   "https://www.thestar.com.my/metro/metro-news/2025/03/14/negri-museum-charging-entry-fee-for-galleries",
+   "https://www.lonelyplanet.com/malaysia/seremban/attractions/muzium-negeri-sembilan/a/poi-sig/1152626/1317196"
+  ]
+ },
+ {
+  "id": "kl-d-pengkalan-kempas",
+  "region": "Kuala Lumpur",
+  "name": "Pengkalan Kempas megaliths and Kota Lukut fort",
+  "area": "Near Port Dickson, Negeri Sembilan",
+  "distance": "1 h 30 by car south of KL",
+  "category": "History & temples",
+  "tags": [
+   "ruin",
+   "unusual",
+   "quiet",
+   "sacred"
+  ],
+  "blurb": "Three carved granite standing stones, nicknamed the sword, the spoon and the rudder, stand beside the 15th-century tomb of Sheikh Ahmad Majnun, thought to be one of the oldest Muslim graves in Malaya, with inscriptions in both Jawi and older Kawi script. Half an hour north, the hilltop earthworks of Kota Lukut, an 1840s tin-trade fort, overlook the coast.",
+  "why": "Mysterious ancient stones that even most Malaysians have never heard of.",
+  "touristiness": 1,
+  "time_needed": "2-3 h with Kota Lukut",
+  "getting_there": "Car or Grab for the day (about RM 300 return); combine with Port Dickson's coast.",
+  "cost": "Free (unconfirmed)",
+  "best_time": "Daytime; opening hours unconfirmed (managed by the Negeri Sembilan Museum Board). Morning before the heat.",
+  "coords": [
+   2.4503,
+   102.015
+  ],
+  "image": "images/kl-d-pengkalan-kempas.jpg",
+  "image_credit": "Pakbelang, CC0, https://commons.wikimedia.org/wiki/File:Pengkalan_Kempas_megaliths.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Pengkalan_Kempas_Historical_Complex",
+   "https://museumvolunteersjmm.com/2021/09/20/a-very-rough-guide-to-pengkalan-kempas-and-kuala-linggi/",
+   "https://www.lonelyplanet.com/points-of-interest/pengkalan-kempas-megalith-site/1604571"
+  ]
+ },
+ {
+  "id": "kl-d-lata-kinjang",
+  "region": "Kuala Lumpur",
+  "name": "Lata Kinjang waterfall",
+  "area": "Chenderiang, near Tapah, Perak",
+  "distance": "1 h 45 by car north of KL",
+  "category": "Nature & views",
+  "tags": [
+   "waterfall",
+   "forest",
+   "hike",
+   "nature",
+   "village"
+  ],
+  "blurb": "One of the tallest waterfalls in Peninsular Malaysia, dropping in long white steps down a granite face high above the jungle - you can even see it from the North-South Highway. A path climbs beside the cascades to pools and a viewpoint, and the site is run by the local Semai Orang Asli community.",
+  "why": "A huge, little-known waterfall in Perak, outside Selangor's monsoon closures.",
+  "touristiness": 2,
+  "time_needed": "2-3 h (plus drive)",
+  "getting_there": "Car or Grab for the day (about RM 350-450 return); exit the highway at Tapah or Bidor. Combine with Gua Tempurung 25 min north.",
+  "cost": "About RM 3 (sources differ)",
+  "best_time": "About 8:00/9:00-17:00/18:00 daily (sources differ). Perak is not under Selangor's closure, but check for weather closures in December rains; go in the morning before afternoon storms.",
+  "coords": [
+   4.30069,
+   101.25449
+  ],
+  "image": "images/kl-d-lata-kinjang.jpg",
+  "image_credit": "Kaveri08, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lata_kinjang_waterfall.jpg",
+  "links": [
+   "https://www.malaymail.com/news/life/2025/05/11/lata-kinjang-more-than-a-waterfall-a-vital-lifeline-sustaining-orang-asli-heritage-economy-and-traditions/176382",
+   "https://www.thestar.com.my/lifestyle/travel/2021/06/03/the-magic-of-lata-kinjang-waterfall-in-perak",
+   "https://www.tahanoutdoor.com/blogs/camping/lata-kinjang-campsite-review"
+  ]
+ },
+ {
+  "id": "kl-d-gua-tempurung",
+  "region": "Kuala Lumpur",
+  "name": "Gua Tempurung cave",
+  "area": "Gopeng, Kampar, Perak",
+  "distance": "2 h by car north of KL",
+  "category": "Adventure",
+  "tags": [
+   "cave",
+   "adventure",
+   "river",
+   "grand"
+  ],
+  "blurb": "The longest limestone cave in Peninsular Malaysia, running about 3 km through a hill with five great domed chambers, flowstone 'golden' formations and an underground river. Dry tours follow walkways up to the 'Top of the World' chamber; the wet Grand Tour has you wading and crawling through the river passage with a headlamp.",
+  "why": "Real caving through giant chambers, a big step up from Batu Caves.",
+  "touristiness": 2,
+  "time_needed": "2-4 h depending on tour (plus drive)",
+  "getting_there": "Car or Grab for the day (about RM 400-500 return); 2 h each way. Pair with Lata Kinjang.",
+  "cost": "Foreigners about RM 40-50 depending on tour (unconfirmed for 2026)",
+  "best_time": "About 9:00-16:00 daily, last long tour around noon; closed on Hari Raya. Wet tours depend on river level after rain - call ahead (+60 14-220 4142).",
+  "coords": [
+   4.417,
+   101.18815
+  ],
+  "image": "images/kl-d-gua-tempurung.jpg",
+  "image_credit": "andre oortgijs, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gua_Tempurung_-_panoramio_(5).jpg",
+  "links": [
+   "https://www.tourismperakmalaysia.com/?p=3676",
+   "https://showcaves.com/english/my/showcaves/Tempurung.html",
+   "https://www.trustedmalaysia.com/guide-to-spelunking-in-gua-tempurung"
+  ]
+ },
+ {
+  "id": "kl-d-teluk-intan",
+  "region": "Kuala Lumpur",
+  "name": "Leaning Tower of Teluk Intan and Pasir Salak",
+  "area": "Teluk Intan, Hilir Perak",
+  "distance": "2 h by car north-west of KL",
+  "category": "Architecture",
+  "tags": [
+   "unusual",
+   "colonial",
+   "river",
+   "night",
+   "village"
+  ],
+  "blurb": "An 1885 Chinese-built water tower and clock tower that has leaned visibly since the soft riverside soil gave way - Malaysia's own Pisa, painted with Chinese pagoda details and lit gold at night. Half an hour upriver, Pasir Salak's historical complex has carved Malay houses on the Perak River where the first British Resident was killed in 1875.",
+  "why": "A quirky, genuinely leaning landmark in a sleepy river town, plus a dramatic piece of colonial history.",
+  "touristiness": 1,
+  "time_needed": "2-3 h (plus drive)",
+  "getting_there": "Car or Grab for the day (about RM 400-500 return).",
+  "cost": "Square free; tower interior about RM 2 when open (unconfirmed)",
+  "best_time": "Tower about 8:00-17:00 weekdays, 9:00-18:00 weekends and holidays (unconfirmed). Stay until dusk to see it lit.",
+  "coords": [
+   4.02519,
+   101.01938
+  ],
+  "image": "images/kl-d-teluk-intan.jpg",
+  "image_credit": "Williamtklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_Leaning_Clock_Tower_of_Teluk_Intan_After_Dark_(pic.2).jpg",
+  "links": [
+   "https://www.thestar.com.my/lifestyle/travel/2023/08/28/you-can-visit-this-leaning-tower-in-teluk-intan",
+   "https://en.wikipedia.org/wiki/Leaning_Tower_of_Teluk_Intan",
+   "https://en.wikipedia.org/wiki/Pasir_Salak_Historical_Complex"
+  ]
+ },
+ {
+  "id": "kl-d-sungai-selangor-dam",
+  "region": "Kuala Lumpur",
+  "name": "Sungai Selangor Dam and Kuala Kubu Bharu",
+  "area": "Hulu Selangor",
+  "distance": "1 h 15 by car north of KL",
+  "category": "Nature & views",
+  "tags": [
+   "lake",
+   "viewpoint",
+   "mountain",
+   "quiet",
+   "village"
+  ],
+  "blurb": "A winding road above the old planned town of Kuala Kubu Bharu climbs to a huge reservoir that drowned a whole valley in 2002, now a still green lake ringed by forested ridges of the Titiwangsa Range. Stop at the viewpoints and the SPLASH information centre, then wander KKB's 1930s shophouses on the way back.",
+  "why": "Big, quiet mountain-lake views on the road to Fraser's Hill, without the full trip.",
+  "touristiness": 1,
+  "time_needed": "3-4 h with the drive",
+  "getting_there": "Car or Grab (about RM 200-250 return); or KTM Komuter to Kuala Kubu Bharu (about 1 h 30) then taxi to the dam (about RM 15 each way).",
+  "cost": "Free",
+  "best_time": "Roadside viewpoints any time in daylight. The dam is not a forest eco park, but forest trails nearby are closed until 31 Jan 2027; check the road is open after heavy rain.",
+  "coords": [
+   3.57707,
+   101.7016
+  ],
+  "image": "images/kl-d-sungai-selangor-dam.jpg",
+  "image_credit": "Slleong, CC0, https://commons.wikimedia.org/wiki/File:Sungai_Selangor_Dam_1.jpg",
+  "links": [
+   "https://en.wikivoyage.org/wiki/Kuala_Kubu_Bahru",
+   "https://nst.com.my/amp/lifestyle/jom/2024/05/1051866/jom-kuala-kubu-barus-hidden-treasures",
+   "https://malaysia.travel/explore/kuala-kubu-bharu"
+  ]
+ },
+ {
+  "id": "kl-d-tanjung-sepat",
+  "region": "Kuala Lumpur",
+  "name": "Tanjung Sepat Lovers' Bridge at sunset",
+  "area": "Tanjung Sepat, Kuala Langat, Selangor",
+  "distance": "1 h 15 by car south-west of KL",
+  "category": "Nature & views",
+  "tags": [
+   "sea",
+   "sunset",
+   "village",
+   "quiet",
+   "food"
+  ],
+  "blurb": "A long timber jetty runs out over the Straits of Malacca from a small Chinese fishing town, ideal for watching the sun drop into the sea. Around it are coffee and dragon-fruit farms, a seafood waterfront and local bakeries selling the town's famous pau buns.",
+  "why": "An unhurried coastal sunset in a real fishing village, easy to pair with Dong Zen Temple.",
+  "touristiness": 2,
+  "time_needed": "2-3 h",
+  "getting_there": "Car or Grab (about RM 80-100 each way); combine with Dong Zen Temple (35 min).",
+  "cost": "Free",
+  "best_time": "Sunset around 19:15; any of 24-26 Dec. Weekend crowds are local and light.",
+  "coords": [
+   2.65572,
+   101.55563
+  ],
+  "image": "images/kl-d-tanjung-sepat.jpg",
+  "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jambatan_Cinta_Tanjung_Sepat_(211128).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Tanjung_Sepat",
+   "https://says.com/my/lifestyle/best-road-trips-in-malaysia"
+  ]
+ },
+ {
+  "id": "kl-d-gunung-datuk",
+  "region": "Kuala Lumpur",
+  "name": "Gunung Datuk summit",
+  "area": "Rembau, Negeri Sembilan",
+  "distance": "1 h 30 by car south-east of KL",
+  "category": "Adventure",
+  "tags": [
+   "hike",
+   "mountain",
+   "viewpoint",
+   "forest",
+   "adventure"
+  ],
+  "blurb": "An 885 m peak whose top is a pile of giant granite boulders poking out of the rainforest. A steep 2 km jungle trail leads up, and steel ladders take you onto the rocks for a 360-degree view over Negeri Sembilan's hills and, on clear days, to the Straits of Malacca. Legend says a giant footprint is carved into one boulder.",
+  "why": "The best adventure summit within reach, in a state not covered by Selangor's closures.",
+  "touristiness": 1,
+  "time_needed": "4-5 h hike (plus drive)",
+  "getting_there": "Car or Grab for the day (about RM 300 return) to Taman Eko Rimba Gunung Datuk; register at the entrance booth.",
+  "cost": "About RM 5 for Malaysians; one source says RM 20 for foreigners",
+  "best_time": "Start by 7:00-8:00 to beat heat and afternoon storms. Unconfirmed: a June 2026 visitor report says foreigners may be refused or asked to hire a costly guide - call the Negeri Sembilan Forestry Department first.",
+  "coords": [
+   2.55087,
+   102.18257
+  ],
+  "image": "images/kl-d-gunung-datuk.jpg",
+  "image_credit": "Izudin101, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gunung_Datuk_Rocky_Peak.jpg",
+  "links": [
+   "https://www.tahanoutdoor.com/blogs/camping/gunung-datuk-hikers-guide",
+   "https://www.freemalaysiatoday.com/category/top-lifestyle/2021/06/12/gunung-datuk-a-jewel-of-negeri-sembilan/",
+   "https://en.wikivoyage.org/wiki/Mount_Datuk"
+  ]
+ },
+ {
+  "id": "kl-d-bukit-tinggi-japanese-village",
+  "region": "Kuala Lumpur",
+  "name": "Japanese Village and Botanical Garden, Bukit Tinggi",
+  "area": "Berjaya Hills, Bentong, Pahang",
+  "distance": "50 min by car north-east of KL",
+  "category": "Nature & views",
+  "tags": [
+   "garden",
+   "mountain",
+   "quiet",
+   "forest"
+  ],
+  "blurb": "At about 800 m in the cool hills, a Japanese garden of mossy stones, ponds, bridges and a tea house sits in the cloud forest above the Colmar Tropicale French village. Up 88 steps, the botanical garden has bamboo groves and highland plants, and mist often rolls through in the afternoon.",
+  "why": "Cool, misty hill air and a quiet garden less than an hour from the city.",
+  "touristiness": 3,
+  "time_needed": "2-3 h",
+  "getting_there": "Car or Grab (about RM 100-120 each way, 50 min) via the Karak Highway; tours from KL also stop here.",
+  "cost": "About RM 14 (unconfirmed)",
+  "best_time": "10:00-17:00 daily (2025 sources). Weekday mornings are quietest; 25 Dec will be busier with local holidaymakers.",
+  "coords": [
+   3.41982,
+   101.84185
+  ],
+  "image": "images/kl-d-bukit-tinggi-japanese-village.jpg",
+  "image_credit": "Cerevisae, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Japanese_Botanical_Garden.jpg",
+  "links": [
+   "https://says.com/my/lifestyle/this-hidden-village-in-pahang-lets-you-experience-japan-without-leaving-malaysia",
+   "https://thesmartlocal.my/colmar-tropicale/amp/"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-benchamabophit",
+  "region": "Bangkok",
+  "name": "Wat Benchamabophit (the Marble Temple)",
+  "area": "Dusit, Bangkok",
+  "distance": "15–20 min by taxi from the Old Town",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "grand",
+   "sacred",
+   "quiet"
+  ],
+  "blurb": "King Chulalongkorn's 1899 royal temple is built of white Carrara marble, with stacked orange-and-gold roofs and stained-glass windows in the ordination hall. Behind it, a cloister holds 52 Buddha images in every regional style, from India to Japan. It sits in the leafy royal Dusit quarter, a world away from the Grand Palace crowds.",
+  "why": "The same refined late-royal style as Wat Ratchabophit (one of your 8s), but bigger and brighter, and calm in the early morning.",
+  "touristiness": 3,
+  "time_needed": "1–1.5 h",
+  "getting_there": "Taxi or Grab from the Old Town, 15–20 min, about 80–120 THB.",
+  "cost": "50 THB for foreigners (some sources say 100 THB; unconfirmed)",
+  "best_time": "About 08:00–17:00 daily (sources vary; one says 10:00 start on Sundays and holidays). Go early for empty marble courtyards and soft light. Open on all the traveler's dates; 31 Dec may be busier.",
+  "coords": [
+   13.76617,
+   100.51381
+  ],
+  "image": "images/bkk-d-wat-benchamabophit.jpg",
+  "image_credit": "Kriengsak Jirasirirojanakorn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Benjamabophit1.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Benchamabophit",
+   "https://www.thaizer.com/the-marble-temple-wat-benchamabophit-bangkok/",
+   "https://yourthaiguide.com/bangkok-big-list-of-entry-fees"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-ratchaorasaram",
+  "region": "Bangkok",
+  "name": "Wat Ratchaorasaram (Wat Ratcha Orot)",
+  "area": "Chom Thong, Thonburi side of Bangkok",
+  "distance": "30–45 min by taxi from the centre",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "quiet",
+   "sacred",
+   "local",
+   "unusual"
+  ],
+  "blurb": "The first temple Rama III built in his Chinese-Thai style: no flame-shaped roof finials, but gables covered in Chinese porcelain mosaics, stone guardian statues shipped from China, and porcelain flower decoration. It stands by Khlong Bang Khun Thian in an ordinary Thonburi neighbourhood and is usually close to empty.",
+  "why": "A royal temple of real grandeur that almost no foreigners visit, in a style you will not see at the big three temples.",
+  "touristiness": 1,
+  "time_needed": "1 h",
+  "getting_there": "Taxi or Grab from Silom or the Old Town, 30–45 min, about 150–250 THB.",
+  "cost": "Free",
+  "best_time": "About 08:00–17:00 daily (secondary sources only). Morning or late afternoon light. Open on all the traveler's dates.",
+  "coords": [
+   13.70245,
+   100.46449
+  ],
+  "image": "images/bkk-d-wat-ratchaorasaram.jpg",
+  "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:หน้าวัดราชโอรส2.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/wat-ratchaorasaram-ratchaworawihan/",
+   "https://www.lovethailand.org/travel/en/17-Bangkok/934-Wat-Ratcha-Orasaram-Ratchaworawihan.html"
+  ]
+ },
+ {
+  "id": "bkk-d-phaya-thai-palace",
+  "region": "Bangkok",
+  "name": "Phaya Thai Palace (Phra Ratchawang Phaya Thai)",
+  "area": "Ratchathewi, Bangkok (inside Phramongkutklao Hospital grounds)",
+  "distance": "10 min walk from BTS Victory Monument",
+  "category": "Architecture",
+  "tags": [
+   "palace",
+   "colonial",
+   "grand",
+   "quiet",
+   "garden"
+  ],
+  "blurb": "A fairy-tale group of Gothic, Romanesque and Art Nouveau halls with a pointed red-roofed tower, begun in 1909 and expanded by King Vajiravudh. It later became a luxury hotel and is now hidden inside a military hospital. Weekend guided tours take you through painted throne halls and royal rooms; the old palace café, Café de Norasingha, still serves coffee in an original hall.",
+  "why": "A grand, little-known royal palace in the middle of Bangkok that feels like a secret, and the tour day fits your Sunday.",
+  "touristiness": 2,
+  "time_needed": "2–3 h",
+  "getting_there": "BTS to Victory Monument, then a 10-min walk into Phramongkutklao Hospital; or taxi.",
+  "cost": "Small fee or donation for the guided tour (40–60 THB reported; some sources say free; unconfirmed)",
+  "best_time": "Guided tours mainly Sat–Sun at about 09:30 and 13:30 (arrive 15 min early). Of the traveler's dates only Sun 27 Dec fits; call +66 2 354 7987 to confirm, as holiday schedules can change.",
+  "coords": [
+   13.76882,
+   100.53291
+  ],
+  "image": "images/bkk-d-phaya-thai-palace.jpg",
+  "image_credit": "Berry, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Payathai_palace.jpg",
+  "links": [
+   "https://yourthaiguide.com/phaya-thai-palace-tourist-faq/",
+   "https://www.bangkokpost.com/travel/2058527/hidden-in-plain-sight",
+   "https://en.wikipedia.org/wiki/Phaya_Thai_Palace"
+  ]
+ },
+ {
+  "id": "bkk-d-suan-pakkad-palace",
+  "region": "Bangkok",
+  "name": "Suan Pakkad Palace (Wang Suan Phakkat)",
+  "area": "Ratchathewi, Bangkok",
+  "distance": "5 min walk from BTS Phaya Thai",
+  "category": "Museums & art",
+  "tags": [
+   "palace",
+   "garden",
+   "museum",
+   "art",
+   "quiet"
+  ],
+  "blurb": "Eight traditional teak houses on stilts in a shady garden beside a busy road, once a prince's home and now a private museum. The highlight is the Lacquer Pavilion, a small Ayutthaya-era building rescued from a temple, its walls covered in black-and-gold scenes of the Buddha's life and the Ramayana. Other houses hold Ban Chiang pottery and old Thai furniture and art.",
+  "why": "An unhurried, peaceful slice of old Siam in the city centre, with one of the finest surviving pieces of Ayutthaya art.",
+  "touristiness": 2,
+  "time_needed": "1–1.5 h",
+  "getting_there": "BTS to Phaya Thai, 5-min walk along Si Ayutthaya Road. Pairs well with Phaya Thai Palace (about 1.5 km away).",
+  "cost": "About 100 THB for foreigners",
+  "best_time": "Daily about 09:00–16:00. Morning is quietest. Open on the traveler's dates (check 31 Dec, a public holiday).",
+  "coords": [
+   13.75683,
+   100.5371
+  ],
+  "image": "images/bkk-d-suan-pakkad-palace.jpg",
+  "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Suan_Pakkad_Palace_(II).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Suan_Pakkad_Palace",
+   "https://www.thaizer.com/suan-pakkad-palace-and-museum-bangkok/",
+   "https://museumthailand.com/en/museum/Suan-pakkad-palace-museum"
+  ]
+ },
+ {
+  "id": "bkk-d-assumption-cathedral",
+  "region": "Bangkok",
+  "name": "Assumption Cathedral (Asanawihan Atsamchan)",
+  "area": "Bang Rak, by the Oriental pier",
+  "distance": "10 min walk from BTS Saphan Taksin",
+  "category": "Architecture",
+  "tags": [
+   "colonial",
+   "grand",
+   "sacred",
+   "quiet"
+  ],
+  "blurb": "A red-brick and cream Romanesque cathedral from 1919, standing in a tiled square just behind the Mandarin Oriental and the old East Asiatic Company building. Inside, a deep-blue vaulted ceiling with gold stars arches over marble altars brought from France. Around it are the old French mission buildings of Bangkok's riverside trading quarter.",
+  "why": "A surprising, cool and silent European interior a few steps from the river, good for soaking up the old trading-port atmosphere.",
+  "touristiness": 2,
+  "time_needed": "30–45 min",
+  "getting_there": "BTS to Saphan Taksin, walk 10 min up Charoen Krung to Soi 40; or Chao Phraya boat to Oriental pier (N1).",
+  "cost": "Free",
+  "best_time": "Weekdays about 08:30–17:00; weekends possibly only to 12:00 (sources differ). Best on a weekday morning (28–30 Dec); Christmas decorations may still be up. Cover shoulders and knees; avoid Mass times.",
+  "coords": [
+   13.72311,
+   100.51514
+  ],
+  "image": "images/bkk-d-assumption-cathedral.jpg",
+  "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Assumption_Cathedral_Bangkok_2023-10_อาสนวิหารอัสสัมชัญ.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Assumption_Cathedral,_Bangkok",
+   "https://timeout.com/bangkok/attractions/assumption-cathedral",
+   "https://theo-courant.com/en/assumption-cathedral-bangkok/"
+  ]
+ },
+ {
+  "id": "bkk-d-lhong-1919",
+  "region": "Bangkok",
+  "name": "Lhong 1919",
+  "area": "Khlong San, Thonburi riverbank",
+  "distance": "Short cross-river ferry from Si Phraya or Sathorn",
+  "category": "Neighbourhoods & life",
+  "tags": [
+   "river",
+   "street-life",
+   "art",
+   "sunset",
+   "local"
+  ],
+  "blurb": "A U-shaped Chinese steamship pier and merchant house from the 1850s, restored with its faded Chinese wall paintings intact. At its heart is a working shrine to Mazu, the sea goddess, facing the river. The old warehouses now hold small shops and cafés, and the waterfront is a fine place to watch boats and the Chinatown skyline at dusk.",
+  "why": "History and river atmosphere in one place, on the quiet side of the river opposite Talat Noi.",
+  "touristiness": 3,
+  "time_needed": "1–1.5 h",
+  "getting_there": "Cross-river ferry from Si Phraya or Tha Sathorn, or a short taxi ride from ICONSIAM (about 1 km).",
+  "cost": "Free",
+  "best_time": "Mazu shrine about 09:00–18:00; complex roughly 10:00–20:00 (sources vary). Late afternoon into sunset. Open on the traveler's dates; close to the New Year's Eve ICONSIAM plan, but expect big crowds nearby that night.",
+  "coords": [
+   13.7341,
+   100.508
+  ],
+  "image": "images/bkk-d-lhong-1919.jpg",
+  "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:LHONG_1919_(II).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Lhong_1919",
+   "https://bangkokpost.com/life/social-and-lifestyle/2801438/faith-and-fortune",
+   "https://www.timeout.com/bangkok/attractions/lhong-1919"
+  ]
+ },
+ {
+  "id": "bkk-d-erawan-museum",
+  "region": "Bangkok",
+  "name": "Erawan Museum (Chang Erawan)",
+  "area": "Samut Prakan, southern edge of Bangkok",
+  "distance": "45–60 min by BTS from Siam",
+  "category": "Museums & art",
+  "tags": [
+   "unusual",
+   "grand",
+   "art",
+   "sacred",
+   "museum"
+  ],
+  "blurb": "A 29-metre, 250-tonne bronze three-headed elephant stands on top of a pink building, and you can climb inside it. The lower floor holds antiques; the middle floor is a dazzling hall of stained glass, ceramics and twisting staircases; a spiral stair leads up into the elephant's belly, a dark shrine to the Buddha. It was made by the same collector who built the Ancient City.",
+  "why": "One of the strangest and most striking buildings near Bangkok, and it sits right next to your Ancient City day.",
+  "touristiness": 3,
+  "time_needed": "1.5–2 h",
+  "getting_there": "BTS Sukhumvit line to Chang Erawan station (E17), then a 5-min walk. About 45–60 min from Siam.",
+  "cost": "500 THB adult on the official rate page (online resellers often cheaper)",
+  "best_time": "Daily 09:00–18:00, ticket counter closes 17:00. Late afternoon, when the sun lights the stained-glass ceiling. Open on all the traveler's dates.",
+  "coords": [
+   13.6285,
+   100.58954
+  ],
+  "image": "images/bkk-d-erawan-museum.jpg",
+  "image_credit": "::::=UT=::::, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ช้างเอราวัณ_Sunset@ERAWAN_-_panoramio.jpg",
+  "links": [
+   "https://www.erawanmuseum.com/en/rate/",
+   "https://www.timeout.com/bangkok/attractions/erawan-museum",
+   "https://en.wikipedia.org/wiki/Erawan_Museum"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-asokaram",
+  "region": "Bangkok",
+  "name": "Wat Asokaram (Phra Thutangkha Chedi)",
+  "area": "Bang Pu, Samut Prakan, on the Gulf coast",
+  "distance": "About 1 h by car from central Bangkok",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sea",
+   "quiet",
+   "sacred",
+   "sunset"
+  ],
+  "blurb": "A forest-tradition meditation monastery on the edge of the Gulf of Thailand, crowned by a stepped white chedi ringed by smaller white spires. A walkway leads from behind the temple through mangroves towards the sea. The place is used for meditation, so it is hushed, with monks in ochre crossing the white terraces.",
+  "why": "A grand, snow-white temple by the sea that feels nothing like the city an hour away, and very few foreigners make it here.",
+  "touristiness": 1,
+  "time_needed": "1–2 h",
+  "getting_there": "BTS to Kheha (end of the Sukhumvit line), then a 10-min taxi; or Grab from the centre, about 1 h, 350–450 THB. Close to Bang Pu, already on your plan, so it can join that day.",
+  "cost": "Free",
+  "best_time": "About 06:00/08:00–16:30/17:00 (sources vary). Late afternoon for warm light on the white chedi. Open on all the traveler's dates; keep quiet, it is a meditation centre.",
+  "coords": [
+   13.54746,
+   100.60797
+  ],
+  "image": "images/bkk-d-wat-asokaram.jpg",
+  "image_credit": "PhotobyTawat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PhotobyTawat29102017-7-1.jpg",
+  "links": [
+   "https://theo-courant.com/en/wat-asokaram-samut-prakan-white-temple-near-bangkok/",
+   "https://ajarn.com/blogs/bangkok-phil/walk-along-coast-samut-prakan",
+   "https://www.lovethailand.org/travel/en/30-Samut-Prakan/1952-Wat-Asokaram.html"
+  ]
+ },
+ {
+  "id": "bkk-d-chulachomklao-fort",
+  "region": "Bangkok",
+  "name": "Phra Chulachomklao Fort and HTMS Maeklong",
+  "area": "Phra Samut Chedi, mouth of the Chao Phraya River",
+  "distance": "About 1 h by car from central Bangkok",
+  "category": "History & temples",
+  "tags": [
+   "ruin",
+   "river",
+   "sea",
+   "quiet",
+   "unusual"
+  ],
+  "blurb": "The naval fort where Siamese gunners fired on French gunboats in the 1893 Paknam Incident. You can walk through the vaulted cannon bunkers and see the original 1890s guns, then look over HTMS Maeklong, a 1937 warship preserved in a moat. A boardwalk runs through mangroves towards the river mouth, where the Chao Phraya meets the sea.",
+  "why": "An empty, atmospheric piece of history at the very end of the river you will watch the fireworks over.",
+  "touristiness": 1,
+  "time_needed": "1.5–2 h",
+  "getting_there": "Grab from the centre, about 50–60 min, 350–450 THB.",
+  "cost": "Free (donation or small fee may apply for the ship)",
+  "best_time": "About 08:00–16:00 daily (some listings say to 18:00; unconfirmed). Morning or late afternoon. Open on the traveler's dates; call +66 2 475 6260 to confirm.",
+  "coords": [
+   13.53783,
+   100.58377
+  ],
+  "image": "images/bkk-d-chulachomklao-fort.jpg",
+  "image_credit": "Kittipong khunnen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chulachomklao_Fort_04.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Chulachomklao_Fort",
+   "https://en.wikipedia.org/wiki/HTMS_Maeklong",
+   "https://www.museumthailand.com/en/museum/Naval-Historical-Park"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-chaloem-phra-kiat",
+  "region": "Bangkok",
+  "name": "Wat Chaloem Phra Kiat and old Nonthaburi by river boat",
+  "area": "Nonthaburi, west bank of the Chao Phraya",
+  "distance": "About 1 h by Chao Phraya Express boat from central Bangkok",
+  "category": "Neighbourhoods & life",
+  "tags": [
+   "temple",
+   "river",
+   "boat",
+   "quiet",
+   "local"
+  ],
+  "blurb": "Ride the express boat upriver to its last stop at Nonthaburi, where an old wooden provincial hall stands by the pier. Cross the river by ferry to Wat Chaloem Phra Kiat, built by Rama III in honour of his mother inside white crenellated walls, with a tall white-columned ordination hall and Chinese-influenced decoration. Its riverside garden is a calm place to sit as evening chanting begins.",
+  "why": "Combines a long river journey with a royal temple almost no tourists reach.",
+  "touristiness": 1,
+  "time_needed": "Half a day",
+  "getting_there": "Chao Phraya Express boat (orange or green flag) to Nonthaburi pier (N30), about 1 h, 16–33 THB; then the cross-river ferry and a short walk or motorbike taxi.",
+  "cost": "Free (boat fares only)",
+  "best_time": "Temple about 08:00–17:00 (sources vary). Go mid-afternoon for evening chanting, and catch a boat back before the last departures. Express boats run less often on weekends and holidays (27 and 31 Dec).",
+  "coords": [
+   13.84786,
+   100.48429
+  ],
+  "image": "images/bkk-d-wat-chaloem-phra-kiat.jpg",
+  "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:พระอุโบสถวัดเฉลิมพระเกียรติวรวิหาร2.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Chaloem_Phra_Kiat_Worawihan",
+   "https://bangkokpost.com/life/travel/400744/a-town-of-temples",
+   "https://www.thaiholidayguide.com/attraction/wat-chaloem-phra-kiat-worawiharn"
+  ]
+ },
+ {
+  "id": "bkk-d-phutthamonthon",
+  "region": "Bangkok",
+  "name": "Phutthamonthon (Buddhist park and walking Buddha)",
+  "area": "Salaya, Nakhon Pathom",
+  "distance": "40–60 min by car west of Bangkok",
+  "category": "Nature & views",
+  "tags": [
+   "sacred",
+   "garden",
+   "quiet",
+   "grand",
+   "bike"
+  ],
+  "blurb": "A 400-hectare Buddhist park centred on a 15.87-metre walking Buddha, said to be the tallest freestanding one in the world. Around it are lotus lakes, a hall with the whole Buddhist canon carved on marble slabs, and long tree-lined paths. On big Buddhist holidays thousands walk around it by candlelight.",
+  "why": "Vast, calm and green, with a monumental centrepiece: the kind of peaceful place you rate highly.",
+  "touristiness": 1,
+  "time_needed": "2–3 h",
+  "getting_there": "Grab from the centre, 40–60 min, 350–500 THB. The park is large; walk part of the 6 km loop or ask locally about bicycles.",
+  "cost": "Free",
+  "best_time": "Daily about 05:00–19:00 (some listings shorter). Early morning or late afternoon; leave before dark (little lighting, mosquitoes). Open on all the traveler's dates.",
+  "coords": [
+   13.77684,
+   100.32096
+  ],
+  "image": "images/bkk-d-phutthamonthon.jpg",
+  "image_credit": "Leelaryonkul, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vesak_day_at_Buddha_Monthon,_Thailand.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Phutthamonthon",
+   "https://www.timeout.com/bangkok/attractions/phutthamonthon-park",
+   "https://www.lovethailand.org/travel/en/22-Nakhon-Pathom/1747-Buddhamonthon.html"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-niwet-thammaprawat",
+  "region": "Bangkok",
+  "name": "Wat Niwet Thammaprawat (the Gothic temple)",
+  "area": "Bang Pa-In, Ayutthaya province",
+  "distance": "About 1 h 15 by car north of Bangkok",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "unusual",
+   "river",
+   "quiet",
+   "grand"
+  ],
+  "blurb": "A Buddhist temple finished in 1878 to look exactly like a Gothic church: pointed arches, a spire, stained-glass windows, even a stained-glass portrait of King Chulalongkorn. It sits on an island in the Chao Phraya, and you reach it in a small cable car run by the monks, swinging across the river.",
+  "why": "Possibly the oddest temple in Thailand, with an adventurous little crossing, right on the way to the Ayutthaya day already on your plan.",
+  "touristiness": 2,
+  "time_needed": "45 min–1 h",
+  "getting_there": "Car or Grab, about 1 h 15 (600–900 THB), or train to Bang Pa-In; the cable car leaves from beside the Bang Pa-In Palace car park.",
+  "cost": "Free (donation for the cable car)",
+  "best_time": "About 08:00–17:00/18:00 daily (sources vary). Open on all the traveler's dates. Easy to fit on the way to or from Ayutthaya.",
+  "coords": [
+   14.23265,
+   100.57649
+  ],
+  "image": "images/bkk-d-wat-niwet-thammaprawat.jpg",
+  "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:พระอุโบสถวัดนิเวศธรรมประวัติราชวรวิหาร.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Niwet_Thammaprawat",
+   "https://thesmartlocal.com/thailand/wat-niwet-thammaprawat",
+   "https://www.thaizer.com/cable-car-across-chao-phraya-river-unique-temple-ayutthaya/"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-chedi-hoi",
+  "region": "Bangkok",
+  "name": "Wat Chedi Hoi (the fossil-shell temple)",
+  "area": "Lat Lum Kaeo, Pathum Thani",
+  "distance": "About 1 h by car north of Bangkok",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "unusual",
+   "local",
+   "quiet"
+  ],
+  "blurb": "Digging on this site, 50 km from today's coast, turned up huge fossil oyster shells left from when the sea reached this far inland. The monks built walls, a chedi and shrines entirely out of the fossil shells, some the size of dinner plates. Thai visitors come to make wishes at the shell chedi.",
+  "why": "A genuine 'wait, that exists?' place, geology and faith in one, with almost no foreign visitors.",
+  "touristiness": 1,
+  "time_needed": "1 h",
+  "getting_there": "Car or Grab, about 1 h, 500–700 THB. Can be combined with Wat Phra Dhammakaya (about 30 km) in one half-day.",
+  "cost": "Free",
+  "best_time": "About 07:00/08:00–16:30/17:00 daily (sources vary). Morning. Open on all the traveler's dates.",
+  "coords": [
+   14.11463,
+   100.38509
+  ],
+  "image": "images/bkk-d-wat-chedi-hoi.jpg",
+  "image_credit": "กสิณธร ราชโอรส (Kasinthon Ratchaoros), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:วัดเจดีย์หอย_อ.ลาดหลุมแก้ว_จ.ปทุมธานี.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/wat-chedi-hoi",
+   "https://www.lovethailand.org/travel/en/25-Pathum-Thani/1908-Wat-Chedi-Hoi.html"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-phra-dhammakaya",
+  "region": "Bangkok",
+  "name": "Wat Phra Dhammakaya (the Dhammakaya Cetiya)",
+  "area": "Khlong Luang, Pathum Thani",
+  "distance": "About 1 h by car north of Bangkok",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "grand",
+   "sacred",
+   "unusual"
+  ],
+  "blurb": "A giant golden dome covered with hundreds of thousands of small Buddha images sits on a vast stepped platform built for crowds of hundreds of thousands. The whole complex is laid out on a huge scale, like a space-age city of meditation halls. It belongs to a wealthy and controversial modern Buddhist movement, which adds to the strangeness.",
+  "why": "A modern marvel on a scale that is hard to believe, and a side of Thai Buddhism most visitors never see.",
+  "touristiness": 1,
+  "time_needed": "1.5–2 h",
+  "getting_there": "Car or Grab, about 1 h, 500–700 THB. Pair with Wat Chedi Hoi.",
+  "cost": "Free",
+  "best_time": "Unconfirmed for independent foreign visitors: the grounds are described as open to the public, and Sunday (27 Dec) is the main weekly gathering day; the temple's own page welcomes visitors. Expect a very large New Year's Eve ceremony on 31 Dec. Dress modestly (white is common).",
+  "coords": [
+   14.08246,
+   100.64744
+  ],
+  "image": "images/bkk-d-wat-phra-dhammakaya.jpg",
+  "image_credit": "Honey Kochphon Onshawee, CC0, https://commons.wikimedia.org/wiki/File:The_Dhammakaya_Cetiya.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Dhammakaya_Temple",
+   "https://dhammakaya.or.th/activities/regular-activities/sunday-activities",
+   "https://theo-courant.com/en/wat-phra-dhammakaya-temple-bangkok/"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-muang",
+  "region": "Bangkok",
+  "name": "Wat Muang and the Great Buddha of Thailand",
+  "area": "Wiset Chai Chan, Ang Thong",
+  "distance": "About 1 h 45 by car north of Bangkok",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "grand",
+   "unusual",
+   "village"
+  ],
+  "blurb": "The tallest Buddha in Thailand, a 92-metre golden seated figure rising out of the rice fields, visible from miles away. Around it are a glass-mosaic ordination hall, a giant hand you can touch, and a vivid 'hell garden' of statues showing sinners being punished. Ang Thong is a quiet farming province few foreigners visit.",
+  "why": "Pure scale and surprise in the countryside, about 50 km from Ayutthaya.",
+  "touristiness": 2,
+  "time_needed": "1–1.5 h",
+  "getting_there": "Car or hired driver, about 1 h 45 (110 km), 1,500–2,000 THB one way; or combine with Ayutthaya in a driver day.",
+  "cost": "Free",
+  "best_time": "Roughly 07:00/09:00 to 17:00 daily (sources vary). Morning for sun on the Buddha's face. Open on all the traveler's dates.",
+  "coords": [
+   14.59298,
+   100.37876
+  ],
+  "image": "images/bkk-d-wat-muang.jpg",
+  "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ang_Thong_-_Wiset_Chai_Chan_(2024)_Great_Buddha_of_Thailand,_Wat_Muang_-_img_01.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Great_Buddha_of_Thailand",
+   "https://atlasobscura.com/places/thailands-biggest-buddha",
+   "https://www.thaiholidayguide.com/attraction/wat-muang/"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-phra-phutthabat",
+  "region": "Bangkok",
+  "name": "Wat Phra Phutthabat (Temple of the Buddha's Footprint)",
+  "area": "Phra Phutthabat, Saraburi",
+  "distance": "About 2 h by car north-east of Bangkok",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "grand",
+   "sacred",
+   "mountain",
+   "quiet"
+  ],
+  "blurb": "One of Thailand's most sacred royal temples, built around a footprint in the rock that Ayutthaya kings travelled here to honour. Naga-lined stairs climb to a gilded, mirror-tiled mondop on a hilltop, with forested limestone hills behind. It is busy with Thai pilgrims but rarely with foreigners.",
+  "why": "A grand royal pilgrimage site with a hilltop setting, as ornate as anything in Bangkok without the tourist crowds.",
+  "touristiness": 1,
+  "time_needed": "1.5 h",
+  "getting_there": "Car or hired driver, about 2 h (130 km), 2,000–2,500 THB one way. Can be combined with Wat Muang on a long day.",
+  "cost": "Free",
+  "best_time": "Roughly 08:00–17:00 daily (sources vary). Weekday mornings are quietest (28–30 Dec). Cover shoulders and knees.",
+  "coords": [
+   14.71847,
+   100.78844
+  ],
+  "image": "images/bkk-d-wat-phra-phutthabat.jpg",
+  "image_credit": "กสิณธร ราชโอรส (Kasinthon Ratchaoros), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:วัดพระพุทธบาทราชวรมหาวิหาร_อ.พระพุทธบาท_จ.สระบุรี_(12).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Phra_Phutthabat",
+   "https://www.thaiholidayguide.com/attraction/wat-phra-phutthabat-ratchaworamahawihan/"
+  ]
+ },
+ {
+  "id": "bkk-d-khao-ngu-stone-park",
+  "region": "Bangkok",
+  "name": "Khao Ngu Stone Park",
+  "area": "Mueang Ratchaburi",
+  "distance": "About 1 h 45 by car west of Bangkok",
+  "category": "Nature & views",
+  "tags": [
+   "nature",
+   "lake",
+   "mountain",
+   "cave",
+   "adventure"
+  ],
+  "blurb": "Jagged limestone cliffs rise straight out of a green lake, linked by a suspension bridge and a lakeside walk. Hermit caves in the cliffs hold Dvaravati-era Buddha reliefs carved into the rock more than 1,000 years ago. At dusk, columns of bats pour out of the mountain.",
+  "why": "Dramatic scenery, old rock carvings and a touch of adventure, with mostly Thai weekend visitors.",
+  "touristiness": 1,
+  "time_needed": "2–3 h",
+  "getting_there": "Car or hired driver, about 1 h 45 (100 km), 1,500–2,000 THB one way; or train to Ratchaburi and a 15-min taxi. Pair with Tham Khao Bin (about 12 km).",
+  "cost": "Free (paddle boats about 40–60 THB)",
+  "best_time": "About 08:00/09:00–17:00/18:00 (sources vary). Arrive around 16:00 to stay for the bat flight at about 17:30–18:00. Open on all the traveler's dates.",
+  "coords": [
+   13.56903,
+   99.77565
+  ],
+  "image": "images/bkk-d-khao-ngu-stone-park.jpg",
+  "image_credit": "Panuwat Tansui, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:สะพานแขวนเทือกเขางู.jpg",
+  "links": [
+   "https://yourthaiguide.com/khao-ngu-stone-park-limestone-scenery-and-ancient-carvings/",
+   "https://www.bangkokpost.com/life/social-and-lifestyle/1831764/a-stones-throw",
+   "https://www.thaiholidayguide.com/attraction/khao-ngu-stone-park/"
+  ]
+ },
+ {
+  "id": "bkk-d-tham-khao-bin",
+  "region": "Bangkok",
+  "name": "Tham Khao Bin (Khao Bin Cave)",
+  "area": "Hin Kong, Ratchaburi",
+  "distance": "About 2 h by car west of Bangkok",
+  "category": "Adventure",
+  "tags": [
+   "cave",
+   "adventure",
+   "nature",
+   "quiet"
+  ],
+  "blurb": "A large limestone cave of several chambers full of stalactites and stalagmites, some shaped like animals and curtains, lit in colour. Local staff and volunteer guides lead you down through the rooms, sometimes stooping through low passages. It is cool and silent inside, a contrast to the hot plains outside.",
+  "why": "A real cave adventure within reach of Bangkok, and an easy add-on to Khao Ngu.",
+  "touristiness": 1,
+  "time_needed": "1 h",
+  "getting_there": "Car or hired driver, about 2 h (110 km); about 12 km from Khao Ngu Stone Park along Route 3087.",
+  "cost": "20 THB adult; tip the volunteer guide",
+  "best_time": "About 08:00–16:30 (weekends and holidays to 17:00; sources vary). Open on all the traveler's dates. Wear shoes with grip.",
+  "coords": [
+   13.59236,
+   99.66683
+  ],
+  "image": "images/bkk-d-tham-khao-bin.jpg",
+  "image_credit": "Ahoerstemeier, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Khao_Binn_2.jpg",
+  "links": [
+   "https://showcaves.com/english/th/showcaves/KhaoBin.html",
+   "https://www.thaiholidayguide.com/attraction/khao-bin-cave/",
+   "https://thailandtourismdirectory.go.th/en/attraction/1507"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-bang-kung",
+  "region": "Bangkok",
+  "name": "Wat Bang Kung (the temple inside a tree)",
+  "area": "Bang Khonthi, Samut Songkhram",
+  "distance": "About 1 h 20 by car south-west of Bangkok",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "forest",
+   "unusual",
+   "sacred",
+   "river"
+  ],
+  "blurb": "A small brick ordination hall from the late Ayutthaya period, completely swallowed by the roots of banyan and bodhi trees, so the walls seem to be made of living wood. Inside, a golden Buddha sits in the green half-light. The grounds were once a camp of the Thai army fighting the Burmese, recalled by a large garden of statues of Thai boxers.",
+  "why": "Like a small Angkor tree temple an hour from Bangkok, a place of real atmosphere.",
+  "touristiness": 2,
+  "time_needed": "1 h",
+  "getting_there": "Car or Grab, about 1 h 20 (75 km), 900–1,200 THB one way. It is near Amphawa (which you ruled out), so go for this on its own.",
+  "cost": "Free",
+  "best_time": "About 08:00–16:30 daily. Morning, before Thai day-trippers. Open on all the traveler's dates.",
+  "coords": [
+   13.44611,
+   99.94108
+  ],
+  "image": "images/bkk-d-wat-bang-kung.jpg",
+  "image_credit": "Khunkay, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_bangkung_02.jpg",
+  "links": [
+   "https://www.travelfish.org/sight_profile/thailand/bangkok_and_surrounds/samut_songkram/amphawa/1635",
+   "https://www.thaiholidayguide.com/attraction/wat-bang-kung/",
+   "https://www.nomadays.com/destinations/thailand/guide/wat-bang-kung"
+  ]
+ },
+ {
+  "id": "bkk-d-dragon-descendants-museum",
+  "region": "Bangkok",
+  "name": "Dragon Descendants Museum",
+  "area": "Mueang Suphan Buri, next to the City Pillar Shrine",
+  "distance": "About 1 h 45–2 h by car north-west of Bangkok",
+  "category": "Museums & art",
+  "tags": [
+   "unusual",
+   "grand",
+   "museum",
+   "art"
+  ],
+  "blurb": "The museum sits inside a giant golden Chinese dragon, about 135 metres long, that coils around the building with water pouring from its mouth. Inside, a guided walk with lighting and sound effects tells the history of China and of the Chinese in Thailand. Next door is Suphan Buri's Chinese-style city pillar shrine.",
+  "why": "A gloriously over-the-top building in a provincial town that foreign tourists almost never reach.",
+  "touristiness": 1,
+  "time_needed": "2–3 h",
+  "getting_there": "Car or hired driver, about 1 h 45–2 h (100 km), 1,500–2,000 THB one way; or bus from Bangkok's Northern Bus Terminal.",
+  "cost": "499 THB adult (unconfirmed for 2026)",
+  "best_time": "Wed–Sun about 10:00–16:00 (weekends from 09:00); closed Mon–Tue. On the traveler's dates: Sun 27, Wed 30, or Thu 31 Dec (public holiday, check). Visits are in timed guided groups.",
+  "coords": [
+   14.47787,
+   100.11062
+  ],
+  "image": "images/bkk-d-dragon-descendants-museum.jpg",
+  "image_credit": "ScorpianPK, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dragon_descendants_museum.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/museum-of-the-descendants-of-the-dragon-heaven-dragon-park/",
+   "https://theo-courant.com/en/thailand-suphanburi-giant-dragon-descendants-museum/",
+   "https://www.lovethailand.org/travel/en/35-Suphan-Buri/2147-Dragon-Descendants-Museum.html"
+  ]
+ },
+ {
+  "id": "bkk-d-phra-ram-ratchaniwet",
+  "region": "Bangkok",
+  "name": "Phra Ram Ratchaniwet (Ban Puen Palace)",
+  "area": "Phetchaburi town",
+  "distance": "About 2 h by car south-west of Bangkok",
+  "category": "Architecture",
+  "tags": [
+   "palace",
+   "colonial",
+   "grand",
+   "garden",
+   "quiet"
+  ],
+  "blurb": "A pale German Jugendstil palace begun in 1910 for King Chulalongkorn as a rainy-season retreat, designed by a German architect, with a domed tower, tall arched windows and glazed tiles inside. Its wide, nearly empty halls open onto formal gardens. It is about 2 km from the Khao Wang hill palace.",
+  "why": "You rated Phetchaburi's hill palace and cave an 8; this is the town's other palace, grand and very quiet.",
+  "touristiness": 1,
+  "time_needed": "1–1.5 h",
+  "getting_there": "Car or hired driver, about 2 h (125 km), 1,800–2,500 THB one way; or train or van to Phetchaburi and a short tuk-tuk. Combine with Khao Wang and Khao Luang if you do that day trip.",
+  "cost": "50–100 THB (sources vary)",
+  "best_time": "About 08:30–16:00 daily (some sources say 09:00–15:30). Morning. Open on the traveler's dates; hours may change on public holidays. No photos inside.",
+  "coords": [
+   13.09302,
+   99.94837
+  ],
+  "image": "images/bkk-d-phra-ram-ratchaniwet.jpg",
+  "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Phra_Ram_Ratchaniwet_Palace_(I).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Phra_Ram_Ratchaniwet",
+   "https://www.thaizer.com/phra-ram-ratchaniwet-royal-palace-phetchaburi/",
+   "https://www.lovethailand.org/travel/en/11-Phetchaburi/7056-Phra-Ram-Ratchaniwet.html"
+  ]
+ },
+ {
+  "id": "bkk-d-wat-saman-rattanaram",
+  "region": "Bangkok",
+  "name": "Wat Saman Rattanaram (the giant pink Ganesh)",
+  "area": "Bang Kaeo, Chachoengsao, on the Bang Pakong River",
+  "distance": "About 1 h 30 by car east of Bangkok",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "unusual",
+   "river",
+   "grand"
+  ],
+  "blurb": "A huge pink Ganesh, about 16 metres high and 22 metres long, lies on its side by the Bang Pakong River, near a white four-faced Brahma and dozens of smaller Hindu deities. Thai visitors whisper wishes into the ears of small rat statues that carry messages to the god. Chachoengsao town, with the vast white ordination hall of Wat Sothon, is nearby.",
+  "why": "A surreal sight on a quiet river, mixing Hindu and Thai Buddhist worship in a way few tourists see.",
+  "touristiness": 2,
+  "time_needed": "1 h",
+  "getting_there": "Car or Grab, about 1 h 30 (80 km), 1,000–1,400 THB one way; or train from Bangkok to Chachoengsao (about 1.5 h) and a taxi.",
+  "cost": "Free",
+  "best_time": "About 08:00–17:00 daily. Weekdays (28–30 Dec) are much quieter than weekends and holidays.",
+  "coords": [
+   13.70192,
+   101.14074
+  ],
+  "image": "images/bkk-d-wat-saman-rattanaram.jpg",
+  "image_credit": "กสิณธร ราชโอรส (Kasinthon Ratchaoros), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(70).jpg",
+  "links": [
+   "https://theo-courant.com/en/giant-pink-ganesh-chachoengsao/",
+   "https://www.thaiholidayguide.com/attraction/wat-saman-ratanaram/",
+   "https://www.lovethailand.org/travel/en/56-Chachoengsao/1350-Wat-Saman-Rattanaram-(Wat-Mai-Khun-Saman).html"
+  ]
+ },
+ {
+  "id": "bkk-d-ko-si-chang",
+  "region": "Bangkok",
+  "name": "Ko Si Chang and the Phra Chudadhut summer palace",
+  "area": "Ko Si Chang island, off Sri Racha, Chonburi",
+  "distance": "About 1 h 30 by car to Sri Racha, then about 45 min by ferry",
+  "category": "Adventure",
+  "tags": [
+   "island",
+   "sea",
+   "palace",
+   "boat",
+   "viewpoint"
+  ],
+  "blurb": "A small, rocky fishing island in the Gulf where King Chulalongkorn built a seaside summer palace in the 1890s. The palace grounds have white wooden pavilions, old stone terraces and the Atsadang Bridge, a long white jetty reaching into blue-green water. Elsewhere on the island are a cliffside Chinese shrine with views over cargo ships at anchor, and quiet coves.",
+  "why": "An island trip with royal history and sea views, without the Pattaya crowds further down the coast.",
+  "touristiness": 2,
+  "time_needed": "Full day",
+  "getting_there": "Car or bus to Sri Racha (about 1 h 30, 110 km), then ferry from Ko Loi pier (about 45 min, roughly hourly, around 120 THB return; last boat back about 18:00). Rent a tuk-tuk or scooter on the island.",
+  "cost": "Palace museum free; ferry about 120 THB return",
+  "best_time": "Palace museum about 09:00–17:00; recent sources say closed Mon–Tue (older ones say only Mon), so go Sun 27, Wed 30 or Thu 31 Dec. Morning light is best on the jetty. Ferry times unconfirmed; check at Ko Loi pier.",
+  "coords": [
+   13.14908,
+   100.81759
+  ],
+  "image": "images/bkk-d-ko-si-chang.jpg",
+  "image_credit": "Peerawat Buranapanit, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:สะพานอัษฎางค์.jpg",
+  "links": [
+   "https://www.cuartculture.chula.ac.th/en/about/departments/phra-chudhadhuj-ratchasthan-palace-museum",
+   "https://en.wikipedia.org/wiki/Phra_Chuthathut_Palace",
+   "https://www.traveldojo.com/ko-si-chang/"
+  ]
+ },
+ {
+  "id": "cm-d-wat-chet-yot",
+  "region": "Chiang Mai",
+  "name": "Wat Chet Yot (Wat Photharam Maha Wihan)",
+  "area": "Chang Phueak, just north-west of the old city near the superhighway",
+  "distance": "10 min by car or Grab from the old city (3 km)",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "ruin",
+   "grand",
+   "quiet",
+   "sacred"
+  ],
+  "blurb": "A 15th-century temple built by King Tilokarat, whose main hall is a square brick block crowned by seven spires, copied from the Mahabodhi Temple in Bodh Gaya, India. Its outer walls still carry rows of weathered stucco angels. In 1477 it hosted a world Buddhist council, and the grounds are a shady park of old trees, brick chedis and mossy ruins.",
+  "why": "One of the most unusual and historic buildings in northern Thailand, yet most visitors drive straight past it.",
+  "touristiness": 2,
+  "time_needed": "1 h",
+  "getting_there": "Grab or red songthaew from the old city, about 60–100 THB; 10 min.",
+  "cost": "Free (donations welcome; unconfirmed)",
+  "best_time": "Usually open about 06:00–18:00 (unconfirmed). Late afternoon light is warm on the brick. Open on all of 1–4 Jan.",
+  "coords": [
+   18.80911,
+   98.97215
+  ],
+  "image": "images/cm-d-wat-chet-yot.jpg",
+  "image_credit": "Supanut Arunoprayote, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chet_Yod_(I).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Chet_Yot",
+   "https://www.lovethailand.org/travel/de/1-%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/24-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94.html"
+  ]
+ },
+ {
+  "id": "cm-d-wat-ku-tao",
+  "region": "Chiang Mai",
+  "name": "Wat Ku Tao (watermelon chedi)",
+  "area": "Chang Phueak, 10–15 min walk north of the old city wall",
+  "distance": "10–15 min walk or 5 min by car from Chang Phueak Gate",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "unusual",
+   "quiet",
+   "sacred"
+  ],
+  "blurb": "A Shan-Burmese temple whose 17th-century chedi is built as a stack of five shrinking spheres, like piled-up watermelons, studded with fragments of coloured porcelain. Around it are a carved teak hall with naga bargeboards and a quiet pond. It sits in a residential lane that few tourists find.",
+  "why": "A chedi shape you will not see anywhere else in Thailand, a short walk from the old city.",
+  "touristiness": 1,
+  "time_needed": "30–45 min",
+  "getting_there": "Walk from Chang Phueak Gate (north side of the moat) or a short Grab ride, about 50 THB.",
+  "cost": "Free",
+  "best_time": "Daytime, roughly 07:00–17:00 (unconfirmed). Morning is quietest. Open 1–4 Jan.",
+  "coords": [
+   18.80261,
+   98.98865
+  ],
+  "image": "images/cm-d-wat-ku-tao.jpg",
+  "image_credit": "Ariya 95, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Ku_Tao_1801765495_n_2.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Ku_Tao",
+   "https://www.nickkembel.com/best-temples-chiang-mai/"
+  ]
+ },
+ {
+  "id": "cm-d-wat-pa-pao",
+  "region": "Chiang Mai",
+  "name": "Wat Pa Pao (Shan temple)",
+  "area": "Just outside the north-east corner of the moat (Si Phum corner)",
+  "distance": "5 min walk from the Si Phum corner of the old city",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "quiet",
+   "sacred",
+   "local"
+  ],
+  "blurb": "Founded in 1883 as the first temple of Chiang Mai's Shan community, it has a dark, Burmese-style chedi ringed by guardian figures and a tiered wooden hall that looks nothing like the Lanna temples around it. The grounds are shaded and calm, with monks and a few Shan families going about their day.",
+  "why": "A glimpse of the Shan world hidden right behind the busy moat road, with almost no visitors.",
+  "touristiness": 1,
+  "time_needed": "30 min",
+  "getting_there": "Walk from the north-east corner of the moat (Si Phum), or Grab for about 40 THB.",
+  "cost": "Free",
+  "best_time": "About 06:00–18:00 (sources differ: some say 08:00–17:00). Early morning or late afternoon. Open 1–4 Jan.",
+  "coords": [
+   18.796,
+   98.99236
+  ],
+  "image": "images/cm-d-wat-pa-pao.jpg",
+  "image_credit": "Јованвб, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Pa_Pao_05.jpg",
+  "links": [
+   "https://www.renown-travel.com/temples/wat-pa-pao.html",
+   "https://www.thaiholidayguide.com/attraction/wat-pa-pao/",
+   "https://www.gt-rider.com/se-asia-motorcycling/threads/wat-pa-pao-the-shan-temple-chiang-mai.13219"
+  ]
+ },
+ {
+  "id": "cm-d-wat-ram-poeng",
+  "region": "Chiang Mai",
+  "name": "Wat Ram Poeng (Tapotaram) meditation temple",
+  "area": "Suthep, west of the old city near Canal Road",
+  "distance": "15 min by car from the old city (5 km)",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "quiet",
+   "sacred",
+   "forest"
+  ],
+  "blurb": "A working insight-meditation centre since 1975, where foreigners and Thais in white robes do walking meditation under big trees. At its heart is a rare round chedi of stacked rings, from the late 15th century, rising out of the forest canopy. Visitors may walk the grounds quietly; the courses themselves last 10+ days.",
+  "why": "The most genuinely peaceful temple near the city: you share it with meditators, not tour groups.",
+  "touristiness": 1,
+  "time_needed": "45 min",
+  "getting_there": "Grab from the old city, about 80–120 THB; 15 min.",
+  "cost": "Free",
+  "best_time": "About 06:00–17:00 (unconfirmed). Dress modestly and keep quiet near meditators. Open 1–4 Jan.",
+  "coords": [
+   18.7749,
+   98.94856
+  ],
+  "image": "images/cm-d-wat-ram-poeng.jpg",
+  "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:เจดีย์วัดร่ำเปิง_2562_ธค.jpg",
+  "links": [
+   "https://www.wikiwand.com/en/articles/Wat_Ram_Poeng",
+   "https://www.nomadotravel.app/en/attractions/rampoeng-meditation-center"
+  ]
+ },
+ {
+  "id": "cm-d-wat-phuak-hong",
+  "region": "Chiang Mai",
+  "name": "Wat Phuak Hong (round stepped chedi)",
+  "area": "Samlarn Road, south-west corner of the old city",
+  "distance": "Inside the old city; 10 min walk from Wat Phra Singh",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "unusual",
+   "quiet",
+   "ruin"
+  ],
+  "blurb": "A tiny neighbourhood temple holding one of only a handful of round, stepped chedis in northern Thailand: seven shrinking brick tiers wrapped by 52 niches, each once holding a Buddha. Built around the early 16th century, it is partly crumbled and stands in a quiet yard behind the street.",
+  "why": "A strange, almost Javanese-looking 500-year-old tower that most people walk past in the old city.",
+  "touristiness": 1,
+  "time_needed": "20–30 min",
+  "getting_there": "Walk; it is inside the old city walls, off Samlarn Road.",
+  "cost": "Free",
+  "best_time": "Daytime; any time. Open 1–4 Jan.",
+  "coords": [
+   18.78303,
+   98.98112
+  ],
+  "image": "images/cm-d-wat-phuak-hong.jpg",
+  "image_credit": "Kokunut555, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ancient_stupa_in_Wat_Puag_Hong_,_Chiangmai_,Thailand.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Phuak_Hong",
+   "https://renown-travel.com/temples/wat-phuak-hong.html"
+  ]
+ },
+ {
+  "id": "cm-d-wat-buppharam",
+  "region": "Chiang Mai",
+  "name": "Wat Buppharam and the Burmese temples of Tha Phae Road",
+  "area": "Tha Phae Road, between Tha Phae Gate and the river",
+  "distance": "5 min walk east of Tha Phae Gate",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "street-life",
+   "unusual",
+   "grand"
+  ],
+  "blurb": "On one stretch of Tha Phae Road stand three temples paid for by Burmese and Shan teak merchants: Wat Buppharam, Wat Chetawan and Wat Mahawan. Buppharam has an old dark-teak hall with tiered Burmese roofs beside a grand gilded hall, plus guardian lions and carved doors; Chetawan and Mahawan add more Burmese chedis and stucco animals a few steps away.",
+  "why": "A compact walk through Chiang Mai's teak-trade past, with richer carving than many famous temples.",
+  "touristiness": 2,
+  "time_needed": "1 h for all three",
+  "getting_there": "Walk from Tha Phae Gate.",
+  "cost": "Buppharam about 20 THB (older report; unconfirmed); the other two free",
+  "best_time": "Daytime, about 07:00–17:00 (unconfirmed). Open 1–4 Jan.",
+  "coords": [
+   18.7879,
+   98.99814
+  ],
+  "image": "images/cm-d-wat-buppharam.jpg",
+  "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Buppharam,_Chiang_Mai.jpg",
+  "links": [
+   "https://www.nickkembel.com/best-temples-chiang-mai/",
+   "https://renown-travel.com/temples/wat-mahawan.html"
+  ]
+ },
+ {
+  "id": "cm-d-ang-kaew",
+  "region": "Chiang Mai",
+  "name": "Ang Kaew Reservoir at sunset",
+  "area": "Chiang Mai University campus, foot of Doi Suthep",
+  "distance": "15 min by car from the old city (6 km)",
+  "category": "Nature & views",
+  "tags": [
+   "lake",
+   "sunset",
+   "mountain",
+   "quiet",
+   "local"
+  ],
+  "blurb": "A lake inside the university campus with Doi Suthep rising straight behind it. A path circles the water, students jog and picnic on the grass, and at dusk the mountain turns blue and its reflection fills the lake.",
+  "why": "The best easy sunset in the city, full of local life instead of tourists.",
+  "touristiness": 2,
+  "time_needed": "1 h",
+  "getting_there": "Grab to the CMU gate on Huay Kaew Road, about 80 THB; walk in.",
+  "cost": "Free",
+  "best_time": "Late afternoon to sunset (about 17:30–18:15 in early January). Reported open about 05:00–22:00 (unconfirmed). Campus is open on the holiday.",
+  "coords": [
+   18.80729,
+   98.95045
+  ],
+  "image": "images/cm-d-ang-kaew.jpg",
+  "image_credit": "::::=UT=::::, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:อ่างแก้ว_มหาวิทยาลัยเชียงใหม่_-_panoramio.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Ang_Kaew_Reservoir",
+   "https://www.nomadotravel.app/en/attractions/ang-kaew-reservoir"
+  ]
+ },
+ {
+  "id": "cm-d-wat-phra-that-doi-saket",
+  "region": "Chiang Mai",
+  "name": "Wat Phra That Doi Saket",
+  "area": "Doi Saket town, north-east of Chiang Mai",
+  "distance": "35 min by car from the old city (25 km)",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "viewpoint",
+   "sacred",
+   "art",
+   "quiet"
+  ],
+  "blurb": "A hilltop temple above a small market town, reached by about 350 steps or by road. The main hall is covered inside with vivid modern Buddhist murals by Chaiwat Wannanon, painted over four years in the 1990s, and the terrace looks out over rice fields and hills.",
+  "why": "A big hilltop temple with Doi Suthep's views and dramatic murals, but almost none of its crowds.",
+  "touristiness": 2,
+  "time_needed": "1–1.5 h",
+  "getting_there": "Grab or hired car, about 350–450 THB each way; easy to combine with the Mae Kuang reservoir.",
+  "cost": "Free",
+  "best_time": "About 06:00–18:00 (unconfirmed). Late afternoon for the valley light. Open 1–4 Jan.",
+  "coords": [
+   18.87203,
+   99.14047
+  ],
+  "image": "images/cm-d-wat-phra-that-doi-saket.jpg",
+  "image_credit": "ManoiCMU, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Saket.jpg",
+  "links": [
+   "https://hill-temples.blogspot.com/2016/04/wat-phrathat-doi-saket.html",
+   "https://wanderlog.com/place/details/217739"
+  ]
+ },
+ {
+  "id": "cm-d-mae-kuang-dam",
+  "region": "Chiang Mai",
+  "name": "Mae Kuang Udom Thara reservoir and suspension bridge",
+  "area": "Doi Saket district, north-east of Chiang Mai",
+  "distance": "40 min by car from the old city (30 km)",
+  "category": "Nature & views",
+  "tags": [
+   "lake",
+   "mountain",
+   "quiet",
+   "local",
+   "food"
+  ],
+  "blurb": "A long reservoir wrapped in forested hills, with a slightly swaying suspension bridge across a narrow arm. Thai families eat grilled fish at simple shore restaurants; at weekends you can rent kayaks or a longtail boat into the quieter back bays.",
+  "why": "A calm, local lake escape that pairs easily with Doi Saket's hilltop temple.",
+  "touristiness": 2,
+  "time_needed": "1.5–2 h",
+  "getting_there": "Car, motorbike or Grab; no direct public transport. About 400–500 THB each way by Grab.",
+  "cost": "Free entry and parking",
+  "best_time": "06:00–18:00. Late afternoon is softest; little shade at midday. Busier with Thai families on 1–3 Jan.",
+  "coords": [
+   18.9388,
+   99.13829
+  ],
+  "image": "images/cm-d-mae-kuang-dam.jpg",
+  "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mae_Kuang_Dam_Suspension_Bridge_(1)_P_20190207.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/mae-kuang-udom-thara-dam/",
+   "https://wanderlog.com/place/details/2100124/diga-di-mae-kuang-udom-thara"
+  ]
+ },
+ {
+  "id": "cm-d-ob-khan",
+  "region": "Chiang Mai",
+  "name": "Ob Khan National Park gorge",
+  "area": "Hang Dong / Samoeng road, south-west of the city",
+  "distance": "45 min by car from the old city (30 km)",
+  "category": "Nature & views",
+  "tags": [
+   "river",
+   "forest",
+   "nature",
+   "hike",
+   "quiet"
+  ],
+  "blurb": "The Khan River squeezes through a narrow gorge of smooth grey granite, forming pools and small rapids. A short loop trail (about 1.3 km) follows the water through forest, with rocks to sit on and listen to the river.",
+  "why": "A peaceful granite-river gorge close to the city, mostly visited by locals.",
+  "touristiness": 2,
+  "time_needed": "2 h",
+  "getting_there": "Hired car or motorbike via Hang Dong; no public bus. About 500–600 THB each way by Grab.",
+  "cost": "Free according to most sources; one tour listing says 100 THB (unconfirmed)",
+  "best_time": "08:30–16:30. Morning is coolest. Rocks are slippery; wear grippy shoes. Busier on 1–3 Jan.",
+  "coords": [
+   18.72267,
+   98.82118
+  ],
+  "image": "images/cm-d-ob-khan.jpg",
+  "image_credit": "Luketaibai, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stream_flowing_through_Op_Khan_Gorge,_Op_Khan_National_Park,_Chiang_Mai,_Thailand.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/ob-khan-national-park/",
+   "https://www.alltrails.com/parks/thailand/chiang-mai/ob-khan-national-park"
+  ]
+ },
+ {
+  "id": "cm-d-tham-muang-on",
+  "region": "Chiang Mai",
+  "name": "Tham Muang On (Muang On Cave) and Crazy Horse Buttress",
+  "area": "Mae On district, east of San Kamphaeng",
+  "distance": "45 min by car from the old city (35 km)",
+  "category": "Adventure",
+  "tags": [
+   "cave",
+   "sacred",
+   "adventure",
+   "viewpoint",
+   "unusual"
+  ],
+  "blurb": "About 180 steps lead up a limestone hill into a lit cave, where a giant stalactite column, shaped like a stupa, is worshipped as a relic shrine. More steps (600+ in all) continue to a hilltop viewpoint. Next door is Crazy Horse Buttress, Chiang Mai's limestone climbing crag, where guided half-day climbs run.",
+  "why": "A cave shrine, a stair climb and a real climbing crag in one hidden valley.",
+  "touristiness": 2,
+  "time_needed": "2–3 h (half day with climbing)",
+  "getting_there": "Hired car or Grab, about 500–600 THB each way; climbing trips include transport.",
+  "cost": "About 20 THB (unconfirmed); guided climbing extra",
+  "best_time": "About 08:00–17:00; be at the cave mouth by about 16:00. Open 1–4 Jan.",
+  "coords": [
+   18.78612,
+   99.23801
+  ],
+  "image": "images/cm-d-tham-muang-on.jpg",
+  "image_credit": "Joe628, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:พระธาตุนมผา_ถ้ำเมืองออน.jpg",
+  "links": [
+   "https://www.lovethailand.org/travel/en/1-Chiang-Mai/11000-Muang-Aon-Cave.html",
+   "https://www.theblondtravels.com/muang-on-cave-viewpoint-chiang-mai",
+   "https://www.ukclimbing.com/articles/destinations/climbing_in_northern_thailand-3677"
+  ]
+ },
+ {
+  "id": "cm-d-wat-chamadevi",
+  "region": "Chiang Mai",
+  "name": "Wat Chamadevi (Wat Ku Kut), Lamphun",
+  "area": "Lamphun old town, west side",
+  "distance": "40 min by car from Chiang Mai (28 km)",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "ruin",
+   "sacred",
+   "quiet",
+   "grand"
+  ],
+  "blurb": "A stepped, five-tier brick pyramid with 60 standing Buddhas in niches, from the Mon kingdom of Hariphunchai about 900 years ago. It is one of the last surviving Dvaravati-style chedis in Thailand, and legend says Queen Chamadevi's ashes are inside. The top is said to have broken off, giving the name Ku Kut ('topless chedi').",
+  "why": "Older than any Thai kingdom, and unlike any other chedi in the north.",
+  "touristiness": 2,
+  "time_needed": "45 min (2–3 h with Lamphun old town)",
+  "getting_there": "Car or Grab (about 450–550 THB), blue songthaew from Warorot area, or the local train to Lamphun station then a short ride.",
+  "cost": "Free",
+  "best_time": "Daytime, roughly 06:00–18:00 (unconfirmed). Open 1–4 Jan.",
+  "coords": [
+   18.58151,
+   98.99626
+  ],
+  "image": "images/cm-d-wat-chamadevi.jpg",
+  "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:เจดีย์กู่กุด_วัดจามเทวี.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Chamadevi",
+   "https://renown-travel.com/temples/wat-ku-kut.html",
+   "https://holeinthedonut.com/2018/09/22/hariphunchai-kingdom-thailand/"
+  ]
+ },
+ {
+  "id": "cm-d-mae-taeng-rafting",
+  "region": "Chiang Mai",
+  "name": "Mae Taeng River white-water rafting",
+  "area": "Mae Taeng valley, north of Chiang Mai",
+  "distance": "1 h 15 by car (hotel pickup) from the city",
+  "category": "Adventure",
+  "tags": [
+   "river",
+   "adventure",
+   "forest",
+   "boat"
+  ],
+  "blurb": "The Mae Taeng runs through jungle gorges north of the city with about 10 km of class III–IV rapids, the best white water in northern Thailand. Trips start from camps near Ban Sop Kai and include a guide in every raft, helmet and lunch.",
+  "why": "Pure adrenaline in jungle scenery, a real contrast to temple days.",
+  "touristiness": 3,
+  "time_needed": "Half to full day",
+  "getting_there": "Book with an operator; hotel pickup included.",
+  "cost": "About 2,200–2,600 THB (about US$70) per person for the full run",
+  "best_time": "Morning departures. Dry-season water in January is lower; ask the operator which section is running (unconfirmed). Runs on 1–4 Jan.",
+  "coords": [
+   19.23526,
+   98.78323
+  ],
+  "image": "images/cm-d-mae-taeng-rafting.jpg",
+  "image_credit": "Deror Avi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai_Province_P1110495.JPG",
+  "links": [
+   "https://www.aaa.com/tripcanvas/thing-to-do/worldclass-whitewater-rafting-on-the-mae-taeng-river-90546P169",
+   "https://www.travelocity.com/things-to-do/world-class-whitewater-rafting-on-the-mae-taeng-river.a582625.activity-details"
+  ]
+ },
+ {
+  "id": "cm-d-pha-chor",
+  "region": "Chiang Mai",
+  "name": "Pha Chor canyon (Mae Wang National Park)",
+  "area": "Doi Lo district, south-west of Chiang Mai",
+  "distance": "1 h by car from the old city (50 km)",
+  "category": "Nature & views",
+  "tags": [
+   "nature",
+   "hike",
+   "unusual",
+   "viewpoint",
+   "river"
+  ],
+  "blurb": "Cliffs of orange earth, about 30 m tall, carved by wind and rain into fluted columns and pinnacles, like a small Grand Canyon. A 400 m path leads from the car park down stairs into the narrow canyon floor and along the base of the walls, near the Ping River.",
+  "why": "An otherworldly landscape most visitors to Chiang Mai never hear about.",
+  "touristiness": 2,
+  "time_needed": "1.5 h (plus travel)",
+  "getting_there": "Hired car or motorbike via Highway 108; no public transport. Easy to pair with Wat Phra That Si Chom Thong.",
+  "cost": "100 THB adults (foreigner rate) plus a small vehicle fee",
+  "best_time": "08:30–16:30 daily. Late afternoon gives the warmest colour on the cliffs. Expect Thai holiday crowds 1–3 Jan; Mon 4 Jan is quieter.",
+  "coords": [
+   18.51761,
+   98.73708
+  ],
+  "image": "images/cm-d-pha-chor.jpg",
+  "image_credit": "Doreme21150, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Phachor_(Mae_Wang_National_Park).jpg",
+  "links": [
+   "https://www.thainationalparks.com/mae-wang-national-park",
+   "https://www.chiangmaicitylife.com/citynews/general/fascinating-erosion-formations-at-mae-wang-national-parks-pha-chor/"
+  ]
+ },
+ {
+  "id": "cm-d-wat-phra-that-si-chom-thong",
+  "region": "Chiang Mai",
+  "name": "Wat Phra That Si Chom Thong",
+  "area": "Chom Thong town, Highway 108",
+  "distance": "1 h by car from the old city (58 km)",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sacred",
+   "grand",
+   "quiet"
+  ],
+  "blurb": "A royal temple founded in the mid-15th century, with a gleaming gold Burmese-Lanna chedi and a large cruciform hall. Unusually, its relic (said to be part of the Buddha's skull) is kept in a gilded shrine inside the hall rather than in the chedi. It is a pilgrimage temple for people born in the Year of the Rat.",
+  "why": "A grand, gilded Lanna temple on the way to the mountains, visited almost only by Thai pilgrims.",
+  "touristiness": 2,
+  "time_needed": "45 min",
+  "getting_there": "Hired car via Highway 108, or yellow songthaew/bus from Chiang Mai Gate (about 1.5 h).",
+  "cost": "Free",
+  "best_time": "About 07:00–18:00. Women may not enter the inner relic area. Open 1–4 Jan.",
+  "coords": [
+   18.42101,
+   98.67895
+  ],
+  "image": "images/cm-d-wat-phra-that-si-chom-thong.jpg",
+  "image_credit": "LannaPhoto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:JormThongTemple1.jpg",
+  "links": [
+   "https://renown-travel.com/temples/wat-phra-that-si-chom-thong.html",
+   "https://www.thaiholidayguide.com/attraction/wat-phra-that-si-chom-thong/"
+  ]
+ },
+ {
+  "id": "cm-d-wat-phra-phutthabat-tak-pha",
+  "region": "Chiang Mai",
+  "name": "Wat Phra Phutthabat Tak Pha",
+  "area": "Pa Sang district, Lamphun",
+  "distance": "55 min by car from the old city (45 km)",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "viewpoint",
+   "sacred",
+   "hike",
+   "grand"
+  ],
+  "blurb": "A large temple at the foot of two hills, holding a Buddha footprint and a rock said to show the print of the Buddha's robe. Its halls glitter with coloured glass mosaic, and a naga staircase of 469 steps climbs to a golden chedi on the summit with wide views over the Lamphun plain.",
+  "why": "A real climb to a hilltop chedi, with glasswork as rich as anything in the city and almost no foreigners.",
+  "touristiness": 1,
+  "time_needed": "1.5–2 h",
+  "getting_there": "Hired car; can be combined with Lamphun and Wat Chamadevi on the way.",
+  "cost": "Free",
+  "best_time": "About 08:00–17:00 (unconfirmed). Climb in the morning or late afternoon. Open 1–4 Jan.",
+  "coords": [
+   18.45498,
+   98.92208
+  ],
+  "image": "images/cm-d-wat-phra-phutthabat-tak-pha.jpg",
+  "image_credit": "Photo Dharma, CC BY 2.0, https://commons.wikimedia.org/wiki/File:008_Chedi_and_Building_(9204027165).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Phra_Phutthabat_Tak_Pha",
+   "https://photodharma.net/Thailand/Phra-Putthabat-Tak-Pha/index.htm",
+   "https://www.lovethailand.org/travel/en/4-Lamphun/263-Wat-Phra-Phutthabat-Tak-Pha.html"
+  ]
+ },
+ {
+  "id": "cm-d-doi-khun-tan",
+  "region": "Chiang Mai",
+  "name": "Doi Khun Tan: Thailand's longest rail tunnel and mountain trail",
+  "area": "Doi Khun Tan National Park, Lamphun–Lampang border",
+  "distance": "1 h 20 by car or about 1 h 30 by train from Chiang Mai",
+  "category": "Adventure",
+  "tags": [
+   "mountain",
+   "hike",
+   "forest",
+   "viewpoint",
+   "unusual"
+  ],
+  "blurb": "The northern railway climbs to Khun Tan, Thailand's highest station (578 m), then dives into a 1.35 km tunnel dug from 1907 under a German engineer. From the station a steep trail climbs 1.3 km to the park headquarters, then on along a forested ridge to viewpoints and the 1,373 m summit.",
+  "why": "A train ride, a century-old tunnel and a mountain hike in one unguided day.",
+  "touristiness": 1,
+  "time_needed": "Full day",
+  "getting_there": "Local train 408 leaves Chiang Mai about 09:30 and reaches Khun Tan about 11:00; the train back passes about 13:30, so for a longer hike go by car (about 70 km via Lamphun) or take the train out and a car back.",
+  "cost": "Park entry about 100 THB (foreigners); train a few dozen baht (unconfirmed)",
+  "best_time": "Park about 06:00–18:00. Start early. Trains often run late; check SRT times. Open 1–4 Jan.",
+  "coords": [
+   18.50056,
+   99.26521
+  ],
+  "image": "images/cm-d-doi-khun-tan.jpg",
+  "image_credit": "DocRiver555, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:North_western_portal_at_Khun_Tan,_Lampang-Lamphun.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Khun_Tan_Tunnel",
+   "https://www.thaiholidayguide.com/attraction/doi-khun-tan-national-park/",
+   "https://thaitrainguide.com/?p=3108"
+  ]
+ },
+ {
+  "id": "cm-d-wat-tham-pha-plong",
+  "region": "Chiang Mai",
+  "name": "Wat Tham Pha Plong",
+  "area": "Chiang Dao, below Doi Luang Chiang Dao",
+  "distance": "1 h 30 by car from the old city (75 km)",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "forest",
+   "cave",
+   "hike",
+   "sacred",
+   "quiet"
+  ],
+  "blurb": "A forest monastery founded in 1967 by the revered monk Luang Pu Sim. About 500 steps climb through tall jungle to a cave shrine and a white-and-gold chedi set against the limestone cliffs of Doi Luang Chiang Dao, Thailand's third-highest peak. Only a few monks and their dogs live up here.",
+  "why": "Peace, forest and a mountain view at the end of a jungle stair: the opposite of a tourist temple.",
+  "touristiness": 1,
+  "time_needed": "1.5 h (half day with travel)",
+  "getting_there": "Hired car, or bus to Chiang Dao town then a songthaew to the foot of the steps. It is about 5 km from Wat Tham Chiang Dao.",
+  "cost": "Free",
+  "best_time": "Morning (sources give 10:00–18:00 or open all day; unconfirmed). Dress modestly; silence is expected. Open 1–4 Jan.",
+  "coords": [
+   19.40217,
+   98.91807
+  ],
+  "image": "images/cm-d-wat-tham-pha-plong.jpg",
+  "image_credit": "Andrea Schaffer, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Wat_Tham_Pha_Plong_(11899653855).jpg",
+  "links": [
+   "https://www.lonelyplanet.com/points-of-interest/wat-tham-pha-plong/1524821",
+   "https://www.thailandee.com/en/visit-thailand/wat-tham-pha-plong-chiang-dao-318"
+  ]
+ },
+ {
+  "id": "cm-d-ob-luang",
+  "region": "Chiang Mai",
+  "name": "Ob Luang gorge (Op Luang National Park)",
+  "area": "Hot district, Highway 108 toward Mae Sariang",
+  "distance": "1 h 45 by car from the old city (105 km)",
+  "category": "Nature & views",
+  "tags": [
+   "river",
+   "nature",
+   "adventure",
+   "forest",
+   "viewpoint"
+  ],
+  "blurb": "The Mae Chaem River forces its way through a slot of rock only a few metres wide, and a suspension bridge spans the narrowest point so you look straight down into the rushing water. Trails lead along the gorge, and further along Highway 108 lies the Bo Kaeo pine forest.",
+  "why": "A dramatic gorge on the long scenic road west, far from any tour bus route.",
+  "touristiness": 2,
+  "time_needed": "1.5–2 h (full day with travel)",
+  "getting_there": "Hired car via Chom Thong and Hot; about 17 km past Hot town. Pairs with Si Chom Thong and Pha Chor on the same road.",
+  "cost": "About 100 THB (foreigner park fee; unconfirmed)",
+  "best_time": "About 08:00–16:30 (sources differ). Some viewing spots have no railings. Busier 1–3 Jan.",
+  "coords": [
+   18.22439,
+   98.48475
+  ],
+  "image": "images/cm-d-ob-luang.jpg",
+  "image_credit": "Ditsakul, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Obluang_national_park,_Chiangmai_province,_Thailand.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/ob-luang-national-park/",
+   "https://wandervlogs.com/thailand/chiang-mai/ob-luang-national-park"
+  ]
+ },
+ {
+  "id": "cm-d-wat-lai-hin",
+  "region": "Chiang Mai",
+  "name": "Wat Lai Hin Luang (Wat Sela Rattana Papphataram)",
+  "area": "Ko Kha district, Lampang",
+  "distance": "1 h 20 by car from Chiang Mai (about 100 km via the Lampang superhighway)",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "village",
+   "quiet",
+   "sacred"
+  ],
+  "blurb": "A small village temple built by craftsmen from Chiang Tung, with a low, steeply layered Lanna hall, carved and stuccoed gables and a crumbling stucco gateway. It is a registered national monument and still keeps old palm-leaf manuscripts. It is a separate place from the famous Wat Phra That Lampang Luang, about 10 km away.",
+  "why": "One of the purest surviving examples of old Lanna temple building, in a quiet village.",
+  "touristiness": 1,
+  "time_needed": "45 min",
+  "getting_there": "Hired car; songthaews do not stop at the gate. Pair with Wat Pong Yang Khok on the same drive.",
+  "cost": "Free (donations welcome)",
+  "best_time": "07:30–17:00. Open 1–4 Jan.",
+  "coords": [
+   18.21296,
+   99.33855
+  ],
+  "image": "images/cm-d-wat-lai-hin.jpg",
+  "image_credit": "Mastertongapollo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:วิหารวัดไหล่หิน.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/wat-lai-hin/",
+   "https://www.lonelyplanet.com/points-of-interest/wat-lai-hin/1244957"
+  ]
+ },
+ {
+  "id": "cm-d-wat-pong-yang-khok",
+  "region": "Chiang Mai",
+  "name": "Wat Pong Yang Khok (open-sided Chamadevi hall)",
+  "area": "Hang Chat district, Lampang",
+  "distance": "1 h 15 by car from Chiang Mai (about 90 km)",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "quiet",
+   "sacred",
+   "village"
+  ],
+  "blurb": "An old teak hall with no walls, just a low sweeping roof on red pillars painted with gold stencil patterns, open on all sides to the courtyard. Inside is a weathered shrine instead of a big altar, and the wood still bears sword cuts from wars in the 1730s–1750s.",
+  "why": "An almost secret Lanna masterpiece of light and shadow, usually empty.",
+  "touristiness": 1,
+  "time_needed": "30–45 min",
+  "getting_there": "Hired car; about 25 km south-west of Lampang town, close to Wat Lai Hin.",
+  "cost": "Free",
+  "best_time": "08:00–18:00. Late afternoon light through the open sides. Open 1–4 Jan.",
+  "coords": [
+   18.28111,
+   99.38438
+  ],
+  "image": "images/cm-d-wat-pong-yang-khok.jpg",
+  "image_credit": "คีโต, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:พระวิหารเจ้าแม่จามเทวี.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/wat-pong-yang-khok/",
+   "https://www.tourismlampang-lamphun.com/lampang/pong-yang-khok-temple/"
+  ]
+ },
+ {
+  "id": "cm-d-wat-phra-that-doi-noi",
+  "region": "Chiang Mai",
+  "name": "Wat Phra That Doi Noi",
+  "area": "Doi Lo district, Highway 108 south of the city",
+  "distance": "50 min by car from the old city (40 km)",
+  "category": "Nature & views",
+  "tags": [
+   "temple",
+   "viewpoint",
+   "sacred",
+   "quiet"
+  ],
+  "blurb": "A golden hilltop chedi reached by a naga staircase of 241 steps, looking out over the Ping River valley. Local legend links it to Queen Chamadevi in the 7th century, and the hill is scattered with old remains.",
+  "why": "A short climb to a quiet valley view on the same road as Pha Chor and Si Chom Thong.",
+  "touristiness": 1,
+  "time_needed": "45 min",
+  "getting_there": "Hired car via Hang Dong and San Pa Tong, on Highway 108 near km 43–44.",
+  "cost": "Free",
+  "best_time": "About 06:00–17:00 (sources differ). Late afternoon. Open 1–4 Jan.",
+  "coords": [
+   18.46499,
+   98.8035
+  ],
+  "image": "images/cm-d-wat-phra-that-doi-noi.jpg",
+  "image_credit": "Mr Atsadang Katwibun, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Phrathat_Doi_Noi,_Doi_Lo,_Chiang_Mai.jpg",
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/wat-phra-that-doi-noi/",
+   "https://www.lovethailand.org/travel/en/1-Chiang-Mai/30-Wat-Phra-That-Doi-Noi.html"
+  ]
+ },
+ {
+  "id": "sr-d-preah-pithu",
+  "region": "Siem Reap",
+  "name": "Preah Pithu",
+  "area": "Angkor Thom, in the forest east of the Terrace of the Leper King",
+  "distance": "11 km (25 min by tuk-tuk) north of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "ruin",
+   "temple",
+   "forest",
+   "quiet",
+   "sacred"
+  ],
+  "blurb": "A cluster of five 12th- to 14th-century temples hidden in a patch of forest behind the Royal Square, a few minutes' walk from the crowds at the Terrace of the Elephants. Raised terraces guarded by naga serpents lead to mossy sanctuaries with finely carved lintels, some lying where they fell, and a small moat and pond sit between the trees.",
+  "why": "The most atmospheric 'lost' ruins inside Angkor Thom: big enough to wander for an hour, yet most groups walk straight past the path that leads in.",
+  "touristiness": 2,
+  "time_needed": "45 min–1 h",
+  "getting_there": "Tuk-tuk from town ($15–20 for a day in the park) or bicycle; walk in from the north end of the Terrace of the Leper King.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "7:30–17:30. Late afternoon for soft light through the trees. Open every day, including the 7 Jan public holiday.",
+  "coords": [
+   13.44889,
+   103.86139
+  ],
+  "image": "images/sr-d-preah-pithu.jpg",
+  "image_credit": "JJ Harrison, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Preah_Pithu_T_Monks_-_Siem_Reap.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Preah_Pithu",
+   "https://www.lonelyplanet.com/cambodia/angkor-thom/attractions/preah-pithu/a/poi-sig/1526605/1318768",
+   "https://www.cambodianess.com/index.php/article/the-preah-pithu-temples-reflecting-centuries-of-khmer-ability-and-change"
+  ]
+ },
+ {
+  "id": "sr-d-spean-thma",
+  "region": "Siem Reap",
+  "name": "Spean Thma (the stone bridge)",
+  "area": "Angkor park, beside the road between Angkor Thom's Victory Gate and Ta Keo",
+  "distance": "11 km (25 min by tuk-tuk) north of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "ruin",
+   "unusual",
+   "river",
+   "forest"
+  ],
+  "blurb": "The ruins of a stone bridge with narrow corbelled arches, rebuilt around the 16th century from blocks taken from older temples. The Siem Reap River has since moved away, so the bridge now stands over dry ground, with huge tree roots wrapped through its arches. The real river flows in a deep cut a few metres away.",
+  "why": "A strange, almost surreal ruin: a bridge to nowhere being swallowed by trees, a quick stop most people only glimpse from the road.",
+  "touristiness": 2,
+  "time_needed": "15–20 min",
+  "getting_there": "On the road east from Angkor Thom's Victory Gate, about 400 m before Ta Keo, right beside the road on the north side.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "Daylight; any time.",
+  "coords": [
+   13.44621,
+   103.8796
+  ],
+  "image": "images/sr-d-spean-thma.jpg",
+  "image_credit": "Michael Gunther, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Spean_Thma_Angkor1328.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Spean_Thma",
+   "https://commons.wikimedia.org/wiki/Category:Spean_Thma"
+  ]
+ },
+ {
+  "id": "sr-d-angkor-thom-moat-boat",
+  "region": "Siem Reap",
+  "name": "Sunset paddle boat on the Angkor Thom moat",
+  "area": "Moat of Angkor Thom, from the South Gate to the south-west corner",
+  "distance": "8 km (20 min by tuk-tuk) north of the Old Market",
+  "category": "Nature & views",
+  "tags": [
+   "boat",
+   "sunset",
+   "quiet",
+   "river",
+   "grand"
+  ],
+  "blurb": "A boatman paddles a long wooden boat with a carved dragon prow along the 100 m-wide moat below the walls of Angkor Thom. The ride follows the jungle-covered wall to the south-west corner, where you can climb up to the small corner temple of Prasat Chrung and watch the sun go down over the water.",
+  "why": "Angkor's walls seen from the water, in silence, at the hour when the crowds at Bakheng are fighting for space.",
+  "touristiness": 2,
+  "time_needed": "1–1.5 h",
+  "getting_there": "Book through a hotel or agent (boats leave near the South Gate); combine with a pass day.",
+  "cost": "Roughly $15–30 per person for the boat (current price unconfirmed); Angkor Pass needed.",
+  "best_time": "Depart about an hour before sunset (sunset about 17:50 in early January).",
+  "coords": [
+   13.427,
+   103.857
+  ],
+  "image": "images/sr-d-angkor-thom-moat-boat.jpg",
+  "image_credit": "Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Fosa_przy_bramie_po%C5%82udniowej_(01).jpg",
+  "links": [
+   "https://www.exotravel.com/daytrips/cambodia/champagne-sunset-gondola-boat-at-angkor/",
+   "https://kouprey-adventures.com/experiences/ancient-sunset-cruise/"
+  ]
+ },
+ {
+  "id": "sr-d-prasat-suor-prat",
+  "region": "Siem Reap",
+  "name": "Prasat Suor Prat & the North Khleang",
+  "area": "Angkor Thom, east side of the Royal Square, facing the Terrace of the Elephants",
+  "distance": "11 km (25 min by tuk-tuk) north of the Old Market",
+  "category": "Architecture",
+  "tags": [
+   "ruin",
+   "grand",
+   "quiet",
+   "unusual"
+  ],
+  "blurb": "Twelve laterite towers stand in a row along the edge of the old royal parade ground. Their Khmer name means 'towers of the tightrope dancers': legend says ropes were strung between them for acrobats during royal festivals. Behind them stand the two Khleangs, long 10th–11th-century sandstone halls whose real purpose is still unknown.",
+  "why": "A strange, almost modern-looking piece of royal stage design that most visitors only see from the terrace opposite; walking between the towers and halls gives the Royal Square its real scale.",
+  "touristiness": 2,
+  "time_needed": "30–45 min",
+  "getting_there": "Same stop as the Terrace of the Elephants; cross the grass east of the road. Combine with Preah Pithu, 200 m north.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "7:30–17:30; early morning, when the low sun lights the tower fronts.",
+  "coords": [
+   13.44694,
+   103.86028
+  ],
+  "image": "images/sr-d-prasat-suor-prat.jpg",
+  "image_credit": "Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Prasat_Suor_Prat,_Angkor_Thom,_Camboya,_2013-08-16,_DD_01.JPG",
+  "links": [
+   "https://en.wikipedia.org/wiki/Prasat_Suor_Prat",
+   "https://en.wikipedia.org/wiki/Khleangs"
+  ]
+ },
+ {
+  "id": "sr-d-prasat-kravan",
+  "region": "Siem Reap",
+  "name": "Prasat Kravan",
+  "area": "Angkor park, south of Banteay Kdei and Srah Srang",
+  "distance": "7.5 km (20 min by tuk-tuk) north-east of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "art",
+   "quiet",
+   "unusual"
+  ],
+  "blurb": "Five brick towers in a row, built in 921. From outside they look plain, but step into the central and north towers and the inner walls are covered with large figures of Vishnu and his wife Lakshmi carved directly into the brick, something found almost nowhere else in the Khmer world.",
+  "why": "A hidden art gallery inside an unassuming building: the brick reliefs are unique at Angkor and you often have them to yourself.",
+  "touristiness": 2,
+  "time_needed": "30 min",
+  "getting_there": "On the small-circuit road between Angkor Wat and Banteay Kdei; any tuk-tuk will stop.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "7:30–17:30; morning, when light comes through the east doors onto the reliefs.",
+  "coords": [
+   13.41969,
+   103.89988
+  ],
+  "image": "images/sr-d-prasat-kravan.jpg",
+  "image_credit": "Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Prasat_Kravan,_Angkor,_Camboya,_2013-08-16,_DD_05.JPG",
+  "links": [
+   "https://en.wikipedia.org/wiki/Prasat_Kravan",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/03/beyond-angkor-wat-three-remarkable-temples-worth-exploring-in-siem-reap"
+  ]
+ },
+ {
+  "id": "sr-d-royal-gardens-bats",
+  "region": "Siem Reap",
+  "name": "Royal Gardens shrine & fruit bats at dusk",
+  "area": "Royal Gardens, in front of the Royal Residence by the Siem Reap river",
+  "distance": "1 km (15 min walk) north of the Old Market",
+  "category": "Night",
+  "tags": [
+   "night",
+   "sacred",
+   "street-life",
+   "local",
+   "sunset"
+  ],
+  "blurb": "At sunset, local families and newlyweds crowd the small shrine of Preah Ang Chek Preah Ang Chorm, two statues said to be Angkorian princesses, lighting incense, buying lotus offerings and often hiring musicians. Above them, the tall trees of the Royal Gardens hold a colony of large fruit bats (flying foxes) that wake and circle the canopy as it gets dark.",
+  "why": "Siem Reap's own evening ritual, mixing worship, wildlife and colonial architecture, free and right in town.",
+  "touristiness": 2,
+  "time_needed": "45 min–1 h",
+  "getting_there": "Walk or $1–2 tuk-tuk from the Old Market up Pokambor Avenue along the river.",
+  "cost": "Free (offerings $1–2 if you want)",
+  "best_time": "Shrine open about 6:00–22:00; arrive 15 min before sunset (about 17:50 in early January). Bat colony size not confirmed for 2027.",
+  "coords": [
+   13.36242,
+   103.85885
+  ],
+  "image": "images/sr-d-royal-gardens-bats.jpg",
+  "image_credit": "LittleT889, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Preah_Ang_Chek_Preah_Ang_Chorm_shrine.jpg",
+  "links": [
+   "https://www.lonelyplanet.com/points-of-interest/preah-ang-chek-preah-ang-chorm/1582401",
+   "https://www.lonelyplanet.fr/poi/cambodge-siemreapcambodgecg-preah-ang-chek-preah-ang-chorm"
+  ]
+ },
+ {
+  "id": "sr-d-banteay-prei",
+  "region": "Siem Reap",
+  "name": "Banteay Prei & Prasat Prei",
+  "area": "Angkor park, forest just north of Preah Khan",
+  "distance": "13 km (30 min by tuk-tuk) north of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "ruin",
+   "temple",
+   "forest",
+   "quiet"
+  ],
+  "blurb": "Two small late-12th-century Bayon-style temples in the trees off the Grand Circuit road. Banteay Prei is a single sanctuary wrapped in a low, roofed gallery with carved devatas, and Prasat Prei, a short walk away, is a lone tower on a mossy platform, half-held together by roots.",
+  "why": "Proper jungle-ruin atmosphere without the Ta Prohm crowds, and a five-minute detour from Preah Khan.",
+  "touristiness": 1,
+  "time_needed": "30–45 min",
+  "getting_there": "Ask the tuk-tuk to stop on the Grand Circuit road just north of Preah Khan's north gate; a dirt path leads in.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "7:30–17:30; any time, shaded by forest.",
+  "coords": [
+   13.46939,
+   103.877
+  ],
+  "image": "images/sr-d-banteay-prei.jpg",
+  "image_credit": "Stefan Fussan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Banteay_Prei_0001.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Banteay_Prei",
+   "https://en.wikipedia.org/wiki/Prasat_Prei"
+  ]
+ },
+ {
+  "id": "sr-d-ang-trapeang-thmor",
+  "region": "Siem Reap",
+  "name": "Ang Trapeang Thmor sarus crane reserve",
+  "area": "Phnom Srok district, Banteay Meanchey province",
+  "distance": "About 100 km (2 h by car) north-west of Siem Reap",
+  "category": "Nature & views",
+  "tags": [
+   "lake",
+   "nature",
+   "quiet",
+   "adventure",
+   "sunrise"
+  ],
+  "blurb": "A huge reservoir that looks like a sea, first built in Angkor times and greatly enlarged by the Khmer Rouge using forced labour. In the dry season around 300–400 sarus cranes, the world's tallest flying birds, feed in its wet grasslands, alongside storks, eagles and Eld's deer. A small temple tops the nearby hill of Phnom Kaun Khleang.",
+  "why": "A vast, empty landscape with a dark history and a spectacle of giant cranes, far from any tour bus.",
+  "touristiness": 1,
+  "time_needed": "Full day",
+  "getting_there": "Car ($80–100 return) via National Road 6 and Kralanh, or a birding day trip with a guide (Sam Veasna Center and others, pickup around 5:30). Last stretch is a good dirt road.",
+  "cost": "No entry fee reported; guided birding trips cost more.",
+  "best_time": "Dry season (Dec–Mar) is best for cranes; arrive early morning. About 50 km from the Thai border, outside the 20 km advisory zone.",
+  "coords": [
+   13.86877,
+   103.30131
+  ],
+  "image": "images/sr-d-ang-trapeang-thmor.jpg",
+  "image_credit": "Luc Viatour / https://Lucnix.be, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Grus_antigone_Luc_viatour.jpg (generic sarus crane photo, not taken at the reserve)",
+  "links": [
+   "https://en.wikipedia.org/wiki/Ang_Trapeang_Thma",
+   "https://cambodia.wcs.org/wildlife/sarus-crane/conservation-at-ang-trapeang-thmor.aspx",
+   "https://helloangkor.com/siem-reap-day-trip-phnom-kon-khlaeng-ang-trapeang-thmor/"
+  ]
+ },
+ {
+  "id": "sr-d-mangalartha",
+  "region": "Siem Reap",
+  "name": "Mangalartha (Monument 487)",
+  "area": "Angkor Thom, forest east of the Bayon on the road to the Victory Gate",
+  "distance": "10 km (25 min by tuk-tuk) north of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "ruin",
+   "forest",
+   "quiet"
+  ],
+  "blurb": "A small cross-shaped shrine on a stepped platform, standing in forest about 1 km east of the Bayon. Its inscription dates it to 1295, which makes it the last dated stone temple built at Angkor, dedicated by King Jayavarman VIII to a Brahmin scholar. Moss and fallen leaves cover the steps, and you are usually alone.",
+  "why": "The very last chapter of Angkor's temple building, hidden in the trees next to its most famous temple.",
+  "touristiness": 1,
+  "time_needed": "15–20 min",
+  "getting_there": "About 1 km east of the Bayon on the road to the Victory Gate (15 min walk, or ask the tuk-tuk to stop); a short path leads into the trees.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "7:30–17:30; any time, shaded.",
+  "coords": [
+   13.44361,
+   103.86778
+  ],
+  "image": "images/sr-d-mangalartha.jpg",
+  "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mangalartha1.JPG",
+  "links": [
+   "https://en.wikipedia.org/wiki/Mangalartha",
+   "https://www.theangkorguide.com/text/part-two/angkorthom/monument486.htm"
+  ]
+ },
+ {
+  "id": "sr-d-baksei-chamkrong",
+  "region": "Siem Reap",
+  "name": "Baksei Chamkrong",
+  "area": "Angkor park, just outside Angkor Thom's South Gate, below Phnom Bakheng",
+  "distance": "8 km (20 min by tuk-tuk) north of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "viewpoint",
+   "quiet",
+   "sunset"
+  ],
+  "blurb": "A compact four-tier pyramid of red laterite topped by a brick shrine, finished in 947. Its name means 'the bird that shelters under its wings', after a legend of a giant bird that spread its wings over a fleeing king. A very steep staircase leads to the top, where you sit level with the tree canopy.",
+  "why": "A real temple-mountain climb with no queue, a minute from the crowded South Gate and Phnom Bakheng.",
+  "touristiness": 2,
+  "time_needed": "20–30 min",
+  "getting_there": "Stop on the road between Angkor Wat and the South Gate of Angkor Thom, on the left before the gate.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "7:30–17:30; morning is emptiest. Some climbers come for sunset, but the top is low and trees block much of the view.",
+  "coords": [
+   13.42524,
+   103.85827
+  ],
+  "image": "images/sr-d-baksei-chamkrong.jpg",
+  "image_credit": "Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Baksei_Chamkrong_(05).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Baksei_Chamkrong",
+   "https://www.traveldojo.com/baksei-chamkrong/"
+  ]
+ },
+ {
+  "id": "sr-d-grand-hotel-dangkor",
+  "region": "Siem Reap",
+  "name": "Raffles Grand Hotel d'Angkor & the Elephant Bar",
+  "area": "Charles de Gaulle Road, facing the Royal Gardens",
+  "distance": "1 km (15 min walk) north of the Old Market",
+  "category": "Architecture",
+  "tags": [
+   "colonial",
+   "night",
+   "garden",
+   "grand"
+  ],
+  "blurb": "Siem Reap's grand colonial hotel, opened in 1932 for the first wave of Angkor tourists and designed by French architect Ernest Hébrard. Non-guests can walk the formal gardens, ride the original iron cage lift and have a drink in the wood-panelled Elephant Bar, where Charlie Chaplin and Jacqueline Kennedy are said to have stayed.",
+  "why": "Pure 1930s atmosphere, a slow evening drink in the building that started Angkor tourism.",
+  "touristiness": 3,
+  "time_needed": "1–1.5 h",
+  "getting_there": "Walk up the river from the Old Market, or $1–2 tuk-tuk; pair with the Royal Gardens bats at dusk across the road.",
+  "cost": "Free to enter; cocktails about $12–18 (unconfirmed)",
+  "best_time": "Evening, after sunset at the Royal Gardens; bar hours unconfirmed (usually afternoon to late).",
+  "coords": [
+   13.36436,
+   103.8598
+  ],
+  "image": "images/sr-d-grand-hotel-dangkor.jpg",
+  "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Grand_Hotel_d%27Angkor.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Raffles_Grand_Hotel_d%27Angkor",
+   "https://commons.wikimedia.org/wiki/Category:Grand_Hotel_d%27Angkor"
+  ]
+ },
+ {
+  "id": "sr-d-krol-ko",
+  "region": "Siem Reap",
+  "name": "Krol Ko",
+  "area": "Angkor park, Grand Circuit, just east of Neak Pean",
+  "distance": "15 km (35 min by tuk-tuk) north-east of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "ruin",
+   "forest",
+   "quiet"
+  ],
+  "blurb": "The 'Ox Park' is a small late-12th-century Buddhist temple inside two laterite walls, with a single sandstone sanctuary, carved female guardians and a library. Two fallen pediments lie in the grass, one showing Krishna holding up Mount Govardhana to shelter the cowherds.",
+  "why": "A tiny, half-collapsed jewel a few steps from busy Neak Pean that almost everyone drives past.",
+  "touristiness": 1,
+  "time_needed": "20–30 min",
+  "getting_there": "On the Grand Circuit road a few hundred metres east of the Neak Pean car park; ask the tuk-tuk to stop.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "7:30–17:30; morning or late afternoon.",
+  "coords": [
+   13.46828,
+   103.89548
+  ],
+  "image": "images/sr-d-krol-ko.jpg",
+  "image_credit": "Ken Marshall, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Krol_Ko_(5984979200).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Krol_Ko"
+  ]
+ },
+ {
+  "id": "sr-d-bat-chum",
+  "region": "Siem Reap",
+  "name": "Bat Chum",
+  "area": "Angkor park, in the woods 500 m south of Srah Srang",
+  "distance": "9.5 km (25 min by tuk-tuk) north-east of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "ruin",
+   "forest",
+   "quiet"
+  ],
+  "blurb": "Three brick towers on a shared platform at the end of a sandy track, built in 953 as a Buddhist shrine by Kavindrarimathana, King Rajendravarman's minister and builder. Stone lions guard the steps and the doorframes carry long Sanskrit inscriptions. There is usually no one here but a guard in a hammock.",
+  "why": "Five minutes from the sunrise crowds at Srah Srang, yet almost always empty: a quiet place to sit in the forest.",
+  "touristiness": 1,
+  "time_needed": "20–30 min",
+  "getting_there": "From Srah Srang, take the dirt track south (about 500 m) by tuk-tuk, bike or on foot.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "7:30–17:30; early morning straight after sunrise at Srah Srang.",
+  "coords": [
+   13.4249,
+   103.90778
+  ],
+  "image": "images/sr-d-bat-chum.jpg",
+  "image_credit": "Mx. Granger, CC0, https://commons.wikimedia.org/wiki/File:Bat_Chum_2020_-_13.jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Bat_Chum"
+  ]
+ },
+ {
+  "id": "sr-d-preah-dak",
+  "region": "Siem Reap",
+  "name": "Preah Dak village noodle stalls",
+  "area": "Preah Dak, on Road 67 to Banteay Srei",
+  "distance": "20 km (35 min by tuk-tuk) north-east of the Old Market",
+  "category": "Neighbourhoods & life",
+  "tags": [
+   "village",
+   "food",
+   "local",
+   "street-life"
+  ],
+  "blurb": "A village of stilt houses and palm-sugar stalls famous across Cambodia for num banh chok: fresh rice noodles pressed by hand each morning, served with green fish curry and piles of herbs and banana flower at long tables. It was one of Cambodia's candidates for UN Tourism's Best Tourism Villages in 2024.",
+  "why": "The best breakfast stop on the road north, where Cambodian families eat, not tour groups.",
+  "touristiness": 2,
+  "time_needed": "45 min",
+  "getting_there": "On the way to Banteay Srei/Kbal Spean; tell the driver 'num banh chok Preah Dak'.",
+  "cost": "About $1–2 a bowl",
+  "best_time": "7:00–11:00 (stalls sell out after the morning).",
+  "coords": [
+   13.43425,
+   103.95184
+  ],
+  "image": "images/sr-d-preah-dak.jpg",
+  "image_credit": "Thomas Wanhoff, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Num_Banh_Chok_(cropped).jpg (num banh chok photographed in Siem Reap town, not in Preah Dak)",
+  "links": [
+   "https://cambodianess.com/article/preah-dak-bids-for-best-tourism-village",
+   "https://www-lonelyplanet-com-57e2.imagizer.com/cambodia/banteay-srei-district/restaurants/naom-banchok-noodle-stalls/a/poi-eat/1530580/1340791",
+   "https://thebettercambodia.com/two-popular-bantey-srei-preah-dak-community-dishes"
+  ]
+ },
+ {
+  "id": "sr-d-ta-prohm-kel",
+  "region": "Siem Reap",
+  "name": "Ta Prohm Kel (hospital chapel)",
+  "area": "Angkor park, opposite the west entrance of Angkor Wat",
+  "distance": "7 km (20 min by tuk-tuk) north of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "ruin",
+   "temple",
+   "quiet",
+   "unusual"
+  ],
+  "blurb": "A single ruined sandstone tower among sugar palms, the chapel of one of the 102 hospitals that King Jayavarman VII built across his empire around 1200. The wooden hospital buildings are long gone; inscriptions from these sites list the doctors, cooks and medicines each one received.",
+  "why": "A quiet, little-known reminder that Angkor ran a public health system, 200 m from the busiest spot in the park.",
+  "touristiness": 2,
+  "time_needed": "15 min",
+  "getting_there": "Walk across the road from Angkor Wat's west causeway, slightly north; easy to add before or after Angkor Wat.",
+  "cost": "Angkor Pass required (1 day $37, 3 days $62, 7 days $72)",
+  "best_time": "Early morning or late afternoon, before or after an Angkor Wat visit.",
+  "coords": [
+   13.41561,
+   103.85864
+  ],
+  "image": "images/sr-d-ta-prohm-kel.jpg",
+  "image_credit": "Gary Todd, CC0, https://commons.wikimedia.org/wiki/File:Ta_Prohm_Kel_(9719166348).jpg",
+  "links": [
+   "https://en.wikipedia.org/wiki/Ta_Prohm_Kel"
+  ]
+ },
+ {
+  "id": "sr-d-apopo-herorats",
+  "region": "Siem Reap",
+  "name": "APOPO HeroRAT Visitor Center",
+  "area": "Preah Norodom Sihamoni Road, north of town",
+  "distance": "3.5 km (10 min by tuk-tuk) north of the Old Market",
+  "category": "Museums & art",
+  "tags": [
+   "museum",
+   "unusual",
+   "local"
+  ],
+  "blurb": "APOPO trains African giant pouched rats to sniff out landmines; they are too light to set them off and clear ground far faster than people with metal detectors. The tour explains Cambodia's mine problem and ends with a live demonstration on a practice minefield, where you can hold one of the rats.",
+  "why": "One of the most unusual and hopeful sights in Cambodia: a rat that has saved lives sitting in your hands.",
+  "touristiness": 3,
+  "time_needed": "1 h",
+  "getting_there": "Tuk-tuk $2–3; it is on the way to the Angkor ticket office area.",
+  "cost": "$10 per person (official site); book online.",
+  "best_time": "Daily 8:30–17:00, last tour 16:30; mornings, when the rats are most active. Open on the 7 Jan holiday unconfirmed.",
+  "coords": [
+   13.38515,
+   103.86082
+  ],
+  "image": "images/sr-d-apopo-herorats.jpg",
+  "image_credit": "Ellywa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siem_Reap_-_Apopo_mine_clairing_demonstration_with_rats.jpg",
+  "links": [
+   "https://apopo.org/?p=9883",
+   "https://booking.apopo.org/"
+  ]
+ },
+ {
+  "id": "sr-d-kutisvara",
+  "region": "Siem Reap",
+  "name": "Kutisvara",
+  "area": "Angkor park, rice fields 300 m north of Banteay Kdei",
+  "distance": "9 km (25 min by tuk-tuk) north-east of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "ruin",
+   "temple",
+   "quiet",
+   "village"
+  ],
+  "blurb": "Three ruined brick towers of the 9th–10th centuries standing alone in a field, on a site even older than nearby Banteay Kdei. There are no signs, no stalls and usually no visitors, only cows and palm trees.",
+  "why": "An almost forgotten fragment of early Angkor that most guides have never been to, a short walk from a famous temple.",
+  "touristiness": 1,
+  "time_needed": "20 min",
+  "getting_there": "From Banteay Kdei's north side, take the dirt track north about 300 m (by bike or on foot).",
+  "cost": "Angkor Pass area (not usually checked at the site)",
+  "best_time": "Daylight; combine with Banteay Kdei or Srah Srang.",
+  "coords": [
+   13.43419,
+   103.89991
+  ],
+  "image": "images/sr-d-kutisvara.jpg",
+  "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kutisvara3.JPG",
+  "links": [
+   "https://en.wikipedia.org/wiki/Kutisvara"
+  ]
+ }
+]
