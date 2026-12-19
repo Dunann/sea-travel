@@ -500,7 +500,12 @@
    "channel": "Hobbymart Diaries",
    "shows": "Boat ride out and reflection photos on the sandbar"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/kl-d-sky-mirror-2.jpg",
+    "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sky_Mirror_Jetty,_Kuala_Selangor_(230317).jpg"
+   }
+  ],
   "km": 55.1,
   "near": false
  },
@@ -1973,7 +1978,12 @@
    "channel": "The Worsham",
    "shows": "Walk through the lit cave chambers and rock formations"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/bkk-d-tham-khao-bin-2.jpg",
+    "image_credit": "Ahoerstemeier, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Khao_Binn.jpg"
+   }
+  ],
   "km": 93.7,
   "near": false
  },
@@ -2171,7 +2181,24 @@
    "shows": "4K walk past the pink Ganesh and riverside shrines",
    "start": 63
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-saman-rattanaram-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(76).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-saman-rattanaram-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(55).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-saman-rattanaram-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(21).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-saman-rattanaram-5.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(50).jpg"
+   }
+  ],
   "km": 67.2,
   "near": false
  },
@@ -2366,7 +2393,20 @@
    "channel": "pungpondkrub",
    "shows": "Walk through the gate, dark Shan chedi and shrines"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/cm-d-wat-pa-pao-2.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Pa_Pao_2.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-pa-pao-3.jpg",
+    "image_credit": "Јованвб, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Pa_Pao_07.JPG"
+   },
+   {
+    "image": "images/cm-d-wat-pa-pao-4.jpg",
+    "image_credit": "Ziegler175, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ThaiChMWatPaPao08.jpg"
+   }
+  ],
   "km": 1.1,
   "near": true
  },
@@ -2554,7 +2594,12 @@
    "channel": "KANGHOH CHANNEL",
    "shows": "Evening walk around the lake with students and mountain"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/cm-d-ang-kaew-2.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ang_Kaew_reservoir.jpg"
+   }
+  ],
   "km": 4.2,
   "near": true
  },
@@ -2800,7 +2845,20 @@
    "channel": "เที่ยวไทยกัน & BenYot",
    "shows": "Stepped brick chedi with Buddha niches and temple grounds"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/cm-d-wat-chamadevi-2.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Chedi_Ku_Kut,_Wat_Chamadevi_%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B8%E0%B8%94_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%97%E0%B8%A7%E0%B8%B5_(2026)_-_IMG_07.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chamadevi-3.jpg",
+    "image_credit": "Ziegler175, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ThaiLamphunKukut05.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chamadevi-4.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Chedi_Ku_Kut,_Wat_Chamadevi_%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B8%E0%B8%94_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%97%E0%B8%A7%E0%B8%B5_(2026)_-_IMG_09.jpg"
+   }
+  ],
   "km": 23.0,
   "near": false
  },
@@ -3352,7 +3410,24 @@
    "channel": "Scott's Vlog of Retirement in Cambodia",
    "shows": "Walk through three of the forest temples, with captions"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-preah-pithu-2.jpg",
+    "image_credit": "Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20171127_Preah_Pithu_Angkor_Thom_4884_DxO.jpg"
+   },
+   {
+    "image": "images/sr-d-preah-pithu-3.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Preah_Pithu,_Temple_482_U,_Angkor_Thom_(9728791824).jpg"
+   },
+   {
+    "image": "images/sr-d-preah-pithu-4.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Preah_Pithu27.JPG"
+   },
+   {
+    "image": "images/sr-d-preah-pithu-5.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Preah_Pithu19.JPG"
+   }
+  ],
   "km": 10.6,
   "near": true
  },
@@ -3393,7 +3468,20 @@
    "shows": "Walk around the old bridge, arches and tree roots",
    "start": 135
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-spean-thma-2.jpg",
+    "image_credit": "Ken Marshall, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Spean_Thma_4070.jpg"
+   },
+   {
+    "image": "images/sr-d-spean-thma-3.jpg",
+    "image_credit": "Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Angkor-Alte_Bruecke-06-2007-gje.jpg"
+   },
+   {
+    "image": "images/sr-d-spean-thma-4.jpg",
+    "image_credit": "TravelSafe BC, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tree_growing_on_a_bridge_over_a_dried_river_(49449226211).jpg"
+   }
+  ],
   "km": 10.6,
   "near": true
  },
@@ -3434,7 +3522,20 @@
    "channel": "Sumsooth",
    "shows": "Sunset paddle-boat ride on the moat, no narration"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-angkor-thom-moat-boat-2.jpg",
+    "image_credit": "LBM1948, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Angkor_Thom,_Puerta_del_Sur_01.jpg"
+   },
+   {
+    "image": "images/sr-d-angkor-thom-moat-boat-3.jpg",
+    "image_credit": "Chi King, CC BY 2.0, https://commons.wikimedia.org/wiki/File:A_Slightly_Different_View_of_Siem_Reap_II_(CAMBODIA-ANGKOR_THOM)_(858537817).jpg"
+   },
+   {
+    "image": "images/sr-d-angkor-thom-moat-boat-4.jpg",
+    "image_credit": "Chi King, CC BY 2.0, https://commons.wikimedia.org/wiki/File:A_Slightly_Different_View_of_Siem_Reap_VIII_(CAMBODIA-ANGKOR_THOM)_(859398096).jpg"
+   }
+  ],
   "km": 8.1,
   "near": true
  },
@@ -3474,7 +3575,24 @@
    "channel": "Ancient Heritages",
    "shows": "Walk along the twelve towers, with English captions"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-prasat-suor-prat-2.jpg",
+    "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Angkor_SiemReap_Cambodia_Suor-Prat-Towers-01.jpg"
+   },
+   {
+    "image": "images/sr-d-prasat-suor-prat-3.jpg",
+    "image_credit": "Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Angkor_Thom-Suor-Prat-20-2007-gje.jpg"
+   },
+   {
+    "image": "images/sr-d-prasat-suor-prat-4.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Prasat_Suor_Prat,_Angkor_Thom_(9725538013).jpg"
+   },
+   {
+    "image": "images/sr-d-prasat-suor-prat-5.jpg",
+    "image_credit": "Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Wie%C5%BCe_widziane_z_Tarasu_S%C5%82oni.jpg"
+   }
+  ],
   "km": 10.3,
   "near": true
  },
@@ -3514,7 +3632,20 @@
    "channel": "StrollAsia",
    "shows": "4K views of the towers and inner brick reliefs"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-prasat-kravan-2.jpg",
+    "image_credit": "Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Angkor-Prasat_Kravan-10-innen-2007-gje.jpg"
+   },
+   {
+    "image": "images/sr-d-prasat-kravan-3.jpg",
+    "image_credit": "Balon Greyjoy, Public domain, https://commons.wikimedia.org/wiki/File:20191210_Prasat_Kravan-7.jpg"
+   },
+   {
+    "image": "images/sr-d-prasat-kravan-4.jpg",
+    "image_credit": "No(0)GoodNamesLeft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:02f-Prasat_Kravan_(NgnL)-06446.jpg"
+   }
+  ],
   "km": 8.8,
   "near": true
  },
@@ -3555,7 +3686,12 @@
    "channel": "Anbudan PBS  |  அன்புடன் PBS",
    "shows": "Inside the shrine, then fruit bats in the trees"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-royal-gardens-bats-2.jpg",
+    "image_credit": "Uhooep, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Royal_Independence_Gardens,_Siem_Reap.jpg"
+   }
+  ],
   "km": 1.0,
   "near": true
  },
@@ -3595,7 +3731,20 @@
    "channel": "Pepé Le Pauly — Asia Travel Vlog",
    "shows": "Walking tour of Prasat Prei, then Banteay Prei"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-banteay-prei-2.jpg",
+    "image_credit": "Stefan Fussan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Banteay_Prei_0003.jpg"
+   },
+   {
+    "image": "images/sr-d-banteay-prei-3.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Banteay_Prei_3.jpg"
+   },
+   {
+    "image": "images/sr-d-banteay-prei-4.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Banteay_Prei_2.jpg"
+   }
+  ],
   "km": 13.0,
   "near": true
  },
@@ -3677,7 +3826,16 @@
    "channel": "VISIT KH",
    "shows": "Walk around the mossy shrine in the forest"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-mangalartha-2.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mangalartha5.JPG"
+   },
+   {
+    "image": "images/sr-d-mangalartha-3.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mangalartha3.JPG"
+   }
+  ],
   "km": 10.1,
   "near": true
  },
@@ -3717,7 +3875,24 @@
    "channel": "StrollAsia",
    "shows": "4K walk around the pyramid and its steep stairs"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-baksei-chamkrong-2.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Baksei_Chamkrong_(9716118372).jpg"
+   },
+   {
+    "image": "images/sr-d-baksei-chamkrong-3.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Baksei_Chamkrong_(9712883823).jpg"
+   },
+   {
+    "image": "images/sr-d-baksei-chamkrong-4.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Baksei_Chamkrong_(9716105038).jpg"
+   },
+   {
+    "image": "images/sr-d-baksei-chamkrong-5.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Baksei_Chamkrong_(9712879309).jpg"
+   }
+  ],
   "km": 7.9,
   "near": true
  },
@@ -3757,7 +3932,12 @@
    "channel": "For the Love of Travel",
    "shows": "Drone views, lobby, Elephant Bar and restaurant interiors"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-grand-hotel-dangkor-2.jpg",
+    "image_credit": "Boubloub, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:SiemReap_GrandHotel.jpg"
+   }
+  ],
   "km": 1.3,
   "near": true
  },
@@ -3796,7 +3976,24 @@
    "channel": "Ton Travel & Eat",
    "shows": "4K walk through the gate, sanctuary and fallen carvings"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-krol-ko-2.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Krol_Ko3.JPG"
+   },
+   {
+    "image": "images/sr-d-krol-ko-3.jpg",
+    "image_credit": "Ken Marshall from Absecon, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Krol_Ko_(5984992552).jpg"
+   },
+   {
+    "image": "images/sr-d-krol-ko-4.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Krol_Ko5.JPG"
+   },
+   {
+    "image": "images/sr-d-krol-ko-5.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Krol_Ko7.JPG"
+   }
+  ],
   "km": 13.4,
   "near": false
  },
@@ -3835,7 +4032,16 @@
    "channel": "Derleng​ silent-ដេីរលេង",
    "shows": "Walk around the three brick towers, with captions"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-bat-chum-2.jpg",
+    "image_credit": "Mx. Granger, CC0, https://commons.wikimedia.org/wiki/File:Bat_Chum_2020_-_03.jpg"
+   },
+   {
+    "image": "images/sr-d-bat-chum-3.jpg",
+    "image_credit": "Mx. Granger, CC0, https://commons.wikimedia.org/wiki/File:Bat_Chum_2020_-_07.jpg"
+   }
+  ],
   "km": 9.7,
   "near": true
  },
@@ -3915,7 +4121,20 @@
    "channel": "Khem Piseth",
    "shows": "Walk around and inside the ruined chapel tower"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-ta-prohm-kel-2.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Ta_Prohm_Kel_(9719167956).jpg"
+   },
+   {
+    "image": "images/sr-d-ta-prohm-kel-3.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ta_Prohm_Kel5.JPG"
+   },
+   {
+    "image": "images/sr-d-ta-prohm-kel-4.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ta_Prohm_Kel1.JPG"
+   }
+  ],
   "km": 6.9,
   "near": true
  },
@@ -3954,7 +4173,16 @@
    "channel": "Time To Go Places",
    "shows": "Visitor tour: mine-detection demo and holding a rat"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-apopo-herorats-2.jpg",
+    "image_credit": "Mx. Granger, CC0, https://commons.wikimedia.org/wiki/File:Bosco_the_rat_at_APOPO.jpg"
+   },
+   {
+    "image": "images/sr-d-apopo-herorats-3.jpg",
+    "image_credit": "Ellywa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siem_Reap_-_Apopo_mine_clairing_demonstration_with_rats_3.jpg"
+   }
+  ],
   "km": 3.5,
   "near": true
  },
@@ -3993,8 +4221,1934 @@
    "channel": "Ancient Heritages",
    "shows": "Handheld walk through the three ruined brick towers"
   },
-  "photos": [],
+  "photos": [
+   {
+    "image": "images/sr-d-kutisvara-2.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kutisvara2.JPG"
+   },
+   {
+    "image": "images/sr-d-kutisvara-3.jpg",
+    "image_credit": "Arabsalam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kutisvara1.JPG"
+   }
+  ],
   "km": 10.1,
+  "near": true
+ },
+ {
+  "id": "kl-d-bookxcess-rexkl",
+  "region": "Kuala Lumpur",
+  "name": "BookXcess at REXKL (book maze in a burnt-out cinema)",
+  "area": "Chinatown (Jalan Sultan)",
+  "distance": "5 min walk from Pasar Seni MRT/LRT",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "unusual",
+   "art",
+   "grand",
+   "local"
+  ],
+  "blurb": "The Rex was a Shaw Brothers cinema that opened in 1947, burned down in 1972, was rebuilt as a 1,000-seat hall, closed after a second fire in 2002, became a backpacker hostel and burned a third time in 2007. Two architects reopened the shell in 2019 as REXKL, and the old upper auditorium is now a bookshop built as a maze: timber shelves climb the raked floor where the seats were, with stairs, bridges and reading nooks cut through walls of books up to the former projection room. Downstairs are a food hall and a digital art room.",
+  "why": "A cinema that survived three fires and came back as one of the most striking bookshops in Asia, and it is free to walk in.",
+  "touristiness": 3,
+  "time_needed": "45 min - 1.5 h",
+  "getting_there": "MRT or LRT to Pasar Seni, then 5 min on foot along Jalan Sultan. From Bukit Bintang it is 2 MRT stops (about RM 2) or a 10 min Grab (RM 7-10).",
+  "cost": "Free (REXPERIENCE digital art room RM 60 for foreign adults, optional)",
+  "best_time": "BookXcess 10:00-22:00 daily (older listings say closed Mondays; not one of your days). Go on a weekday morning or after 20:00 to have the maze almost empty. Hours on 25 Dec unconfirmed.",
+  "coords": [
+   3.14485,
+   101.69825
+  ],
+  "links": [
+   "https://thesmartlocal.my/rexkl/",
+   "https://www.cinematreasures.org/theaters/1476",
+   "https://www.atlasobscura.com/places/bookxcess-rexkl-malaysia"
+  ],
+  "video": {
+   "id": "6dZj0D2zprc",
+   "title": "REXKL hidden gem: historic cinema turned creative hub, BookXcess",
+   "channel": "Teh Han Lin",
+   "shows": "Walk through the REXKL building and the BookXcess book maze",
+   "start": 0
+  },
+  "image": "images/kl-d-bookxcess-rexkl.jpg",
+  "image_credit": "bdrc, CC BY-NC-ND 2.0, https://www.flickr.com/photos/30425209@N08/51788971777",
+  "photos": [
+   {
+    "image": "images/kl-d-bookxcess-rexkl-2.jpg",
+    "image_credit": "bdrc, CC BY-NC-ND 2.0, https://www.flickr.com/photos/30425209@N08/51790654990"
+   },
+   {
+    "image": "images/kl-d-bookxcess-rexkl-3.jpg",
+    "image_credit": "bdrc, CC BY-NC-ND 2.0, https://www.flickr.com/photos/30425209@N08/51790288714"
+   }
+  ],
+  "km": 1.0,
+  "near": true
+ },
+ {
+  "id": "kl-d-sin-sze-si-ya",
+  "region": "Kuala Lumpur",
+  "name": "Sin Sze Si Ya Temple (仙四师爷庙)",
+  "area": "Chinatown (between Jalan Tun H.S. Lee and Lebuh Pudu)",
+  "distance": "4 min walk from Pasar Seni MRT/LRT",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sacred",
+   "unusual",
+   "quiet",
+   "local"
+  ],
+  "blurb": "KL's oldest Taoist temple, founded in 1864 by Yap Ah Loy, the Hakka tin boss who ran the town, and dedicated to two real men he turned into gods. One was his old chief Seng Meng Lee, beheaded in a tin war in 1860; followers swore white blood ran from his neck. The other was Yap's own general. Yap asked them for battle advice during the Selangor Civil War, won, and built this temple, which stands at an odd angle to both streets for feng shui and is reached through a narrow gateway between shophouses. Inside are incense coils, sedan chairs, a statue of Yap himself, and worshippers circling under the altar table three times for luck.",
+  "why": "The founder of Kuala Lumpur built it for a beheaded warlord said to have bled white, and people still circle under his altar for luck.",
+  "touristiness": 2,
+  "time_needed": "30-45 min",
+  "getting_there": "MRT or LRT to Pasar Seni, then 4 min on foot. Look for the small ornate gateway at 113A Jalan Tun H.S. Lee, or the side entrance at 14A Lebuh Pudu.",
+  "cost": "Free (fortune sticks read for about RM 1, unconfirmed)",
+  "best_time": "About 07:00-17:00 daily (sources vary between 16:00 and 18:00). Go in the morning when the incense is thickest. The small Pioneers of KL museum next door keeps its own hours (unconfirmed).",
+  "coords": [
+   3.14564,
+   101.6964
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Sin_Sze_Si_Ya_Temple",
+   "https://www.timeout.com/kuala-lumpur/things-to-do/sin-sze-si-ya-temple",
+   "https://www.freemalaysiatoday.com/category/leisure/2024/01/06/a-tribute-to-the-pioneers-who-helped-build-kuala-lumpur"
+  ],
+  "video": {
+   "id": "h00EPHanKJg",
+   "title": "Sin Sze Si Ya Temple | Kuala Lumpur",
+   "channel": "Roslan Go Walking",
+   "shows": "Walk in through the gateway and around the temple halls",
+   "start": 0
+  },
+  "image": "images/kl-d-sin-sze-si-ya.jpg",
+  "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sin_Sze_Si_Ya_Temple_KL_(2022-05)_-_img_01.jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-sin-sze-si-ya-2.jpg",
+    "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sin_Sze_Si_Ya_Temple_KL_(2022-05)_-_img_03.jpg"
+   },
+   {
+    "image": "images/kl-d-sin-sze-si-ya-3.jpg",
+    "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sin_Sze_Si_Ya_Temple_KL_(2022-05)_-_img_05.jpg"
+   },
+   {
+    "image": "images/kl-d-sin-sze-si-ya-4.jpg",
+    "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sin_Sze_Si_Ya_Temple_KL_(2022-05)_-_img_02.jpg"
+   }
+  ],
+  "km": 1.2,
+  "near": true
+ },
+ {
+  "id": "kl-d-sri-mahamariamman",
+  "region": "Kuala Lumpur",
+  "name": "Sri Mahamariamman Temple at evening prayers",
+  "area": "Chinatown (Jalan Tun H.S. Lee)",
+  "distance": "5 min walk from Pasar Seni MRT/LRT",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sacred",
+   "grand",
+   "street-life",
+   "night"
+  ],
+  "blurb": "KL's oldest Hindu temple began in 1873 as the private family shrine of Thamboosamy Pillai, the Tamil businessman who later also founded the Batu Caves shrine. Its gate tower is 22.9 m high, in five tiers crowded with 228 painted gods, and it stands in the middle of Chinatown facing a Chinese temple to the war god Guan Di across the road. Kept inside is the 350 kg silver chariot with 240 bells, shipped from India in 12 pieces, that is pulled to Batu Caves every Thaipusam. Come at dusk, when drums and the nadaswaram horn play for the evening prayers and the tower is lit.",
+  "why": "A wall of 228 painted gods in the heart of Chinatown, most alive at dusk when the drums start.",
+  "touristiness": 3,
+  "time_needed": "30-45 min",
+  "getting_there": "MRT or LRT to Pasar Seni, then 5 min on foot. Leave shoes at the counter by the gate (small fee, about RM 0.20-1).",
+  "cost": "Free (small shoe-keeping fee)",
+  "best_time": "About 06:00-20:30 daily, Fri to 21:30, Sat to 21:00. Evening prayers around 18:00-19:00 (time unconfirmed). Friday 25 Dec will be the busiest and most atmospheric evening.",
+  "coords": [
+   3.14344,
+   101.69626
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Sri_Mahamariamman_Temple,_Kuala_Lumpur",
+   "https://www.timeout.com/kuala-lumpur/attractions/sri-maha-mariamman-temple",
+   "https://www.lonelyplanet.com/malaysia/kuala-lumpur/chinatown-merdeka-square-bukit-nanas/attractions/sri-mahamariamman-temple/a/poi-sig/1151983/1336394"
+  ],
+  "video": {
+   "id": "wMKD9rp1oac",
+   "title": "Sri Maha Mariamman Kuala Lumpur Hindu Temple - Immersion in KL Malaysia 4K",
+   "channel": "ALVagabond",
+   "shows": "The gate tower and a walk around the inner shrines",
+   "start": 0
+  },
+  "image": "images/kl-d-sri-mahamariamman.jpg",
+  "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:KL_-_Sri_Maha_Mariamman_Temple_-_exterior_(2022)_-_IMG_04.jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-sri-mahamariamman-2.jpg",
+    "image_credit": "Jorge Láscar from Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:A_gallery_of_Hindu_deities_and_sages_at_a_Sri_Mahamariamman_temple.jpg"
+   },
+   {
+    "image": "images/kl-d-sri-mahamariamman-3.jpg",
+    "image_credit": "Jorge Láscar from Melbourne, Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_Sri_Mahamariamman_Temple_(18983338221).jpg"
+   },
+   {
+    "image": "images/kl-d-sri-mahamariamman-4.jpg",
+    "image_credit": "Gary Houston, CC0, https://commons.wikimedia.org/wiki/File:Sri-Mahamariamman-Temple-20070218-018.jpg"
+   },
+   {
+    "image": "images/kl-d-sri-mahamariamman-5.jpg",
+    "image_credit": "Shesmax, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sri_Mahamariamman_Temple,_Kuala_Lumpur._Flanking_buildings._2019-12-07_16-52-33.jpg"
+   }
+  ],
+  "km": 1.3,
+  "near": true
+ },
+ {
+  "id": "kl-d-pudu-jail-gate",
+  "region": "Kuala Lumpur",
+  "name": "Pudu Jail gate and the LaLaport rooftop garden",
+  "area": "Pudu / Bukit Bintang City Centre",
+  "distance": "3 min walk from Hang Tuah LRT/monorail; 15 min walk from Bukit Bintang",
+  "category": "History & temples",
+  "tags": [
+   "colonial",
+   "unusual",
+   "skyline",
+   "viewpoint",
+   "night"
+  ],
+  "blurb": "One white arched gate is all that is left of Pudu Jail, built by convicts in 1891-95 on top of a Chinese cemetery. Cholera and dysentery killed 68 inmates in August 1895, three months after it opened; the Japanese held over 1,000 Allied prisoners of war here in 1942; the gangster Botak Chin was hanged here in 1981 and two Australians in 1986, the same year inmates held two medical staff hostage for six days. In 1984 a prisoner, Khong Yen Chong, painted its outer wall with 2,000 litres of paint into a 260 m jungle scene, then the longest mural in the world. Everything was flattened by 2012 for the mall behind it. See the gate in its fountain park, then go up to the free rooftop garden on level 4 of LaLaport for a close view of the 679 m Merdeka 118 tower.",
+  "why": "A century of hangings, a prisoner-of-war camp and a world-record mural, reduced to one gate standing in front of a Japanese shopping mall.",
+  "touristiness": 2,
+  "time_needed": "45 min - 1 h",
+  "getting_there": "LRT (Ampang line) or monorail to Hang Tuah; the station opens into the BBCC complex and the gate is on the Jalan Hang Tuah side. Grab from KLCC about 10 min, RM 8-12.",
+  "cost": "Free",
+  "best_time": "Gate: any time. LaLaport rooftop garden: mall hours 10:00-22:00 (unconfirmed for 25 Dec). Go about 18:30 for the gate in daylight and Merdeka 118 lit up from the roof.",
+  "coords": [
+   3.1412,
+   101.7072
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Pudu_Prison",
+   "https://www.atlasobscura.com/places/pudu-prison-gate",
+   "https://en.wikipedia.org/wiki/Bukit_Bintang_City_Centre"
+  ],
+  "video": {
+   "id": "R6okx1bxMNw",
+   "title": "Pudu Jail, Kuala Lumpur",
+   "channel": "spritlane77 chong",
+   "shows": "Old footage inside the cell blocks and yards before the jail was demolished",
+   "start": 0
+  },
+  "image": "images/kl-d-pudu-jail-gate.jpg",
+  "image_credit": "Ezry Abdul Rahman from Petaling Jaya, Selangor, Malaysia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pudu_Prison_Main_Entrance.jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-pudu-jail-gate-2.jpg",
+    "image_credit": "Yosri at ms.wikipedia, GFDL, https://commons.wikimedia.org/wiki/File:YosriPintuPenjaraPudu.jpg"
+   },
+   {
+    "image": "images/kl-d-pudu-jail-gate-3.jpg",
+    "image_credit": "Ezry Abdul Rahman from Petaling Jaya, Selangor, Malaysia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Historic_Pudu_Jail_B_(1895-2010).jpg"
+   },
+   {
+    "image": "images/kl-d-pudu-jail-gate-4.jpg",
+    "image_credit": "User:Two hundred percent., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pudu_Prison_(northeastern_wall),_Kuala_Lumpur.jpg"
+   }
+  ],
+  "km": 0.7,
+  "near": true
+ },
+ {
+  "id": "kl-d-highland-towers",
+  "region": "Kuala Lumpur",
+  "name": "Highland Towers (abandoned tower blocks, last weeks before demolition)",
+  "area": "Taman Hillview, Ulu Klang (10 km north-east of KLCC)",
+  "distance": "About 20 min by Grab from KLCC",
+  "category": "Adventure",
+  "tags": [
+   "ruin",
+   "unusual",
+   "adventure",
+   "forest",
+   "quiet"
+  ],
+  "blurb": "At 1:35 pm on 11 December 1993, after two weeks of rain, a landslide of about 100,000 cubic metres of mud pushed Block 1 of this luxury condominium off its foundations and the 12-storey tower fell over, killing 48 people. The two identical blocks beside it were emptied the next day and never lived in again. For 33 years they have stood at the foot of the jungle hill, stripped, graffitied and half swallowed by trees, with a local reputation for ghosts. A court cleared their demolition in June 2026 and the site is to become a park, so this is close to the last chance to see them.",
+  "why": "Two 12-storey towers frozen since the day their twin fell over in 1993, about to disappear for good.",
+  "touristiness": 1,
+  "time_needed": "30-45 min on site (about 1.5 h with the ride)",
+  "getting_there": "Grab from KLCC or Bukit Bintang, about 20 min and RM 18-25 each way, to Jalan Hillview, Taman Hillview. Look from the road and the edge of the housing estate. Do not go inside: the blocks are structurally unsafe and entry is not allowed.",
+  "cost": "Free",
+  "best_time": "Daylight, any day. Check the news first: demolition was planned for late 2026 and was still stalled on 30 Oct 2026; whether the blocks are still standing on 24-26 Dec is unconfirmed.",
+  "coords": [
+   3.17668,
+   101.76184
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Highland_Towers_collapse",
+   "https://www.thestar.com.my/metro/metro-news/2026/10/30/highland-towers-demolition-stalled-over-formal-application-delay",
+   "https://www.malaymail.com/news/malaysia/2026/06/14/court-ruling-clears-way-for-highland-towers-demolition-before-year-end-says-mpaj/223753"
+  ],
+  "video": {
+   "id": "EwlpR9E_ADo",
+   "title": "Highland Towers: 32 Years Later, A Landmark Frozen in Time",
+   "channel": "Chester Cheng - Real Estate",
+   "shows": "The two abandoned blocks today and the story of the 1993 collapse",
+   "start": 0
+  },
+  "image": "images/kl-d-highland-towers.jpg",
+  "image_credit": "Sonicblue4 at English Wikipedia, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Highland_Towers_2008.JPG",
+  "photos": [
+   {
+    "image": "images/kl-d-highland-towers-2.jpg",
+    "image_credit": "AyyanD, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Highland_Towers_2_%26_3,_Ulu_Klang,_Hulu_Langat.jpg"
+   }
+  ],
+  "km": 6.9,
+  "near": true
+ },
+ {
+  "id": "kl-d-christmas-eve-bukit-bintang",
+  "region": "Kuala Lumpur",
+  "name": "Christmas Eve snow-spray night on Jalan Bukit Bintang",
+  "area": "Bukit Bintang (outside Pavilion KL)",
+  "distance": "5 min walk from Bukit Bintang MRT/monorail",
+  "category": "Night",
+  "tags": [
+   "night",
+   "street-life",
+   "unusual",
+   "local",
+   "grand"
+  ],
+  "blurb": "On the night of 24 December thousands of locals and tourists pack the street outside the Pavilion mall and, as midnight comes, fight a huge war with cans of foam 'snow' until the road, the palm trees and everyone on it are white. It happens in a Muslim-majority city at 27 C and is not an official event; after the 2025 night the city council and a minister complained about the mess. Before it starts, walk through Pavilion's enormous Christmas hall (2026 theme: 'Journey of Wonders', Harry Potter sets, 18 Nov - 3 Jan) or the 80 ft tree beside the Petronas Towers, a 15 min walk away by the covered walkway.",
+  "why": "A tropical snowball fight with thousands of strangers that falls exactly on your first night in the city.",
+  "touristiness": 3,
+  "time_needed": "1.5-2.5 h",
+  "getting_there": "MRT or monorail to Bukit Bintang, then walk 5 min east to Pavilion. Roads around jam from about 21:00, so come and leave by rail (last trains about 23:30-00:00, unconfirmed) or on foot.",
+  "cost": "Free (a can of snow spray about RM 5-10 from street sellers)",
+  "best_time": "Thu 24 Dec only: crowd builds from about 21:00, peak at midnight. Mall displays 10:00-22:00 daily to 3 Jan. In 2025 the authorities said they would watch foam-spray sellers, so how much is tolerated in 2026 is unconfirmed. Protect your eyes, phone and camera.",
+  "coords": [
+   3.14915,
+   101.71295
+  ],
+  "links": [
+   "https://thesmartlocal.my/christmas-mall-decor/",
+   "https://says.com/my/news/kl-streets-strewn-rubbish-christmas-again",
+   "https://m.malaysiakini.com/news/504832"
+  ],
+  "video": {
+   "id": "lZpoV7ciOcE",
+   "title": "CRAZY Christmas Midnight Celebration at Pavilion Bukit Bintang! Snow Spray War",
+   "channel": "Fahad Nature Vlogs",
+   "shows": "The midnight foam-snow fight outside Pavilion at Christmas 2025",
+   "start": 0
+  },
+  "image": "images/kl-d-christmas-eve-bukit-bintang.jpg",
+  "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Interior_of_Pavilion_Kuala_Lumpur_Christmas_2023_(231211).jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-christmas-eve-bukit-bintang-2.jpg",
+    "image_credit": "PulauKakatua19, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pavilion_Mall_at_Nov_2018.jpg"
+   },
+   {
+    "image": "images/kl-d-christmas-eve-bukit-bintang-3.jpg",
+    "image_credit": "PulauKakatua19, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pavilion_Mall_2018_Christmas.jpg"
+   }
+  ],
+  "km": 0.7,
+  "near": true
+ },
+ {
+  "id": "kl-d-coliseum-theatre",
+  "region": "Kuala Lumpur",
+  "name": "Coliseum Theatre (a 1920 cinema still showing films)",
+  "area": "Jalan Tuanku Abdul Rahman",
+  "distance": "7 min walk from Masjid Jamek LRT; 5 min from Bandaraya LRT",
+  "category": "Neighbourhoods & life",
+  "tags": [
+   "colonial",
+   "unusual",
+   "local",
+   "night",
+   "street-life"
+  ],
+  "blurb": "Malaysia's oldest cinema has been showing films in the same building since 1920, stopping only during the Japanese occupation. It was built by Chua Cheng Bok, the tycoon behind the Cycle & Carriage car business; the planters' cafe he opened next door, a haunt of Somerset Maugham, lasted 100 years and closed in 2021, and in 2006 the government tried to shut the cinema and turn it into a heritage centre until the public objected. Today it is the city's home of Tamil and Hindi blockbusters: the old hall is now split into two screens, and you can buy a cheap ticket and watch a new release with an audience that often cheers the hero's entrance.",
+  "why": "A 106-year-old picture house that outlived a war, its own cafe and a government takeover, and still fills up for Tamil premieres.",
+  "touristiness": 1,
+  "time_needed": "20 min to look; 2.5-3 h with a film",
+  "getting_there": "LRT to Masjid Jamek or Bandaraya, then 5-7 min on foot to 96 Jalan Tuanku Abdul Rahman. Grab from KLCC about 10 min, RM 8-10.",
+  "cost": "Film ticket about RM 12-20 (unconfirmed); looking at the building is free",
+  "best_time": "Shows run from about midday to late evening; check the LFS Cinemas site for times and whether a film has English subtitles. Operating status for December 2026 is unconfirmed (last confirmed running in 2025). An evening show on Fri 25 or Sat 26 Dec will have the liveliest crowd.",
+  "coords": [
+   3.15344,
+   101.69646
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Coliseum_Theatre_(Kuala_Lumpur)",
+   "https://www.cinematreasures.org/theaters/1758",
+   "https://www.thestar.com.my/news/nation/2021/06/07/coliseum-cafe-closes-its-doors-for-good"
+  ],
+  "video": {
+   "id": "JLVxVPkY9Uc",
+   "title": "The Malaysia Story: The Coliseum Theater - Championing the Independent Heritage Cinema",
+   "channel": "Social House",
+   "shows": "The building, the auditorium and its history as a working cinema",
+   "start": 0
+  },
+  "image": "images/kl-d-coliseum-theatre.jpg",
+  "image_credit": "User:Two hundred percent, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Coliseum_Cinema,_Kuala_Lumpur_(February_2007).jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-coliseum-theatre-2.jpg",
+    "image_credit": "Dennis Sylvester Hurd from Minuwangoda, WP, Sri Lanka, Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lotus_Five_Star_(49625347786).jpg"
+   }
+  ],
+  "km": 1.3,
+  "near": true
+ },
+ {
+  "id": "bkk-d-wang-derm-palace",
+  "region": "Bangkok",
+  "name": "Wang Derm, King Taksin's palace (Phra Racha Wang Derm)",
+  "area": "Thonburi riverside, next to Wat Arun",
+  "distance": "5 min walk from the Wat Arun ferry pier; 10–12 min walk from MRT Itsaraphap",
+  "category": "History & temples",
+  "tags": [
+   "palace",
+   "river",
+   "unusual",
+   "quiet",
+   "grand"
+  ],
+  "blurb": "The palace of the king who rebuilt Siam, locked inside the Royal Thai Navy headquarters and normally closed to walk-in visitors. After the Burmese burned Ayutthaya in 1767, the general Taksin drove them out within months, crowned himself and built this palace beside an old riverside fort; fifteen years later he was deposed and executed (by tradition, beaten to death in a velvet sack so no royal blood touched the ground), and his successor moved the capital across the river to found Bangkok. You walk through his throne hall, two Chinese-style residences, King Pinklao's 19th-century Western-style house and the whitewashed Wichai Prasit Fort on the river.",
+  "why": "It is open to walk-ins for only eight days a year, and the last two fall on your first two days in Bangkok; almost no foreign visitor ever gets inside.",
+  "touristiness": 2,
+  "time_needed": "1–1.5 h",
+  "getting_there": "Cross-river ferry from Tha Tien to the Wat Arun pier (about 5 THB), then walk 5 min to the side gate beside Wat Arun; or MRT Itsaraphap and walk 10–12 min to the Navy headquarters main gate. Bring your passport and dress as for a temple (it is a working military base; ID and dress rules unconfirmed).",
+  "cost": "Free during the open week; no entry pass needed",
+  "best_time": "Open to the public only 21–28 Dec 2026, 09:00–15:30 (reported by Khaosod English on 12 Nov 2026; no official Navy notice found). For you that means Sun 27 Dec if you land early enough, or Mon 28 Dec, the last day. Go at 09:00, then continue to Wat Arun next door. Photography is reported to be restricted inside some buildings.",
+  "coords": [
+   13.74254,
+   100.48966
+  ],
+  "links": [
+   "https://www.khaosodenglish.com/tourism/2026/11/12/king-taksins-royal-palace-to-open-for-free-visits-in-december/",
+   "https://en.wikipedia.org/wiki/Thonburi_Palace",
+   "https://thailand.un.org/en/254205-thailand%E2%80%99s-forgotten-palace"
+  ],
+  "video": {
+   "id": "zgN3K_VkcWg",
+   "title": "เปิดเที่ยวชมฟรี พระราชวังเดิม | พระราชวังกรุงธนบุรี วันที่14-28 ธ.ค.67",
+   "channel": "วีเอ็นพี มีเรื่องเล่า",
+   "shows": "A full walk through the palace buildings and fort during the December 2024 open days (narration in Thai).",
+   "start": 0
+  },
+  "image": "images/bkk-d-wang-derm-palace.jpg",
+  "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(3).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-wang-derm-palace-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(25).jpg"
+   },
+   {
+    "image": "images/bkk-d-wang-derm-palace-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(10).jpg"
+   },
+   {
+    "image": "images/bkk-d-wang-derm-palace-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(8).jpg"
+   }
+  ],
+  "km": 3.3,
+  "near": true
+ },
+ {
+  "id": "bkk-d-wat-pariwat",
+  "region": "Bangkok",
+  "name": "Wat Pariwat, the 'David Beckham temple' (Wat Pariwat Ratchasongkhram)",
+  "area": "Rama III Road, Yan Nawa",
+  "distance": "15–20 min by taxi or BRT bus from Sathorn / BTS Chong Nonsi",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "unusual",
+   "art",
+   "modern-architecture",
+   "local"
+  ],
+  "blurb": "In 1998 a monk who loved Manchester United got the abbot's permission to put a gold statue of David Beckham at the foot of the main Buddha's altar, in the spot where a garuda normally holds it up. The temple then went much further: its newer hall is covered from ground to spire in hand-made coloured ceramic, and among the angels and mythical beasts you can find Captain America, Wolverine, Superman, Batman, Pikachu, Popeye and Pinocchio. The detail is so dense that it works as a treasure hunt, and the building glitters in the sun.",
+  "why": "A working temple, jaw-dropping in its ceramic detail, that hides a footballer and a cast of superheroes in its walls; almost nobody goes.",
+  "touristiness": 2,
+  "time_needed": "45 min–1 h",
+  "getting_there": "Taxi or Grab from Sathorn/Silom, 15–20 min, about 80–150 THB. Or the BRT bus from Sathorn station (next to BTS Chong Nonsi) to the Wat Pariwat stop, about 15 min, about 15 THB (fare unconfirmed); the temple is beside the stop, in Rama III Soi 30.",
+  "cost": "Free (donations welcome)",
+  "best_time": "Daily, about 08:00–18:00 (one source says 09:00–17:00; unconfirmed). Morning or late afternoon sun lights the ceramics best. Open on all your dates. Strict temple dress code.",
+  "coords": [
+   13.67352,
+   100.53313
+  ],
+  "links": [
+   "https://theculturetrip.com/asia/thailand/articles/a-guide-to-bangkoks-david-beckham-temple",
+   "https://gulfnews.com/photos/entertainment/superheroes-and-mythical-creatures-adorn-bangkoks-david-beckham-temple-1.1594810855669",
+   "https://touristbangkok.com/wat-pariwat/"
+  ],
+  "video": {
+   "id": "zIAEcgC6JsA",
+   "title": "Bangkok's Strangest Temple | Superheroes Meet Buddhism at Wat Pariwat",
+   "channel": "Travel With Roy",
+   "shows": "A walk around the ceramic hall, picking out the pop-culture figures and the Beckham statue.",
+   "start": 0
+  },
+  "image": "images/bkk-d-wat-pariwat.jpg",
+  "image_credit": "Don Ramey Logan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Wat_Pariwat_Bangkok_Thailand_by_Don_Ramey_Logan.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-pariwat-2.jpg",
+    "image_credit": "Dharmadana, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1_01.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-pariwat-3.jpg",
+    "image_credit": "Don Ramey Logan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Pariwat_inner_temple_Bangkok_Thailand_by_Don_Ramey_Logan.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-pariwat-4.jpg",
+    "image_credit": "Dharmadana, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1_05.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-pariwat-5.jpg",
+    "image_credit": "Don Ramey Logan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Pariwat_Aerial_Bangkok_Thailand_by_Don_Ramey_Logan.jpg"
+   }
+  ],
+  "km": 8.1,
+  "near": true
+ },
+ {
+  "id": "bkk-d-mae-nak-shrine",
+  "region": "Bangkok",
+  "name": "Mae Nak shrine at Wat Mahabut (the ghost wife of Phra Khanong)",
+  "area": "On Nut, on the Phra Khanong canal",
+  "distance": "15 min walk from BTS On Nut (2 stops past Ekkamai)",
+  "category": "Neighbourhoods & life",
+  "tags": [
+   "sacred",
+   "unusual",
+   "local",
+   "river"
+  ],
+  "blurb": "The shrine of Thailand's most famous ghost. In the story, set on this canal in the mid-1800s, Nak died in childbirth while her husband Mak was away at war; he came home and lived with her and the baby without knowing they were dead, until he saw her arm stretch down through the floorboards to pick up a dropped lime. Her gold-leaf-covered statue now sits under an old tree surrounded by racks of donated dresses, toys for the baby, portraits and a television left on to keep her company. People come to ask for lottery numbers, easy births and, because she hated the army that took Mak away, a lucky draw in the military draft.",
+  "why": "A crazy backstory that every Thai knows (filmed more than twenty times; the 2013 comedy version 'Pee Mak' is one of the biggest Thai films ever), and a living, slightly eerie shrine with almost no foreign visitors.",
+  "touristiness": 2,
+  "time_needed": "30–45 min",
+  "getting_there": "BTS to On Nut (about 5 min from Ekkamai, 15 min from Siam), exit 1, then a 15-min walk or a 20 THB motorbike taxi down On Nut Soi 7 to the temple at the end of the lane. The shrine is at the back, beside the canal.",
+  "cost": "Free",
+  "best_time": "Temple listed as daily 07:30–17:30; another source says the shrine itself never closes (unconfirmed). Late afternoon is the most atmospheric. Open on all your dates.",
+  "coords": [
+   13.71487,
+   100.60706
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Mae_Nak_Phra_Khanong",
+   "https://www.atlasobscura.com/places/wat-mahabut",
+   "https://www.timeout.com/bangkok/things-to-do/wat-mahabut-mae-nak-phra-khanong"
+  ],
+  "video": {
+   "id": "jmyQINo_0aA",
+   "title": "【4K】Wat Mahabut 🇹🇭 | Home of the Legendary Mae Nak Ghost | Bangkok 4K Walking Tour",
+   "channel": "Go with Joe",
+   "shows": "A 2026 walking tour of the temple grounds and the Mae Nak shrine with its dresses and offerings.",
+   "start": 0
+  },
+  "image": "images/bkk-d-mae-nak-shrine.jpg",
+  "image_credit": "Xufanc, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:MNPKofferings85.JPG",
+  "photos": [
+   {
+    "image": "images/bkk-d-mae-nak-shrine-2.jpg",
+    "image_credit": "Ananda, Public domain, https://commons.wikimedia.org/wiki/File:Shrinetomaenak.jpg"
+   },
+   {
+    "image": "images/bkk-d-mae-nak-shrine-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%9A%E0%B8%B8%E0%B8%A8%E0%B8%A2%E0%B9%8C_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(6).jpg"
+   }
+  ],
+  "km": 10.0,
+  "near": true
+ },
+ {
+  "id": "bkk-d-sathorn-unique",
+  "region": "Bangkok",
+  "name": "Sathorn Unique, the 'Ghost Tower' (seen from outside)",
+  "area": "Saphan Taksin, riverside",
+  "distance": "2 min walk from BTS Saphan Taksin",
+  "category": "Architecture",
+  "tags": [
+   "unusual",
+   "skyline",
+   "modern-architecture",
+   "river",
+   "sunset"
+  ],
+  "blurb": "A 49-storey, 185-metre luxury condominium tower with Roman columns and balconies that has stood empty and unfinished since 1997. Its architect and developer, Rangsan Torsuwan, was arrested in 1993 on a charge of plotting to murder the president of the Supreme Court (convicted in 2008, acquitted in 2010); the money dried up, and the 1997 Asian financial crisis stopped work with the building about 80–90% complete. It has been a rotting shell on some of the city's best riverside land ever since: a man was found hanged on the 43rd floor in 2014, a horror film was shot inside, and in 2025 it came through the earthquake that brought down a brand-new tower elsewhere in the city. Its finished twin by the same architect, the gold-domed State Tower, stands a short walk up the same road.",
+  "why": "The strangest story on the Bangkok skyline, and you will walk right past it on the way to the river boats.",
+  "touristiness": 2,
+  "time_needed": "15–30 min",
+  "getting_there": "BTS Silom line to Saphan Taksin. The best views are from the station platform and exit ramps, from the grounds of Wat Yannawa next door, from Charoen Krung Soi 51–53 at its foot, and from the river at Sathorn pier. Do not go in: the building is closed, guarded, unsafe, and the owner has pressed trespass charges against people who climbed it.",
+  "cost": "Free",
+  "best_time": "Any time; most striking in late-afternoon light or at dusk, when every tower around it lights up and this one stays black. Viewable on all your dates.",
+  "coords": [
+   13.71732,
+   100.51522
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Sathorn_Unique_Tower",
+   "https://www.atlasobscura.com/places/bangkoks-ghost-tower-the-sathorn-unqiue",
+   "https://thethaiger.com/news/bangkok/bangkoks-ghost-tower-survives-7-7-magnitude-earthquake"
+  ],
+  "video": {
+   "id": "E7qOxFoeudg",
+   "title": "The Bangkok Ghost Tower TRUE Story...",
+   "channel": "keis one",
+   "shows": "The tower's history told over footage of the building inside and out.",
+   "start": 0
+  },
+  "image": "images/bkk-d-sathorn-unique.jpg",
+  "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sathorn_Unique_Tower_(II).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-sathorn-unique-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B8%B2_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%A3_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(28).jpg"
+   },
+   {
+    "image": "images/bkk-d-sathorn-unique-3.jpg",
+    "image_credit": "Alexander Blecher, blecher.info, all 452 pictures, overview, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Inside_of_Sathorn_Unique_Tower,_Bangkok,_Thailand_(1).JPG"
+   },
+   {
+    "image": "images/bkk-d-sathorn-unique-4.jpg",
+    "image_credit": "Alexander Blecher, blecher.info, all 452 pictures, overview, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:On_top_of_Sathorn_Unique_Tower,_Bangkok,_Thailand_(1).JPG"
+   },
+   {
+    "image": "images/bkk-d-sathorn-unique-5.jpg",
+    "image_credit": "Alexander Blecher, blecher.info, all 452 pictures, overview, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:View_from_the_Sathorn_Unique_Tower,_Bangkok,_Thailand_(23).JPG"
+   }
+  ],
+  "km": 3.2,
+  "near": true
+ },
+ {
+  "id": "bkk-d-wat-traimit-golden-buddha",
+  "region": "Bangkok",
+  "name": "The Golden Buddha at Wat Traimit",
+  "area": "Chinatown, by Hua Lamphong",
+  "distance": "5 min walk from MRT Hua Lamphong",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "grand",
+   "sacred",
+   "museum",
+   "unusual"
+  ],
+  "blurb": "A three-metre seated Buddha made of about 5.5 tonnes of gold, which nobody knew was gold for roughly two centuries. It had been covered in plaster and coloured glass to hide it from thieves, was moved to Bangkok as an ordinary statue, and sat for twenty years under a tin roof at this minor temple because there was no hall big enough for it. In May 1955, while it was being hoisted into a new building, the ropes gave way; the plaster chipped and gold showed through. Today it sits at the top of a white marble hall, with a museum below that shows pieces of the plaster shell and tells the story.",
+  "why": "Probably the best lost-and-found story in Asia, and you stand a few metres from several hundred million dollars of gold.",
+  "touristiness": 4,
+  "time_needed": "45 min–1 h",
+  "getting_there": "MRT Blue Line to Hua Lamphong, exit 1, then 5 min on foot; it is at the eastern gate of Chinatown, so it joins easily onto a walk down Yaowarat Road.",
+  "cost": "About 100 THB for the Golden Buddha hall (some sources say 40 THB) plus about 100 THB for the museum floors; unconfirmed",
+  "best_time": "Daily about 08:00–17:00; the museum floors are closed on Mondays (so on Mon 28 Dec you see the Buddha but not the museum). Go at 08:00, before the tour buses. It is the best known place on this list.",
+  "coords": [
+   13.738,
+   100.51365
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Golden_Buddha_(statue)",
+   "https://www.atlasobscura.com/places/the-golden-buddha-of-wat-traimit-thailand",
+   "https://www.thaiholidayguide.com/attraction/wat-traimit-withayaram/"
+  ],
+  "video": {
+   "id": "pOAqtjJz9Yc",
+   "title": "Wat Traimit (Golden Buddha) Walking Tour | 4K Bangkok Walk",
+   "channel": "HP Walking Tours",
+   "shows": "A 2026 walk through the temple, up the marble hall and around the Golden Buddha.",
+   "start": 0
+  },
+  "image": "images/bkk-d-wat-traimit-golden-buddha.jpg",
+  "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%95%E0%B8%A3%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(5).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-traimit-golden-buddha-2.jpg",
+    "image_credit": "McKay Savage from London, UK, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Golden_Buddha_at_Wat_Traimit_(6491905489).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-traimit-golden-buddha-3.jpg",
+    "image_credit": "Preecha.MJ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:0005387_-_Wat_Traimitr_Withayaram_002.jpg"
+   }
+  ],
+  "km": 1.1,
+  "near": true
+ },
+ {
+  "id": "bkk-d-wat-chakrawat-crocodiles",
+  "region": "Bangkok",
+  "name": "Wat Chakrawat, the crocodile temple (Wat Sam Pluem)",
+  "area": "Chinatown, between Sampheng and the river",
+  "distance": "8–10 min walk from MRT Sam Yot or MRT Wat Mangkon",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "unusual",
+   "local",
+   "quiet",
+   "sacred"
+  ],
+  "blurb": "A large royal temple hidden in the wholesale lanes of Chinatown that keeps live crocodiles in a pond beside the monks' quarters. The tale told here is that a one-eyed crocodile called Ai Bod terrorised people along the river until it was caught, or took refuge under a monk's hut, and the monks kept it rather than kill it (accounts differ on when); its stuffed body is in a glass case above the pond where its successors lie today. A few steps away are a black-painted tower with gold patterns, a man-made rock grotto with a painted 'shadow of the Buddha', and the shrine of the general who rebuilt the temple.",
+  "why": "Crocodiles living in a monastery in the middle of Chinatown: a five-minute detour that hardly any visitor knows about.",
+  "touristiness": 1,
+  "time_needed": "30 min",
+  "getting_there": "MRT Blue Line to Sam Yot or Wat Mangkon, then walk 8–10 min to Chakkrawat Road; the entrance is a lane between shophouses, and the crocodile pond is towards the back of the compound. Easy to add to a Chinatown or Sampheng walk.",
+  "cost": "Free",
+  "best_time": "Daylight hours, about 08:00–18:00 (unconfirmed; one listing says the grounds never close). Open on all your dates.",
+  "coords": [
+   13.74157,
+   100.50361
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Chakkrawat",
+   "https://www.phuket101.net/bangkok/wat-chakrawat-the-crocodile-temple/",
+   "https://thailandmagazine.com/bangkok/temples/crocodile-temple/"
+  ],
+  "video": {
+   "id": "83Mzfs1UisU",
+   "title": "Bangkok's Crocodile Temple - Wat Chakrawat - Bangkok, Thailand Travel",
+   "channel": "Travsight",
+   "shows": "A short visit to the temple: the crocodile pond, the stuffed crocodile and the black tower.",
+   "start": 0
+  },
+  "image": "images/bkk-d-wat-chakrawat-crocodiles.jpg",
+  "image_credit": "Globe-trotter, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Crocodile_in_a_pond_in_Wat_Chakrawat,_Samphanthawong_District,_Bangkok,_Thailand.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-chakrawat-crocodiles-2.jpg",
+    "image_credit": "CKasa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA992.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-chakrawat-crocodiles-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(9).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-chakrawat-crocodiles-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(13).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-chakrawat-crocodiles-5.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(1).jpg"
+   }
+  ],
+  "km": 1.8,
+  "near": true
+ },
+ {
+  "id": "bkk-d-wat-prayun",
+  "region": "Bangkok",
+  "name": "Wat Prayun: the hollow white chedi and turtle mountain (Wat Prayurawongsawat)",
+  "area": "Thonburi, at the foot of Memorial Bridge",
+  "distance": "3 min walk from the Thonburi end of the Chao Phraya Sky Park; 15–20 min walk from MRT Sanam Chai",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "unusual",
+   "garden",
+   "museum",
+   "quiet",
+   "river"
+  ],
+  "blurb": "A temple built in 1828 by the most powerful nobleman of his day on his coffee garden, with three odd things to see. The 60-metre white chedi is hollow: you duck through a low door and stand inside it, around a huge central pillar and old timber frame. Beside it is 'turtle mountain', a miniature rock mountain in a pond, said to be modelled on a lump of melted candle wax the king noticed, covered in doll-sized shrines and surrounded by hundreds of turtles. And a memorial of three upturned cannons recalls the opening party in 1836, when a cannon used to launch fireworks blew up and killed seven people; the American missionary Dr Dan Beach Bradley amputated a wounded monk's arm, which is counted as the first Western surgery in Siam.",
+  "why": "Strange stories at every turn, a chedi you can walk inside, and it is a three-minute walk from the Sky Park you rated 9.",
+  "touristiness": 2,
+  "time_needed": "1 h",
+  "getting_there": "Walk across the Chao Phraya Sky Park or Memorial Bridge to the Thonburi side; the white chedi is straight ahead. Or taxi from the Old Town, 10 min, about 70 THB.",
+  "cost": "Free (donation box for the chedi and museum; turtle food about 20 THB)",
+  "best_time": "Daily; sources give 08:00–17:00 up to 07:00–20:00 (unconfirmed), so go between 08:00 and 17:00 to be sure the chedi interior is open. Pair it with the Sky Park at sunset. Open on all your dates.",
+  "coords": [
+   13.73679,
+   100.49542
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Prayurawongsawat",
+   "https://www.tour-bangkok-legacies.com/wat-prayurawongsawas.html",
+   "https://www.thaiholidayguide.com/attraction/wat-prayurawongsawat-worawihan/"
+  ],
+  "video": {
+   "id": "c2rE2wtS5Oo",
+   "title": "The Best Bangkok Temple You Won't Visit - Wat Prayoon & Khao Mo | Bangkok, Thailand Travel",
+   "channel": "Travsight",
+   "shows": "Turtle mountain, the cannon memorial and the climb inside the white chedi.",
+   "start": 0
+  },
+  "image": "images/bkk-d-wat-prayun.jpg",
+  "image_credit": "Nawit science, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:023-Wat_Prayurawongsawas.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-prayun-2.jpg",
+    "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Chedi_Wat_Prayur_(III).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-prayun-3.jpg",
+    "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Khao_Mo_at_Wat_Prayurawongsawat_20240922_(II).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-prayun-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%A3%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(11).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-prayun-5.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2019)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%A3%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(7).jpg"
+   }
+  ],
+  "km": 2.8,
+  "near": true
+ },
+ {
+  "id": "bkk-d-wat-kalayanamit",
+  "region": "Bangkok",
+  "name": "Wat Kalayanamit and its 15-metre indoor Buddha",
+  "area": "Thonburi riverside, opposite the flower market",
+  "distance": "3 min cross-river ferry from Atsadang (Ratchini) pier, near MRT Sanam Chai",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "grand",
+   "sacred",
+   "river",
+   "local"
+  ],
+  "blurb": "From the river it is just a very tall hall. Inside, a gilded seated Buddha more than 15 metres high and nearly 12 metres across the knees fills the building almost to the roof, so that you look up at it from between red pillars through incense smoke. King Rama III had it built in 1837 because he wanted Bangkok to have a riverside giant like the one in the lost capital of Ayutthaya; Chinese-Thai worshippers call it Sam Po Kong and come in crowds to shake fortune sticks. Outside hangs the largest bronze bell in Thailand.",
+  "why": "The biggest seated Buddha in central Bangkok, in a working temple with almost no foreign visitors, reached by a 5-baht ferry.",
+  "touristiness": 2,
+  "time_needed": "30–45 min",
+  "getting_there": "MRT Sanam Chai, walk 3–5 min to Atsadang (Ratchini) pier, then the cross-river ferry straight to the temple's own pier (about 5 THB). Or walk 10 min along the riverside path from Wat Prayun.",
+  "cost": "Free",
+  "best_time": "Daily about 07:00–17:00 (unconfirmed). Early morning is coolest and quietest. Open on all your dates; busier with worshippers on 31 Dec.",
+  "coords": [
+   13.74009,
+   100.49124
+  ],
+  "links": [
+   "https://www.thaiholidayguide.com/attraction/wat-kalayanamit-woramahawiharn/",
+   "https://renown-travel.com/temples/wat-kalayanamit.html",
+   "https://www.timeout.com/bangkok/attractions/wat-kalayanamitr"
+  ],
+  "video": {
+   "id": "Xm9yavQUqiA",
+   "title": "Wat Kalayanamit - has one of Thailand's biggest Buddha images",
+   "channel": "GoingToBangkok",
+   "shows": "A short 2026 clip of the hall and the giant Buddha inside.",
+   "start": 0
+  },
+  "image": "images/bkk-d-wat-kalayanamit.jpg",
+  "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B8%B2%E0%B8%93%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3,Wat_Kanlayanamit_Woramahawiharn_(2).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-kalayanamit-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B8%B2%E0%B8%93%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(6).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-kalayanamit-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B8%B2%E0%B8%93%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(3).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-kalayanamit-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B8%B2%E0%B8%93%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(1).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-kalayanamit-5.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B8%B2%E0%B8%93%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(20).jpg"
+   }
+  ],
+  "km": 3.2,
+  "near": true
+ },
+ {
+  "id": "bkk-d-wat-intharawihan",
+  "region": "Bangkok",
+  "name": "Wat Intharawihan and the 32-metre standing Buddha (Luang Pho To)",
+  "area": "Bang Khun Phrom, north of Khao San",
+  "distance": "10 min by taxi from the Old Town; 10 min walk from Thewet pier",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "grand",
+   "sacred",
+   "local",
+   "night"
+  ],
+  "blurb": "A standing Buddha as tall as a ten-storey building, wedged into a back lane and covered in gold mosaic. It was begun in 1867 by Somdet To, the most revered monk in Thai history (the same monk who, in legend, tamed the ghost Mae Nak); he died at its feet a few years later with the statue only half built, and it was not finished until 1927, sixty years after it was started. Worshippers lay garlands and food offerings on its giant toes, and the topknot holds a relic of the Buddha sent from Sri Lanka.",
+  "why": "The scale is a shock when it appears above the rooftops, the sixty-year story is a good one, and it is ten minutes from Khao San with a fraction of the visitors.",
+  "touristiness": 2,
+  "time_needed": "30–45 min",
+  "getting_there": "Taxi or tuk-tuk from Khao San or the Old Town, 10 min, about 60–80 THB (agree a price and refuse any 'special stop'); or Chao Phraya Express boat to Thewet pier and walk 10 min. The entrance is on Wisut Kasat Road.",
+  "cost": "Free (some sources report a 40 THB fee for foreigners; unconfirmed)",
+  "best_time": "Most sources say daily 08:30–20:00, others 06:00–18:00 (unconfirmed). Late afternoon into dusk is best, when the statue is lit. Open on all your dates.",
+  "coords": [
+   13.76681,
+   100.50298
+  ],
+  "links": [
+   "https://renown-travel.com/temples/wat-intharawihan.html",
+   "https://www.atlasobscura.com/places/the-standing-buddha",
+   "https://www.thaiholidayguide.com/attraction/wat-indharawihan/"
+  ],
+  "video": {
+   "id": "lbT9G1AaFKc",
+   "title": "🙏 Wat Intharawihan Walking Tour | Home of the Giant Standing Buddha in Bangkok 🇹🇭 Part 1",
+   "channel": "Charlie Walking Tours",
+   "shows": "A 2025 walking tour of the temple and around the base of the standing Buddha.",
+   "start": 0
+  },
+  "image": "images/bkk-d-wat-intharawihan.jpg",
+  "image_credit": "Aimaimyi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Intharawihan_02.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-intharawihan-2.jpg",
+    "image_credit": "Vmenkov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:E8713-Wat-Indrawihan-Praying-at-Buddhas-feet.jpg"
+   }
+  ],
+  "km": 3.0,
+  "near": true
+ },
+ {
+  "id": "bkk-d-sanam-chai-mrt",
+  "region": "Bangkok",
+  "name": "Sanam Chai MRT, the throne-hall metro station (and its three neighbours)",
+  "area": "Old Town (Rattanakosin), beside Wat Pho",
+  "distance": "On the MRT Blue Line; 5 min walk from Wat Pho",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "unusual",
+   "grand",
+   "museum"
+  ],
+  "blurb": "A metro station deep under the royal quarter, designed by a National Artist to look like a palace audience hall: rows of red-and-gold columns, a stencilled ceiling and chandeliers above the ticket gates. When engineers dug it they hit the brick foundations of old princes' palaces, and a small free display in the station shows what they found. From here the line runs under the Chao Phraya, and the next stations each have their own design: golden swans at Itsaraphap, old shophouse fronts at Sam Yot, and dragons in red and gold at Wat Mangkon.",
+  "why": "A jaw-drop for the price of a metro ticket, and you will need this line anyway for Wat Pho, Chinatown and Wat Arun.",
+  "touristiness": 3,
+  "time_needed": "20–40 min, including a ride through the other stations",
+  "getting_there": "MRT Blue Line to Sanam Chai; the grand hall is the concourse level between the platforms and exit 1 (Museum Siam). To see all four, ride Itsaraphap – Sanam Chai – Sam Yot – Wat Mangkon and step out at each (trains every few minutes).",
+  "cost": "Metro fare only, 17–45 THB per ride",
+  "best_time": "Trains run about 06:00–24:00 daily, including public holidays. Avoid 07:30–09:00 and 17:00–19:00 for emptier photos.",
+  "coords": [
+   13.74433,
+   100.49462
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Sanam_Chai_MRT_station",
+   "https://www.khaosodenglish.com/life/arts/2026/08/28/beneath-bangkoks-subway-the-ancient-palace-foundations-found-at-sanam-chai/",
+   "https://nationthailand.com/life/travel/40046898"
+  ],
+  "video": {
+   "id": "59A35uRGkUQ",
+   "title": "The Most Beautiful MRT Station Sanam Chai MRT Blue Line Bangkok Thailand",
+   "channel": "Explore Thailand",
+   "shows": "A one-minute 2026 look at the columned concourse and ceiling.",
+   "start": 0
+  },
+  "image": "images/bkk-d-sanam-chai-mrt.jpg",
+  "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Bangkok_-_Sanam_Chai_Station_%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B5%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%8A%E0%B8%B1%E0%B8%A2_(2021)_03.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-sanam-chai-mrt-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:MRT_Blue_Line_Sanamchai_Station_(12).jpg"
+   },
+   {
+    "image": "images/bkk-d-sanam-chai-mrt-3.jpg",
+    "image_credit": "MNXANL, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:202403_Exit_1_of_Sanam_Chai_Station_in_Front_of_Museum_Siam.jpg"
+   }
+  ],
+  "km": 2.7,
+  "near": true
+ },
+ {
+  "id": "bkk-d-kukrit-house",
+  "region": "Bangkok",
+  "name": "M.R. Kukrit's Heritage Home",
+  "area": "Sathorn",
+  "distance": "10–12 min walk from BTS Chong Nonsi",
+  "category": "Museums & art",
+  "tags": [
+   "garden",
+   "quiet",
+   "museum",
+   "unusual",
+   "local"
+  ],
+  "blurb": "The home of a man with one of the oddest careers in politics. Kukrit Pramoj, a great-grandson of King Rama II, newspaper founder and novelist, was hired as cultural adviser on the 1963 Hollywood film 'The Ugly American' and ended up playing the prime minister of a fictional Southeast Asian country opposite Marlon Brando; twelve years later he became the real Prime Minister of Thailand. His house is five antique teak stilt houses that he bought in the central plains, took apart and rebuilt here around a formal garden and lotus pond, still furnished with his books, dance masks and antiques, in the shadow of Sathorn's office towers.",
+  "why": "A crazy true story, and a calm, unguided wander through old teak houses that the tour groups going to Jim Thompson's never see.",
+  "touristiness": 1,
+  "time_needed": "45 min–1 h",
+  "getting_there": "BTS Silom line to Chong Nonsi, exit 2, then walk 10–12 min south down Narathiwat Road and left into Soi Phra Phinit (Narathiwat Soi 7); or a 5-min taxi from Silom or Sathorn.",
+  "cost": "50 THB",
+  "best_time": "Time Out lists daily 10:00–16:00, but another listing says weekends and public holidays only (unconfirmed; call 02 286 8185 to check). Safest days for you: Sun 27 Dec or the public holiday Thu 31 Dec.",
+  "coords": [
+   13.71978,
+   100.53362
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/M.R._Kukrit%27s_House",
+   "https://en.wikipedia.org/wiki/Kukrit_Pramoj",
+   "https://www.timeout.com/bangkok/museums/kukrits-heritage-home"
+  ],
+  "video": {
+   "id": "ch6m_fA_JNc",
+   "title": "บ้านนายกคนที่ 13 ม.ร.ว คึกฤทธิ์ ปราโมช",
+   "channel": "Zoom Tour",
+   "shows": "A 2025 room-by-room tour of the teak houses and garden (narration in Thai).",
+   "start": 0
+  },
+  "image": "images/bkk-d-kukrit-house.jpg",
+  "image_credit": "Ninara from Helsinki, Finland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:4Y1A0747_(32298143273).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-kukrit-house-2.jpg",
+    "image_credit": "Ninara from Helsinki, Finland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:4Y1A0733_(32731212910).jpg"
+   },
+   {
+    "image": "images/bkk-d-kukrit-house-3.jpg",
+    "image_credit": "Ninara from Helsinki, Finland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:4Y1A0746_(32731228860).jpg"
+   },
+   {
+    "image": "images/bkk-d-kukrit-house-4.jpg",
+    "image_credit": "Ninara from Helsinki, Finland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:4Y1A0736_Bangkok_(32957355972).jpg"
+   },
+   {
+    "image": "images/bkk-d-kukrit-house-5.jpg",
+    "image_credit": "Ninara from Helsinki, Finland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:4Y1A0741_(32986883721).jpg"
+   }
+  ],
+  "km": 3.2,
+  "near": true
+ },
+ {
+  "id": "bkk-d-dusit-central-park-roof",
+  "region": "Bangkok",
+  "name": "Dusit Central Park Roof Park (Suan Dusit Arun)",
+  "area": "Silom, facing Lumphini Park",
+  "distance": "Connected to MRT Si Lom and BTS Sala Daeng",
+  "category": "Nature & views",
+  "tags": [
+   "viewpoint",
+   "skyline",
+   "garden",
+   "modern-architecture",
+   "sunset",
+   "night"
+  ],
+  "blurb": "A free public park of about 11,000 square metres stepped up the roof of a new shopping centre, from the 4th to the 7th floor, opened in September 2025 on the site of the old Dusit Thani hotel. Lawns, trees and walkways climb to lookouts that face straight over Lumphini Park, so the park's treetops and lake run into a wall of towers behind. After dark the whole skyline lights up around you, and in December the park has had Christmas lights.",
+  "why": "A new, free, open-air skyline view in the middle of the city: the same kind of place as the Chao Phraya Sky Park you rated 9, with no bar and no ticket.",
+  "touristiness": 3,
+  "time_needed": "45 min–1 h",
+  "getting_there": "MRT Si Lom or BTS Sala Daeng, both linked to the Central Park mall; take the escalators to the 6th floor and walk out onto the park. Outside mall hours there are separate lifts to the park.",
+  "cost": "Free (a few terraces are reserved for hotel guests and residents)",
+  "best_time": "Daily 06:00–22:00 as announced at opening (hours on 31 Dec unconfirmed). Arrive 45 minutes before sunset (about 17:55 in late December) and stay for the lights.",
+  "coords": [
+   13.72832,
+   100.53781
+  ],
+  "links": [
+   "https://www.khaosodenglish.com/sustain/2025/08/20/thailands-largest-urban-roof-park-opens-at-dusit-central-park/",
+   "https://thethaiger.com/guides/best-of/lifestyle/dusit-central-park-bangkok-rooftop-garden-silom",
+   "https://www.timeout.com/asia/things-to-do/central-park-bangkok-how-to-experience-thailands-largest-rooftop-lifestyle-park-from-day-to-night"
+  ],
+  "video": {
+   "id": "BRNdFr-nsds",
+   "title": "4K HDR | The Most Beautiful Rooftop Park in Bangkok | Dusit Central Park | Thailand 2025",
+   "channel": "VISUAL THAILAND",
+   "shows": "A walk up through every level of the roof park, with the views over Lumphini Park and the skyline.",
+   "start": 0
+  },
+  "image": "images/bkk-d-dusit-central-park-roof.jpg",
+  "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Dusit_Arun_at_Dusit_Central_Park_(07-09-2025)_-_img_20.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-dusit-central-park-roof-2.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Dusit_Arun_at_Dusit_Central_Park_(07-09-2025)_-_img_05.jpg"
+   },
+   {
+    "image": "images/bkk-d-dusit-central-park-roof-3.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Dusit_Arun_at_Dusit_Central_Park_(07-09-2025)_-_img_02.jpg"
+   },
+   {
+    "image": "images/bkk-d-dusit-central-park-roof-4.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Dusit_Arun_at_Dusit_Central_Park_(07-09-2025)_-_img_11.jpg"
+   }
+  ],
+  "km": 2.7,
+  "near": true
+ },
+ {
+  "id": "bkk-d-wat-thammamongkhon",
+  "region": "Bangkok",
+  "name": "Wat Thammamongkhon: Bangkok's tallest chedi and the Canadian jade Buddha (Wat Dhammamongkol)",
+  "area": "Punnawithi, Sukhumvit Soi 101",
+  "distance": "10 min walk from BTS Punnawithi (4 stops past Ekkamai)",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "unusual",
+   "grand",
+   "viewpoint",
+   "quiet",
+   "local"
+  ],
+  "blurb": "A 95-metre square tower with a chedi on top, the tallest in Bangkok, finished in 1985; a lift goes to the 10th floor, where a dusty museum of monks' fans and scriptures leads up to a chapel lined with mirror tiles inside the spire. The stranger half is next door. In 1987 the abbot dreamed of a giant jade Buddha, and his followers tracked down a huge boulder of nephrite jade in the mountains of British Columbia through a Canadian jade-mining company; it was carved by Italian sculptors into a dark green Buddha, finished in 1994, with a goddess Guanyin cut from the leftover piece. It sits in its own domed hall lined with bronze panels.",
+  "why": "A temple tower you ride a lift up, plus a jade Buddha with a Canadian riverbed in its backstory, and no other tourists.",
+  "touristiness": 1,
+  "time_needed": "1 h",
+  "getting_there": "BTS Sukhumvit line to Punnawithi (about 8 min from Ekkamai, 22–25 min from Siam), then walk 10 min or take a motorbike taxi (about 15 THB) up Sukhumvit Soi 101.",
+  "cost": "Free",
+  "best_time": "Listed as about 06:00–18:00 daily, but hours may differ by building and public access to the upper floors of the tower is unconfirmed; go on a weekday morning or mid-afternoon and ask at the base. Open on all your dates as far as known.",
+  "coords": [
+   13.68809,
+   100.61545
+  ],
+  "links": [
+   "https://bangkokforvisitors.com/temples/wat-dhammamongkol/",
+   "https://www.buddhanet.net/wat_m4",
+   "https://www.lovethailand.org/travel/en/17-Bangkok/913-Wat-Thamma-Mongkhol.html"
+  ],
+  "video": {
+   "id": "9ytLfIu6mxg",
+   "title": "The World’s Biggest Jade Buddha at Wat Dhammamongkol, Bangkok, Thailand",
+   "channel": "English Meditation by the Willpower Institute",
+   "shows": "The jade Buddha and its hall, with the story of how the stone was found and carved.",
+   "start": 0
+  },
+  "image": "images/bkk-d-wat-thammamongkhon.jpg",
+  "image_credit": "Dhammadaily365, CC0, https://commons.wikimedia.org/wiki/File:Jadebuddha.jpg",
+  "photos": [],
+  "km": 12.1,
+  "near": true
+ },
+ {
+  "id": "bkk-d-chee-chin-khor-pagoda",
+  "region": "Bangkok",
+  "name": "Chee Chin Khor pagoda",
+  "area": "Khlong San riverside, opposite Talat Noi",
+  "distance": "Cross-river ferry from Si Phraya pier, then 10 min walk; or 10–12 min walk from BTS Gold Line Khlong San",
+  "category": "Nature & views",
+  "tags": [
+   "viewpoint",
+   "skyline",
+   "river",
+   "sacred",
+   "quiet",
+   "unusual"
+  ],
+  "blurb": "An eight-storey Chinese pagoda in green, red and gold standing right on the bank of the Chao Phraya, built in 2001 by a Chinese-Thai charity best known for giving free coffins to the poor. Each floor holds a different set of gods in granite and bronze, and from the upper windows you look across the water to the towers of Bang Rak and Silom. You have probably seen it from a river boat without knowing you could go in.",
+  "why": "A photogenic riverside pagoda with a skyline view and nobody else there; included for the view, not for a big story.",
+  "touristiness": 1,
+  "time_needed": "30–45 min",
+  "getting_there": "Cross-river ferry from Si Phraya pier (beside River City) to Khlong San pier, about 5 THB, then walk 10 min along Somdet Chao Phraya Road to Soi 17. Or BTS Gold Line to Khlong San and walk 10–12 min.",
+  "cost": "Free (donations welcome)",
+  "best_time": "Daily; sources give 08:00–16:30 or 08:30–16:00 (unconfirmed). Sources also disagree on whether visitors may climb the pagoda (two say yes, one says no), so ask at the hall. Go mid-afternoon for light on the skyline. Open on all your dates as far as known.",
+  "coords": [
+   13.73374,
+   100.50861
+  ],
+  "links": [
+   "https://bangkokforvisitors.com/thonburi/cheechin/",
+   "https://www.phuket101.net/bangkok/che-chin-khor-temple/",
+   "https://www.touristbangkok.com/che-chin-khor-temple/"
+  ],
+  "video": {
+   "id": "cdBGmL_OGP8",
+   "title": "Off the Tourist Path - Explore Chee Chin Khor Sino-Thai Temple | Bangkok, Thailand Travel",
+   "channel": "Travsight",
+   "shows": "A walk through the temple halls and the riverside pagoda.",
+   "start": 0
+  },
+  "image": "images/bkk-d-chee-chin-khor-pagoda.jpg",
+  "image_credit": "xiquinhosilva from Cacau, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chee_Chin_Khor_Foundation_pagoda_(35152777054).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-chee-chin-khor-pagoda-2.jpg",
+    "image_credit": "permanently scatterbrained from San Francisco, United States, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Bangkok_flickr07.jpg"
+   },
+   {
+    "image": "images/bkk-d-chee-chin-khor-pagoda-3.jpg",
+    "image_credit": "David Broad, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Chao_Phra_river_-_Chee_Chin_Khor_-_Bangkok_Thailand_-_panoramio.jpg"
+   }
+  ],
+  "km": 1.8,
+  "near": true
+ },
+ {
+  "id": "bkk-d-snake-farm",
+  "region": "Bangkok",
+  "name": "The Red Cross Snake Farm (Queen Saovabha Memorial Institute)",
+  "area": "Rama IV Road, between Silom and Siam",
+  "distance": "10 min walk from MRT Sam Yan or MRT Si Lom / BTS Sala Daeng",
+  "category": "Museums & art",
+  "tags": [
+   "unusual",
+   "museum",
+   "adventure",
+   "local"
+  ],
+  "blurb": "A working antivenom laboratory in the middle of the business district that has kept venomous snakes since 1923, when it opened as only the second snake farm in the world. It grew out of an institute founded after a young Thai princess died of rabies in 1911. On weekdays at 11:00 staff pin cobras and kraits by hand and squeeze their venom into glass cups in front of you, and in the afternoon handlers bring king cobras, vipers and pythons out onto an open floor a couple of metres from the seats. A museum upstairs explains how the venom becomes the antivenom used across Thailand.",
+  "why": "A hundred-year-old oddity with a real purpose: you watch venom being taken from a cobra a few steps from the Silom skyscrapers.",
+  "touristiness": 3,
+  "time_needed": "1.5–2 h",
+  "getting_there": "MRT Sam Yan (exit 2) or MRT Si Lom / BTS Sala Daeng, then walk about 10 min along Rama IV Road to the corner of Henri Dunant Road. It is 10 minutes on foot from the Dusit Central Park roof park.",
+  "cost": "200 THB adults (Time Out lists a higher foreigner price; unconfirmed)",
+  "best_time": "Mon–Fri 09:30–15:30, with venom extraction at 11:00 and the snake-handling show at 14:30; weekends and public holidays 09:30–13:00, handling show at 11:00 only. For you: Mon 28, Tue 29 or Wed 30 Dec for the full programme (arrive by 10:30); Sun 27 and Thu 31 Dec are short days. Holiday timetable unconfirmed.",
+  "coords": [
+   13.73237,
+   100.53268
+  ],
+  "links": [
+   "https://www.atlasobscura.com/places/queen-saovabha-memorial-institute",
+   "https://www.thaiholidayguide.com/attraction/snake-farm-queen-saovabha-memorial-institute/",
+   "https://www.lonelyplanet.com/points-of-interest/queen-saovabha-memorial-institute/407330"
+  ],
+  "video": {
+   "id": "CPYwlMutDgs",
+   "title": "Bangkok Snake Farm 2026 🇹🇭 One of the World’s Most Extraordinary Snake Farms • 4K HDR",
+   "channel": "Window to Thailand",
+   "shows": "A full 2026 visit: the snake enclosures, the museum and the live handling show.",
+   "start": 0
+  },
+  "image": "images/bkk-d-snake-farm.jpg",
+  "image_credit": "ekeidar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Siamese_Cobra_Posing,_Queen_Saovabha_Memorial_Institute_-_Snake_Farm,_Bangkok_-_panoramio.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-snake-farm-2.jpg",
+    "image_credit": "istolethetv, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pulling_(5064701977).jpg"
+   },
+   {
+    "image": "images/bkk-d-snake-farm-3.jpg",
+    "image_credit": "ekeidar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:King_Cobra,_Queen_Saovabha_Memorial_Institute_-_Snake_Farm,_Bangkok_-_panoramio.jpg"
+   },
+   {
+    "image": "images/bkk-d-snake-farm-4.jpg",
+    "image_credit": "ekeidar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Queen_Saovabha_Memorial_Institute_-_Snake_Farm,_Bangkok_-_panoramio_(3).jpg"
+   }
+  ],
+  "km": 2.0,
+  "near": true
+ },
+ {
+  "id": "cm-d-wat-chiang-man",
+  "region": "Chiang Mai",
+  "name": "Wat Chiang Man and its elephant chedi",
+  "area": "Old city, north-east quarter",
+  "distance": "25–30 min walk (2.2 km) or 10 min by bicycle from the south-west corner of the old city",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sacred",
+   "quiet",
+   "grand",
+   "unusual"
+  ],
+  "blurb": "Chiang Mai's first temple, founded by King Mangrai in 1296–97 on the ground where he camped while his new capital was being laid out. Behind the main hall, 15 life-size stucco elephants push out of the base of a gold-topped chedi as if carrying it on their backs. A small side hall keeps the city's two protective images behind bars: a 10 cm Buddha carved from clear quartz, which tradition says came from Lamphun with Mangrai and is about 1,800 years old (art historians say 15th century), and a stone relief credited with bringing rain. A stone slab from 1581 beside the ordination hall records the city's founding to the hour: 12 April 1296, 4 am.",
+  "why": "The city began on this spot, and the elephant chedi is one of the most striking single structures inside the walls, yet most visitors never walk this far north.",
+  "touristiness": 3,
+  "time_needed": "45 min – 1 h",
+  "getting_there": "Walk or cycle north through the old city along Ratchaphakhinai Road; or a red songthaew or Grab for about 40–70 THB, 8 min.",
+  "cost": "Free (donation box)",
+  "best_time": "About 06:00–17:00 daily (unconfirmed). Early morning or after 15:30 for soft light on the elephants. Open on all of 1–4 Jan.",
+  "coords": [
+   18.79379,
+   98.9894
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Chiang_Man",
+   "https://en.wikipedia.org/wiki/Mangrai"
+  ],
+  "video": {
+   "id": "wjn9sTSYEQE",
+   "title": "Wat Chiang Man: the oldest temple in Chiang Mai (is it worth a visit?)",
+   "channel": "Eddie and Sara Explore",
+   "shows": "Walk around the temple halls and the elephant chedi",
+   "start": 0
+  },
+  "image": "images/cm-d-wat-chiang-man.jpg",
+  "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chiang_Man_(I).jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-wat-chiang-man-2.jpg",
+    "image_credit": "Visions of Domino, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_Temples_(24596893731).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chiang-man-3.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chiang_Man_-_inside_the_Ubosot_P1010394.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chiang-man-4.jpg",
+    "image_credit": "Ziegler175, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ThaiChMWatChiangMan1.jpg"
+   }
+  ],
+  "km": 0.7,
+  "near": true
+ },
+ {
+  "id": "cm-d-wat-inthakhin-sadue-mueang",
+  "region": "Chiang Mai",
+  "name": "Wat Inthakhin Sadue Mueang (temple of the city's navel)",
+  "area": "Old city, dead centre, beside the Three Kings Monument",
+  "distance": "15 min walk (1.2 km) from the south-west corner of the old city",
+  "category": "Night",
+  "tags": [
+   "temple",
+   "night",
+   "sacred",
+   "unusual",
+   "quiet"
+  ],
+  "blurb": "A small hall of near-black lacquered teak and gold that stands almost in the road, on the centre point of the walled city; its name means 'navel of the city'. King Mangrai set the city pillar here when he founded Chiang Mai in 1296, and it stayed for 500 years until King Kawila moved it to Wat Chedi Luang in 1800. Inside, gilded columns frame a Buddha made in 1794, and two brick chedis from the 14th and 15th centuries stand on either side of the lane. One block south on Phra Pokklao Road, a small shrine marks the spot where, by tradition, Mangrai was killed by lightning in the market of his own city (1311 or 1317, sources differ).",
+  "why": "After dark the lit black-and-gold hall glows like a jewel box in an empty street, and it marks the exact point the whole city was measured out from.",
+  "touristiness": 2,
+  "time_needed": "20–30 min",
+  "getting_there": "Walk up Phra Pokklao Road to the Three Kings Monument; the temple is in the lane beside it.",
+  "cost": "Free",
+  "best_time": "Hall open in daylight hours (about 06:00–18:00, unconfirmed); the outside is lit in the evening, best 18:30–20:30. Open on all of 1–4 Jan.",
+  "coords": [
+   18.78964,
+   98.98683
+  ],
+  "links": [
+   "https://renown-travel.com/temples/wat-inthakin.html",
+   "https://en.wikipedia.org/wiki/Inthakhin_(pillar)",
+   "https://www.nomads-travel-guide.com/places/wat-inthakhin-sadue-mueang"
+  ],
+  "video": {
+   "id": "HGAp9OBHKrI",
+   "title": "Chiang Mai Temple Tour Wat Inthakhin Sadue Muang Thailand",
+   "channel": "Thailand retirement at 55 can I do it?",
+   "shows": "Walk around and inside the black-and-gold teak hall",
+   "start": 0
+  },
+  "image": "images/cm-d-wat-inthakhin-sadue-mueang.jpg",
+  "image_credit": "Stefan Fussan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_Wat_Inthakin_Sadue_Muang_-_0005.jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-wat-inthakhin-sadue-mueang-2.jpg",
+    "image_credit": "Stefan Fussan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_Wat_Inthakin_Sadue_Muang_-_0013.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-inthakhin-sadue-mueang-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2020)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%82%E0%B8%B5%E0%B8%A5%E0%B8%AA%E0%B8%B0%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_(1).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-inthakhin-sadue-mueang-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2020)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%82%E0%B8%B5%E0%B8%A5%E0%B8%AA%E0%B8%B0%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_(5).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-inthakhin-sadue-mueang-5.jpg",
+    "image_credit": "Douglas Perkins, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Wat_Inthakin_Sadue_Muang_Wall.jpg"
+   }
+  ],
+  "km": 0.2,
+  "near": true
+ },
+ {
+  "id": "cm-d-wat-muen-san",
+  "region": "Chiang Mai",
+  "name": "Wat Muen San: the other silver temple and its Japanese war story",
+  "area": "Wua Lai silversmiths' quarter, just south of the old city",
+  "distance": "12–15 min walk (1 km) from the south-west corner of the old city",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "art",
+   "unusual",
+   "quiet",
+   "local"
+  ],
+  "blurb": "Three hundred metres from the famous Silver Temple, and almost always empty, this temple of the Wua Lai silversmiths has its own hall clad in hand-hammered silver-coloured panels (the Sutthajitto gallery), with figures of revered northern monks inside, among them Kruba Srivichai. In mid-1944, after Japan's failed invasion of British India, the Japanese army turned the grounds into a field hospital for soldiers coming back over the mountains from Burma. A press for printing banknotes ran here too, and a well in the yard was used to smuggle supplies to Allied prisoners held nearby. Japanese veterans later put up a memorial stone (plaques dated 1970 and 1980) and a small war museum, and a service has been held every 15 August since 1995.",
+  "why": "Silverwork in the same style as the Silver Temple without the crowds or the ticket, plus a little-known Second World War chapter you can still see traces of.",
+  "touristiness": 1,
+  "time_needed": "30–45 min",
+  "getting_there": "Walk out through Suan Prung Gate or Chiang Mai Gate and down Wua Lai Road; the temple is in Soi 4 on the east side. Grab about 50 THB.",
+  "cost": "Free",
+  "best_time": "About 06:00–17:00 daily (unconfirmed). The silver hall and the war museum are sometimes locked; ask a monk. On Sat 2 Jan combine it with the Wua Lai walking street, which passes the lane from about 17:00.",
+  "coords": [
+   18.77698,
+   98.9846
+  ],
+  "links": [
+   "https://www.ww2norththailand.com/chiang-mai/chiang-mai-wat-muen-san/",
+   "https://www.gt-rider.com/se-asia-motorcycling/threads/chiang-mai-temples-wat-muen-san-the-other-silver-temple.14960",
+   "https://www.trip.com/travel-guide/chiang-mai/wat-muen-san-temple-22950825/"
+  ],
+  "video": {
+   "id": "5EHUnvGdC9A",
+   "title": "Chiang Mai Neighborhood & Wat Muen San (วัดหมื่นสาร) Walking Tour - Thailand - 4K 60fps",
+   "channel": "Growing With Thuong",
+   "shows": "Walk through the Wua Lai lanes and around the temple grounds",
+   "start": 0
+  },
+  "image": "images/cm-d-wat-muen-san.jpg",
+  "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Muen_San.jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-wat-muen-san-2.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Metal_work_at_Wat_Muen_San_1.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-muen-san-3.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Muen_San_chedi.jpg"
+   }
+  ],
+  "km": 1.3,
+  "near": true
+ },
+ {
+  "id": "cm-d-wat-chet-lin",
+  "region": "Chiang Mai",
+  "name": "Wat Chet Lin (Wat Jed Lin): the kings' bathing pond",
+  "area": "Old city, south side, on Phra Pokklao Road near Chiang Mai Gate",
+  "distance": "12–15 min walk (1 km) from the south-west corner of the old city",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "lake",
+   "quiet",
+   "sacred",
+   "garden"
+  ],
+  "blurb": "Behind a small temple on the old city's main north–south street lies a wide lotus pond crossed by a long, creaking bamboo footbridge, with an old brick chedi rising behind it. 'Chet Lin' means 'seven spouts': by temple tradition each new king of the Mangrai dynasty came here before his coronation, dressed in white, and was bathed with consecrated water poured down seven golden channels before he put on royal dress. Today the bridge ends at the monks' huts on the far bank, and people come to feed the fish.",
+  "why": "A hidden pond in the middle of the old city with a real coronation story, a short walk from where you are staying.",
+  "touristiness": 2,
+  "time_needed": "20–30 min",
+  "getting_there": "Walk east along the inside of the south moat to Chiang Mai Gate, then 250 m north up Phra Pokklao Road; the pond is behind the main hall.",
+  "cost": "Free",
+  "best_time": "About 06:00–18:00 daily (unconfirmed). Early morning or the hour before sunset, when the light is low over the water. Open on all of 1–4 Jan.",
+  "coords": [
+   18.78385,
+   98.98787
+  ],
+  "links": [
+   "https://www.gotoknow.org/posts/289229",
+   "https://holeinthedonut.com/?p=36257",
+   "https://www.wongnai.com/attractions/344482ns"
+  ],
+  "video": {
+   "id": "XkKsS9kFW8U",
+   "title": "วัดเจ็ดลิน สะพานโต่วะ สระบัวกลางเมืองเชียงใหม่",
+   "channel": "คนชอบเที่ยว",
+   "shows": "The lotus pond, the bamboo bridge and the old chedi (Thai narration)",
+   "start": 0
+  },
+  "image": "images/cm-d-wat-chet-lin.jpg",
+  "image_credit": "MikSed, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D1%83%D0%B4_%D0%9D%D0%BE%D0%BD%D0%B3-%D0%A7%D0%B0%D1%80%D0%B8%D0%BD_(20260429102048).jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-wat-chet-lin-2.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pond_of_Wat_Chet_Lin_2.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chet-lin-3.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chet_Lin_1.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chet-lin-4.jpg",
+    "image_credit": "Stefan Fussan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_Wat_Chet_Lin_-_0001.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chet-lin-5.jpg",
+    "image_credit": "MikSed, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%A5%D1%80%D0%B0%D0%BC_%D0%A7%D0%B5%D1%82-%D0%9B%D0%B8%D0%BD_(20260429101734).jpg"
+   }
+  ],
+  "km": 0.6,
+  "near": true
+ },
+ {
+  "id": "cm-d-foreign-cemetery-gymkhana",
+  "region": "Chiang Mai",
+  "name": "Chiang Mai Foreign Cemetery and the Gymkhana Club",
+  "area": "East bank of the Ping, on the old Chiang Mai–Lamphun road",
+  "distance": "10–12 min by Grab or 15–20 min by bicycle (4 km) from the old city",
+  "category": "History & temples",
+  "tags": [
+   "colonial",
+   "quiet",
+   "unusual",
+   "garden",
+   "bike"
+  ],
+  "blurb": "A walled garden of gravestones for the British teak traders, missionaries and wanderers who ended their days in the north, on land King Chulalongkorn gave in 1898 on three conditions: it may never be sold, only foreigners may be buried in it, and the British Consul is its guardian for ever. Grave A1 is Major Edward Guilding, who arrived sick with dysentery in January 1900 and died on Valentine's Day. At the northern tip stands a bronze Queen Victoria, ordered by her subjects in 1901 and brought north by raft and elephant; during the Second World War she was boxed up, with holes drilled so she could still see out, and local people now treat her as a fertility spirit and have rubbed her foot shiny. Next door, across a brook, is the Gymkhana Club that 14 foreign residents founded in 1898, its terrace facing a giant rain tree and a nine-hole golf course.",
+  "why": "A bronze Queen Victoria carried by elephant to a Thai graveyard and now worshipped as a fertility spirit is a story no one expects in Chiang Mai.",
+  "touristiness": 1,
+  "time_needed": "45 min – 1 h",
+  "getting_there": "Grab or red songthaew to 'Gymkhana Club', about 80–100 THB. By bicycle: cross the Iron Bridge and follow the east-bank road south for 1.5 km. The cemetery gate is on the east side of the Chiang Mai–Lamphun road, just before the club.",
+  "cost": "Free (donations welcome)",
+  "best_time": "Daylight hours; one listing gives 09:00–17:00 (unconfirmed). A caretaker lives on site if the gate is latched. Whether the Gymkhana clubhouse serves non-members is unconfirmed, and the club was damaged by the 2024 floods. No closure known for 1–4 Jan.",
+  "coords": [
+   18.7733,
+   99.00743
+  ],
+  "links": [
+   "https://www.chiangmaicitylife.com/citylife-articles/some-corner-of-a-foreign-field-the-story-of-the-chiang-mai-foreign-cemetery/",
+   "https://www.scmp.com/magazines/post-magazine/short-reads/article/3258814/how-hong-kong-and-chiang-mai-share-surprising-historical-links-gleaned-thai-citys-foreign-cemetery",
+   "https://www.thaizer.com/samlors-and-cycles-on-the-trail-of-chiang-mais-hidden-heritage/"
+  ],
+  "video": null,
+  "image": "images/cm-d-foreign-cemetery-gymkhana.jpg",
+  "image_credit": "Dahlfred, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Grave_Of_Daniel_McGilvary1.jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-foreign-cemetery-gymkhana-2.jpg",
+    "image_credit": "Dahlfred, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Front_Gate_of_Chiang_Mai_Foreign_Cemetery2.jpg"
+   }
+  ],
+  "km": 2.9,
+  "near": true
+ },
+ {
+  "id": "cm-d-khlong-mae-kha",
+  "region": "Chiang Mai",
+  "name": "Khlong Mae Kha: the 700-year-old moat that became a lantern-lit canal",
+  "area": "Between the old city's south-east corner and the Night Bazaar (Rakaeng Road)",
+  "distance": "25 min walk (2 km) or 8 min by bicycle from the south-west corner of the old city",
+  "category": "Night",
+  "tags": [
+   "night",
+   "river",
+   "street-life",
+   "food",
+   "local"
+  ],
+  "blurb": "Khlong Mae Kha served as the outer moat of the old city more than 700 years ago and was once clean enough to drink. As the city grew it turned into a black, stinking drain hemmed in by squatter houses. Around 2022 the municipality piped away the sewage and paved 750 m of both banks, and the people living there turned their back walls into cafes, snack stalls and murals. Now a narrow stream runs between flower boxes, paper lanterns and small arched bridges, and Thais call it 'Chiang Mai's Otaru' after the Japanese canal town.",
+  "why": "The best after-dark stroll in the city that is not a standard night market, and a rare case of a slum drain turned into something lovely.",
+  "touristiness": 4,
+  "time_needed": "45 min – 1 h",
+  "getting_there": "Walk east along the south moat to the Katam (south-east) corner, then 500 m further south-east to the Rakaeng Road bridge, where the walkway starts. Grab about 50–60 THB.",
+  "cost": "Free; snacks 20–80 THB",
+  "best_time": "Stalls run from mid or late afternoon until about 22:00 (sources differ on the start); come at dusk, about 18:00, when the lanterns come on. Expect crowds of Thai visitors over the New Year holiday, 1–3 Jan.",
+  "coords": [
+   18.77709,
+   98.9956
+  ],
+  "links": [
+   "https://www.thaipbs.or.th/news/content/331672",
+   "https://www.cktravels.com/khlong-mae-kha-chiang-mai/",
+   "https://en.wikipedia.org/wiki/Khlong_Mae_Kha"
+  ],
+  "video": {
+   "id": "34NVC24c-0M",
+   "title": "Pretty Japanese-style Canal Walk & Night Market in Chiang Mai - Klong Mae Kha Canal",
+   "channel": "Travels With Rose",
+   "shows": "Evening walk along the canal, its bridges, lanterns and stalls",
+   "start": 0
+  },
+  "image": "images/cm-d-khlong-mae-kha.jpg",
+  "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Khlong_Mae_Kha_bridge_1_IMG_20230225_172228.jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-khlong-mae-kha-2.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Khlong_Mae_Kha_bloemen_langs_het_water_IMG_20230225_170730a.jpg"
+   },
+   {
+    "image": "images/cm-d-khlong-mae-kha-3.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Khlong_Mae_Kha_horecagelegenheid_IMG_20230225_170152a.jpg"
+   },
+   {
+    "image": "images/cm-d-khlong-mae-kha-4.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Khlong_Mae_Kha_horecagelegenheid_IMG_20230225_172446a.jpg"
+   }
+  ],
+  "km": 1.7,
+  "near": true
+ },
+ {
+  "id": "cm-d-huay-kaew-wang-bua-ban",
+  "region": "Chiang Mai",
+  "name": "Foot of Doi Suthep: Kruba Srivichai's shrine, Huay Kaew Waterfall and Wang Bua Ban",
+  "area": "Foot of Doi Suthep, end of Huay Kaew Road (past the zoo)",
+  "distance": "15–20 min by Grab or red songthaew (7 km) from the old city",
+  "category": "Nature & views",
+  "tags": [
+   "waterfall",
+   "forest",
+   "viewpoint",
+   "hike",
+   "sacred",
+   "nature"
+  ],
+  "blurb": "Where the city stops and the mountain starts, a bronze monk stands in a shrine buried in garlands: Kruba Srivichai, who on 9 November 1934 began building the road up Doi Suthep with thousands of volunteers and hand tools and opened it on 30 April 1935; before that the climb was a five-hour walk. Many Thais still stop here to pay respects before driving up. A short forest path nearby leads to Huay Kaew Waterfall, then on upstream to Wang Bua Ban, a deep rock pool named after a young teacher, Bua Ban Chaiwongkaew, who died in it in February 1946. The city's best-known ghost story says a married officer from Bangkok left her pregnant; her family says none of that is true. Above the pool, the Pha Ngoep cliff opens a view back over the city.",
+  "why": "Real forest, a waterfall and a city viewpoint 15 minutes from the old city, tied to two of Chiang Mai's best-known true stories.",
+  "touristiness": 2,
+  "time_needed": "1.5–2 h",
+  "getting_there": "Grab to 'Kruba Srivichai Monument' about 100–130 THB; red songthaews run along Huay Kaew Road to the zoo for 40–60 THB. The waterfall path starts a little further up the road on the left; Wang Bua Ban and Pha Ngoep are 20–30 min further up the stream on a rough path (wear proper shoes).",
+  "cost": "Free (no park ticket is charged on this lower trail; unconfirmed)",
+  "best_time": "Daylight, about 08:00–17:00 (unconfirmed). January is dry season: the falls are thin but the pools are clear and the trail is easy. Go before 10:00 or after 15:30. Do not swim in Wang Bua Ban (deep whirlpool, past drownings). No closure known for 1–4 Jan.",
+  "coords": [
+   18.81283,
+   98.94613
+  ],
+  "links": [
+   "https://www.chiangmaicitylife.com/citynews/local/81-years-kruba-sri-wichai-road-celebrated/",
+   "https://www.sanook.com/news/8613210/",
+   "https://www.aleenta.com/en/blog/exploring-wang-bua-ban-pha-ngoep-and-surrounds/"
+  ],
+  "video": {
+   "id": "Q-S1dNcxxGQ",
+   "title": "EXPLORING CHIANG MAI - HUAY KAEW WATERFALL + EPIC VIEWPOINT",
+   "channel": "Ash and Kels",
+   "shows": "Hike from the foot of Doi Suthep up the falls to the viewpoint over the city",
+   "start": 0
+  },
+  "image": "images/cm-d-huay-kaew-wang-bua-ban.jpg",
+  "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Huay_Kaew_Waterval_bovenloop_afkomstig_van_Wang_Bua_Ban_Pha_Ngoep_november_2011_P1130251.jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-huay-kaew-wang-bua-ban-2.jpg",
+    "image_credit": "Takeaway, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nam_tok_huai_kaeo_04_lower_reaches_rainy_season.JPG"
+   },
+   {
+    "image": "images/cm-d-huay-kaew-wang-bua-ban-3.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Huay_Kaew_Waterval_laatste_stukje_bovenloop_november_2011_P1130254.jpg"
+   },
+   {
+    "image": "images/cm-d-huay-kaew-wang-bua-ban-4.jpg",
+    "image_credit": "Takeaway, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nam_tok_huai_kaeo_03_lower_reaches_rainy_season.JPG"
+   }
+  ],
+  "km": 4.9,
+  "near": true
+ },
+ {
+  "id": "cm-d-wat-buak-khrok-luang",
+  "region": "Chiang Mai",
+  "name": "Wat Buak Khrok Luang and its painted hall",
+  "area": "Tha Sala, east of the river off the San Kamphaeng road",
+  "distance": "15–20 min by Grab (7 km) from the old city",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "art",
+   "quiet",
+   "local",
+   "sacred"
+  ],
+  "blurb": "A village temple whose old Lanna hall, low and dark with a naga staircase, is painted across all its inside walls: 14 large panels from the late 19th century telling the Buddha's life and his earlier lives in strong reds and blues. The painters filled the stories with the world they knew, so the palaces look Burmese and the courtiers, soldiers and villagers wear the dress of the 1800s. The hall was restored under Chiang Mai's last ruler, Chao Kaew Nawarat (1911–39).",
+  "why": "The most complete set of old murals in the city, in a hall you will almost certainly have to yourself.",
+  "touristiness": 1,
+  "time_needed": "30–45 min",
+  "getting_there": "Grab about 100–130 THB each way; the temple is down a lane off the San Kamphaeng road (Highway 1006), just past the superhighway. Ask the driver to wait or book the return in the app.",
+  "cost": "Free (donation)",
+  "best_time": "About 06:00–18:00 daily (sources differ). The painted hall is sometimes locked: ask a monk to open it. Mid-morning gives the most light inside. No closure known for 1–4 Jan.",
+  "coords": [
+   18.77955,
+   99.03804
+  ],
+  "links": [
+   "https://www.photodharma.net/Thailand/Buak-Krok-Luang/index.htm",
+   "https://www.thaiholidayguide.com/attraction/wat-buak-krok-luang/",
+   "https://www.lovethailand.org/travel/en/1-Chiang-Mai/86-Wat-Buak-Khrok-Luang.html"
+  ],
+  "video": {
+   "id": "K5BwnxWLMw0",
+   "title": "EP 16 วัดบวกครกหลวง จังหวัดเชียงใหม่",
+   "channel": "เที่ยววัด จัดเต็ม",
+   "shows": "The old hall and its murals (Thai narration)",
+   "start": 0
+  },
+  "image": "images/cm-d-wat-buak-khrok-luang.jpg",
+  "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%A7%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88,Wat_Buak_Krok_Luang,Chiangmai_(1).jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-wat-buak-khrok-luang-2.jpg",
+    "image_credit": "Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:013_Jataka_Story_(9213182054).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-buak-khrok-luang-3.jpg",
+    "image_credit": "Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:003_General_View_Inside_(9210444113).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-buak-khrok-luang-4.jpg",
+    "image_credit": "Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:011_The_Prince_(9210409193).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-buak-khrok-luang-5.jpg",
+    "image_credit": "Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:024_Naga_on_Balustrade_(9213140308).jpg"
+   }
+  ],
+  "km": 5.6,
+  "near": true
+ },
+ {
+  "id": "sr-d-wat-damnak",
+  "region": "Siem Reap",
+  "name": "Wat Damnak (the old royal residence)",
+  "area": "East bank of the river, just south-east of the Old Market",
+  "distance": "600 m (8 min walk) from the Old Market, across the river",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "palace",
+   "sacred",
+   "quiet",
+   "garden"
+  ],
+  "blurb": "The largest pagoda compound in town began as a palace: 'damnak' means royal residence, and this was King Sisowath's residence in Siem Reap from the early 1900s until a new one was built nearby and the grounds became a monastery, completed in 1927. On 17 April 1975 the Khmer Rouge set up their revolutionary committee for Siem Reap in this pagoda, made the monks attend the victory celebration the next day, then used the compound as a military base. They also smashed the town's guardian statue, Ya Tep, and threw the pieces into the pagoda pond, where they lay until locals fished them out in 1985. Today you walk among stupas modelled on Banteay Srei in the 1950s, the pond and the Center for Khmer Studies library.",
+  "why": "A palace, then a Khmer Rouge headquarters, then the place where the town's protector statue was pulled out of a pond: a lot of history in a quiet garden eight minutes from Pub Street.",
+  "touristiness": 2,
+  "time_needed": "45 min–1 h",
+  "getting_there": "Walk: cross the river by the Old Market bridge and go south on the east bank to the gate on Wat Damnak Road. No transport needed.",
+  "cost": "Free (small donation welcome)",
+  "best_time": "Open daily in daylight, roughly 6:00–18:00; go around 16:30–17:30 for the light and the students and monks in the grounds. The Center for Khmer Studies library keeps office hours and is likely shut on the Thu 7 Jan public holiday (unconfirmed).",
+  "coords": [
+   13.3515,
+   103.8578
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Damnak",
+   "https://helloangkor.com/the-pagodas-of-siem-reap/",
+   "https://helloangkor.com/attractions/damnak-v/"
+  ],
+  "video": {
+   "id": "ZbJ-Hlcae8M",
+   "title": "Wat Damnak - Siem Reap Temple Tour 🇰🇭 Cambodia Travel Vlog",
+   "channel": "Pepé Le Pauly — Asia Travel Vlog",
+   "shows": "Walk through the pagoda grounds, stupas and prayer hall (2025)",
+   "start": 0
+  },
+  "image": "images/sr-d-wat-damnak.jpg",
+  "image_credit": "Willuconquer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Front_porch_of_Wat_Damnak.jpg",
+  "photos": [
+   {
+    "image": "images/sr-d-wat-damnak-2.jpg",
+    "image_credit": "No(0)GoodNamesLeft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:02-Wat_Damnak_(NgnL)-06585.jpg"
+   },
+   {
+    "image": "images/sr-d-wat-damnak-3.jpg",
+    "image_credit": "No(0)GoodNamesLeft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:02-Wat_Damnak_(NgnL)-06586.jpg"
+   },
+   {
+    "image": "images/sr-d-wat-damnak-4.jpg",
+    "image_credit": "No(0)GoodNamesLeft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:02-Wat_Damnak_(NgnL)-06593.jpg"
+   },
+   {
+    "image": "images/sr-d-wat-damnak-5.jpg",
+    "image_credit": "No(0)GoodNamesLeft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:02-Wat_Damnak_(NgnL)-06588.jpg"
+   }
+  ],
+  "km": 0.4,
+  "near": true
+ },
+ {
+  "id": "sr-d-wat-preah-prom-rath",
+  "region": "Siem Reap",
+  "name": "Wat Preah Prom Rath",
+  "area": "Pokambor Avenue, on the river bank beside the Old Market",
+  "distance": "200 m (3 min walk) north of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sacred",
+   "river",
+   "unusual"
+  ],
+  "blurb": "A bright, statue-filled pagoda on the river, entered under a gate topped by a giant four-faced head. Its founding legend, written on a board inside, says that around 1500 a monk who sailed to the old capital Longvek for alms was attacked by sharks that bit his boat in two; the front half carried him home so fast that no water came in, and the large reclining Buddha in the hall is said to be carved from that half of the boat. A concrete boat with the monk and his rice pot stands in the courtyard. Near it sit two old cannons said to have belonged to Dap Chhuon, the warlord who ruled Siem Reap as governor until he was hunted down and killed in 1959 after an alleged CIA-backed plot against Prince Sihanouk.",
+  "why": "Most people walk past it on the way to Pub Street; inside are a shark legend, a Buddha said to be carved from a boat and a warlord's cannons.",
+  "touristiness": 3,
+  "time_needed": "30–45 min",
+  "getting_there": "Walk from anywhere in the centre: it faces the river on Pokambor Avenue, three minutes north of the Old Market.",
+  "cost": "Free (small donation welcome)",
+  "best_time": "Grounds open daily from early morning to early evening (about 6:00–18:00, unconfirmed); late afternoon is best, and it pairs with an evening walk along the river. Founding dates differ by source (the temple's board says about 1500; others say the present buildings date from 1915–1945).",
+  "coords": [
+   13.3551,
+   103.8567
+  ],
+  "links": [
+   "https://helloangkor.com/attractions/wat-preah-prom-rath/",
+   "https://www.thepoortraveler.net/2012/12/preah-prom-rath-temple-and-pagoda-siem-reap-cambodia/",
+   "https://en.wikipedia.org/wiki/Dap_Chhuon"
+  ],
+  "video": {
+   "id": "vA8xNNa5osI",
+   "title": "Exploring Wat Preah Prom Rath | Secret Gem in Siem Reap🇰🇭Cambodia, Travel Video",
+   "channel": "Sumsooth",
+   "shows": "Walk through the gate, courtyard statues and halls (2026)",
+   "start": 0
+  },
+  "image": "images/sr-d-wat-preah-prom-rath.jpg",
+  "image_credit": "No(0)GoodNamesLeft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:02-Wat_Prom_Rath_(NgnL)-06632.jpg",
+  "photos": [
+   {
+    "image": "images/sr-d-wat-preah-prom-rath-2.jpg",
+    "image_credit": "Steven Marshall / Cardboardbird, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Preah_Prom_Rath_Buddha.jpg"
+   },
+   {
+    "image": "images/sr-d-wat-preah-prom-rath-3.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Preah_Prom_Rath_4.jpg"
+   },
+   {
+    "image": "images/sr-d-wat-preah-prom-rath-4.jpg",
+    "image_credit": "No(0)GoodNamesLeft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:02-Wat_Prom_Rath_(NgnL)-06646.jpg"
+   },
+   {
+    "image": "images/sr-d-wat-preah-prom-rath-5.jpg",
+    "image_credit": "Bgabel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Siem-reap-wat-preah-prom-ra-eingang.jpg"
+   }
+  ],
+  "km": 0.2,
+  "near": true
+ },
+ {
+  "id": "sr-d-wat-thmei",
+  "region": "Siem Reap",
+  "name": "Wat Thmei (Siem Reap's killing-field pagoda)",
+  "area": "Preah Norodom Sihamoni Road, north of town on a back road to Angkor",
+  "distance": "3.5 km (10 min by tuk-tuk) north of the Old Market",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sacred",
+   "quiet",
+   "unusual",
+   "local"
+  ],
+  "blurb": "A working monastery that the Khmer Rouge used as a prison from 1975 to 1979. Prisoners, first ordinary people forced to confess to invented crimes and later the regime's own soldiers accused of treason, were killed and thrown into two pits and six wells about 250 m to the south; one local estimate puts the dead at around 8,000 (not verified). When the pagoda was rebuilt in 1995 the bones were gathered into a glass-sided stupa, where the skulls are stacked in plain view. Next to it is a small photo exhibition by the Documentation Center of Cambodia on the forced emptying of the towns.",
+  "why": "The Khmer Rouge story told on the spot where it happened, without the crowds of Phnom Penh's Choeung Ek and ten minutes from the centre.",
+  "touristiness": 3,
+  "time_needed": "30–45 min",
+  "getting_there": "PassApp/Grab tuk-tuk, about US$2–3 each way, 10 min. By bicycle it is a flat 15–20 min ride north along the river road. It is outside the Angkor ticket zone, so no pass is needed.",
+  "cost": "Free; donation box at the stupa",
+  "best_time": "Daily about 6:00–18:00; early morning is quiet, mid-morning brings a few tour groups. Thu 7 Jan 2027 is Victory over Genocide Day (the anniversary of the regime's fall), a public holiday; the pagoda stays open and may hold a ceremony (unconfirmed).",
+  "coords": [
+   13.38268,
+   103.85996
+  ],
+  "links": [
+   "https://helloangkor.com/attractions/wat-thmey-killing-fields/",
+   "https://www.lonelyplanet.com/points-of-interest/wat-thmei/1156852",
+   "https://helloangkor.com/the-pagodas-of-siem-reap/"
+  ],
+  "video": {
+   "id": "wLBiwF5DtEo",
+   "title": "A Morning Discovering Wat Thmey: The Pagoda Turned into a Killing Field",
+   "channel": "Lapati Travel",
+   "shows": "Morning visit to the pagoda, the memorial stupa and the exhibition (late 2026)",
+   "start": 0
+  },
+  "image": "images/sr-d-wat-thmei.jpg",
+  "image_credit": "Hzh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Thmey_-_Siem_Reap_memorial.JPG",
+  "photos": [
+   {
+    "image": "images/sr-d-wat-thmei-2.jpg",
+    "image_credit": "Taiger808, CC BY-NC-SA 2.0, https://www.flickr.com/photos/43271626@N00/2645500514"
+   },
+   {
+    "image": "images/sr-d-wat-thmei-3.jpg",
+    "image_credit": "shankar s., CC BY 2.0, https://www.flickr.com/photos/77742560@N06/7288151084"
+   }
+  ],
+  "km": 3.2,
+  "near": true
+ },
+ {
+  "id": "sr-d-war-museum-cambodia",
+  "region": "Siem Reap",
+  "name": "War Museum Cambodia",
+  "area": "Kaksekam village, off National Road 6 towards the old airport",
+  "distance": "6 km (15 min by tuk-tuk) north-west of the Old Market",
+  "category": "Museums & art",
+  "tags": [
+   "museum",
+   "unusual",
+   "ruin",
+   "adventure",
+   "local"
+  ],
+  "blurb": "Two hectares of trees with the wreckage of Cambodia's wars parked between them: rusting, battle-damaged T-54 and T-55 tanks, a Chinese-built MiG-19 fighter, a Mi-8 helicopter, field guns, rifles and landmines. The pieces were dragged out of the last battlefields around Anlong Veng and Oddar Meanchey from 1999, at a time when villagers were selling tanks to scrap dealers for US$300–400 each. Nothing is behind glass: you walk up to the tanks and can pick up the deactivated weapons. The guides included in the ticket are veterans who fought in these wars, some for the government, some for the Khmer Rouge.",
+  "why": "A field of shot-up tanks and a fighter jet under the trees, explained by men who fought in them.",
+  "touristiness": 3,
+  "time_needed": "1–1.5 h",
+  "getting_there": "PassApp/Grab tuk-tuk, about US$3–4 each way, 15 min west along National Road 6 then north up a side road; ask the driver to wait or book the return in the app. Slightly beyond easy cycling range in the heat.",
+  "cost": "US$5 for foreign visitors, guide included (tip expected); cash only",
+  "best_time": "Daily 8:00–17:30 (third-party listings; the museum's own notice was not checked). Go at opening or after 15:30, as the site is outdoors and hot. Open on public holidays as far as reported (unconfirmed for Thu 7 Jan).",
+  "coords": [
+   13.3875,
+   103.8312
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/War_Museum_Cambodia",
+   "https://helloangkor.com/attractions/war-museum-cambodia/",
+   "https://adventurousmiriam.com/siem-reap-war-museum/"
+  ],
+  "video": {
+   "id": "ltdrZF7qwnk",
+   "title": "Siem Reap War Museum Walking Tour: Unveiling Cambodia's History | Siem Reap, Cambodia | 4K",
+   "channel": "Benjamin Travel Walk",
+   "shows": "4K walk past the tanks, aircraft, guns and weapon sheds (2023)",
+   "start": 0
+  },
+  "image": "images/sr-d-war-museum-cambodia.jpg",
+  "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Soviet-made_Battle_Tank_(9733049106).jpg",
+  "photos": [
+   {
+    "image": "images/sr-d-war-museum-cambodia-2.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Soviet-made_Battle_Tank_(9729819581).jpg"
+   },
+   {
+    "image": "images/sr-d-war-museum-cambodia-3.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Various_Small_Arms_(9729429135).jpg"
+   },
+   {
+    "image": "images/sr-d-war-museum-cambodia-4.jpg",
+    "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Automatic_Rifles_%26_Machine_Guns_(9732684082).jpg"
+   }
+  ],
+  "km": 4.5,
+  "near": true
+ },
+ {
+  "id": "sr-d-angkor-eye",
+  "region": "Siem Reap",
+  "name": "Angkor Eye at sunset",
+  "area": "Krous village, north-west edge of town",
+  "distance": "4.5 km (12 min by tuk-tuk) north-west of the Old Market",
+  "category": "Nature & views",
+  "tags": [
+   "viewpoint",
+   "sunset",
+   "night",
+   "skyline",
+   "modern-architecture"
+  ],
+  "blurb": "An observation wheel advertised as 85 m tall, by far the highest structure in a low-rise town. One slow turn takes 18 minutes in an air-conditioned cabin and gives the only view from above of the whole plain: the low town among the trees, rice fields, the forest that hides Angkor to the north and, on a clear day, the water of the West Baray to the north-west. After dark the wheel is lit in changing colours and can be seen from across town.",
+  "why": "Siem Reap has no towers or hills in town, so this is the one place to see the layout of the Angkor plain from the air at sunset.",
+  "touristiness": 3,
+  "time_needed": "45 min–1 h",
+  "getting_there": "PassApp/Grab tuk-tuk, about US$2–3 each way, 12 min from the centre.",
+  "cost": "About US$10–12 for non-residents for one 18-minute turn (the official shop lists 'from US$10'); cards accepted",
+  "best_time": "Reported open daily about 14:00–20:00 (unconfirmed; check angkoreye.com). Board around 17:20 for sunset near 17:50 in early January, or after dark for the lights. Do not expect to see Angkor Wat clearly; haze is common in the dry season. The operator's own site gives the height as both 85 m and 'almost 200 feet'.",
+  "coords": [
+   13.37662,
+   103.83298
+  ],
+  "links": [
+   "https://angkoreye.com/",
+   "https://www.tripadvisor.com/Attraction_Review-g297390-d19794248-Reviews-Angkor_Eye-Siem_Reap_Siem_Reap_Province.html",
+   "https://helloangkor.com/siem-reap-attractions-things-to-do/"
+  ],
+  "video": {
+   "id": "O76li20rz30",
+   "title": "I Was TERRIFIED Going 85 Meters High 😯 AngKor Eye SIEM Reap🇰🇭",
+   "channel": "zana",
+   "shows": "A full ride on the wheel with the view from the cabin (early 2026)",
+   "start": 0
+  },
+  "image": "images/sr-d-angkor-eye.jpg",
+  "image_credit": "សុត្តន្ត សិរីហ្វុង, CC0, https://commons.wikimedia.org/wiki/File:%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%9A%E1%9E%A2%E1%9E%B6%E1%9E%99.jpg",
+  "photos": [
+   {
+    "image": "images/sr-d-angkor-eye-2.jpg",
+    "image_credit": "Jason Quinn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Angkor_Eye_January_16,_2022_morning.jpg"
+   }
+  ],
+  "km": 3.5,
   "near": true
  }
 ]

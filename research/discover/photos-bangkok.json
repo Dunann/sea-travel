@@ -241,6 +241,12 @@
    "image_credit": "Panuwat Tansui, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B8%87%E0%B8%B9.jpg"
   }
  ],
+ "bkk-d-tham-khao-bin": [
+  {
+   "image": "images/discover/bkk-d-tham-khao-bin-2.jpg",
+   "image_credit": "Ahoerstemeier, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Khao_Binn.jpg"
+  }
+ ],
  "bkk-d-wat-bang-kung": [
   {
    "image": "images/discover/bkk-d-wat-bang-kung-2.jpg",
@@ -273,6 +279,24 @@
   {
    "image": "images/discover/bkk-d-phra-ram-ratchaniwet-5.jpg",
    "image_credit": "Thien Jira, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%95%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81.JPG"
+  }
+ ],
+ "bkk-d-wat-saman-rattanaram": [
+  {
+   "image": "images/discover/bkk-d-wat-saman-rattanaram-2.jpg",
+   "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(76).jpg"
+  },
+  {
+   "image": "images/discover/bkk-d-wat-saman-rattanaram-3.jpg",
+   "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(55).jpg"
+  },
+  {
+   "image": "images/discover/bkk-d-wat-saman-rattanaram-4.jpg",
+   "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(21).jpg"
+  },
+  {
+   "image": "images/discover/bkk-d-wat-saman-rattanaram-5.jpg",
+   "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Saman_Rattanaram,Chachoengsao,Thailand_(50).jpg"
   }
  ],
  "bkk-d-ko-si-chang": [

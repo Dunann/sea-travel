@@ -9,6 +9,9 @@ Step 2 saves the chosen photos to images/discover/<id>-2.jpg, -3.jpg ... and wri
 research/discover/photos-<set>.json (place id -> [{image, image_credit}]).
 For a place with no main photo yet, the first pick becomes the main photo, <id>.jpg.
 
+Optional second pass for places that found little (simpler Commons searches; a query written "ov:words" searches Openverse):
+    python scripts/fetch_discover_photos.py extra <work_dir> <queries.json>
+
 All requests go through one slow queue, because Commons rate-limits parallel callers.
 """
 import html
@@ -40,7 +43,11 @@ GENERIC = {"temple", "temples", "mosque", "museum", "park", "national", "palace"
 def get(url, **kw):
     """GET with a pause and a retry when Commons says to slow down."""
     for attempt in range(6):
-        r = SESSION.get(url, timeout=60, **kw)
+        try:
+            r = SESSION.get(url, timeout=60, **kw)
+        except requests.exceptions.ConnectionError:   # dropped connection: wait and try again
+            time.sleep(10)
+            continue
         if r.status_code in (429, 503):
             wait = int(r.headers.get("Retry-After", 0) or 0) or 20 * (attempt + 1)
             print(f"    rate limited, waiting {wait}s")
@@ -48,8 +55,7 @@ def get(url, **kw):
             continue
         time.sleep(0.4)
         return r
-    r.raise_for_status()
-    return r
+    raise RuntimeError(f"gave up on {url}")
 
 
 def api(**params):
@@ -77,17 +83,17 @@ IMAGE_PROPS = dict(prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwi
                    iiextmetadatafilter="Artist|LicenseShortName")
 
 
-def usable(pages, main_title, source):
+def usable(pages, main_title, source, min_width=1280, min_shape=0.9):
     out = []
     for pg in pages or []:
         info = (pg.get("imageinfo") or [{}])[0]
         w, h = info.get("width", 0), info.get("height", 1)
-        if pg["title"] == main_title or info.get("mime") != "image/jpeg" or w < 1280:
+        if pg["title"] == main_title or info.get("mime") != "image/jpeg" or w < min_width:
             continue
-        if not 0.9 <= w / h <= 2.4 or "thumburl" not in info:
+        if not min_shape <= w / h <= 2.4 or "thumburl" not in info:
             continue
         meta = info.get("extmetadata", {})
-        size = 1920 if w >= 1920 else 1280
+        size = 1920 if w >= 1920 else 1280 if w >= 1280 else 960
         out.append({
             "title": pg["title"],
             "thumb": info["thumburl"],
@@ -199,6 +205,70 @@ def candidates(work, sets):
             print(f"{place['id']}: {len(kept)} candidates | categories: {cats}")
 
 
+def openverse(query):
+    """Creative Commons photos (mostly Flickr) from the Openverse index."""
+    r = get("https://api.openverse.org/v1/images/", params={"q": query, "page_size": 20})
+    if r.status_code != 200:
+        print(f"    openverse {r.status_code} for {query!r}")
+        return []
+    out = []
+    for x in r.json().get("results", []):
+        w, h = x.get("width") or 0, x.get("height") or 1
+        if w < 1000 or not 0.7 <= w / h <= 2.4 or x.get("source") == "wikimedia":
+            continue
+        licence = "CC " + (x.get("license") or "").upper() + " " + (x.get("license_version") or "")
+        out.append({"title": x.get("title") or "untitled", "thumb": x["thumbnail"], "full": x["url"],
+                    "page": x["foreign_landing_url"], "artist": (x.get("creator") or "Unknown")[:80],
+                    "license": licence.strip(), "source": "openverse: " + query})
+    return out
+
+
+def extra(work, args):
+    """Second pass for thin places: args[0] is a JSON file, place id -> list of simpler search queries.
+
+    New candidates are added after the existing ones (numbers continue) and the contact sheet is redrawn.
+    """
+    queries = json.load(open(args[0], encoding="utf-8"))
+    places = {}
+    for st in SETS:
+        if (SRC / f"{st}.json").exists():
+            for pl in json.load(open(SRC / f"{st}.json", encoding="utf-8")):
+                places[pl["id"]] = (st, pl)
+    for pid, qs in queries.items():
+        st, place = places[pid]
+        folder = work / "cand" / pid
+        folder.mkdir(parents=True, exist_ok=True)
+        path = folder / "candidates.json"
+        kept = json.load(open(path, encoding="utf-8")) if path.exists() else []
+        have = {c["page"] for c in kept}
+        found = []
+        for q in qs:
+            try:
+                if q.startswith("ov:"):   # Openverse allows only about 10 anonymous searches a day, so it is opt-in
+                    found += openverse(q[3:])[:12]
+                else:
+                    res = api(action="query", generator="search", gsrsearch=q, gsrnamespace=6, gsrlimit=20, **IMAGE_PROPS)
+                    found += usable(res.get("query", {}).get("pages"), "", "search: " + q, min_width=1000, min_shape=0.7)[:8]
+            except Exception as e:
+                print(f"    ! {q!r}: {e}")
+        added = 0
+        for c in found:
+            if c["page"] in have or added >= 14:
+                continue
+            have.add(c["page"])
+            r = get(c["thumb"])
+            if r.status_code != 200 or len(r.content) < 3000:
+                continue
+            c["n"] = len(kept) + 1
+            (folder / f"{c['n']}.jpg").write_bytes(r.content)
+            kept.append(c)
+            added += 1
+        path.write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
+        (work / "sheets" / st).mkdir(parents=True, exist_ok=True)
+        contact_sheet(place, kept, folder, work / "sheets" / st / f"{pid}.jpg")
+        print(f"{pid}: +{added} (now {len(kept)})")
+
+
 def download(work, sets):
     out_dir = ROOT / "images" / "discover"
     for city in sets:
@@ -236,4 +306,4 @@ def download(work, sets):
 
 if __name__ == "__main__":
     mode, work = sys.argv[1], Path(sys.argv[2])
-    {"candidates": candidates, "download": download}[mode](work, sys.argv[3:] or SETS)
+    {"candidates": candidates, "download": download, "extra": extra}[mode](work, sys.argv[3:] or SETS)
