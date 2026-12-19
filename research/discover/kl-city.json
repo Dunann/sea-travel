@@ -1,0 +1,363 @@
+[
+ {
+  "id": "kl-d-bookxcess-rexkl",
+  "region": "Kuala Lumpur",
+  "name": "BookXcess at REXKL (book maze in a burnt-out cinema)",
+  "area": "Chinatown (Jalan Sultan)",
+  "distance": "5 min walk from Pasar Seni MRT/LRT",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "unusual",
+   "art",
+   "grand",
+   "local"
+  ],
+  "blurb": "The Rex was a Shaw Brothers cinema that opened in 1947, burned down in 1972, was rebuilt as a 1,000-seat hall, closed after a second fire in 2002, became a backpacker hostel and burned a third time in 2007. Two architects reopened the shell in 2019 as REXKL, and the old upper auditorium is now a bookshop built as a maze: timber shelves climb the raked floor where the seats were, with stairs, bridges and reading nooks cut through walls of books up to the former projection room. Downstairs are a food hall and a digital art room.",
+  "why": "A cinema that survived three fires and came back as one of the most striking bookshops in Asia, and it is free to walk in.",
+  "touristiness": 3,
+  "time_needed": "45 min - 1.5 h",
+  "getting_there": "MRT or LRT to Pasar Seni, then 5 min on foot along Jalan Sultan. From Bukit Bintang it is 2 MRT stops (about RM 2) or a 10 min Grab (RM 7-10).",
+  "cost": "Free (REXPERIENCE digital art room RM 60 for foreign adults, optional)",
+  "best_time": "BookXcess 10:00-22:00 daily (older listings say closed Mondays; not one of your days). Go on a weekday morning or after 20:00 to have the maze almost empty. Hours on 25 Dec unconfirmed.",
+  "coords": [
+   3.14485,
+   101.69825
+  ],
+  "commons_category": "",
+  "photo_search": "REXKL BookXcess Kuala Lumpur",
+  "links": [
+   "https://thesmartlocal.my/rexkl/",
+   "https://www.cinematreasures.org/theaters/1476",
+   "https://www.atlasobscura.com/places/bookxcess-rexkl-malaysia"
+  ],
+  "video": {
+   "id": "6dZj0D2zprc",
+   "title": "REXKL hidden gem: historic cinema turned creative hub, BookXcess",
+   "channel": "Teh Han Lin",
+   "shows": "Walk through the REXKL building and the BookXcess book maze",
+   "start": 0
+  }
+ },
+ {
+  "id": "kl-d-sin-sze-si-ya",
+  "region": "Kuala Lumpur",
+  "name": "Sin Sze Si Ya Temple (仙四师爷庙)",
+  "area": "Chinatown (between Jalan Tun H.S. Lee and Lebuh Pudu)",
+  "distance": "4 min walk from Pasar Seni MRT/LRT",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sacred",
+   "unusual",
+   "quiet",
+   "local"
+  ],
+  "blurb": "KL's oldest Taoist temple, founded in 1864 by Yap Ah Loy, the Hakka tin boss who ran the town, and dedicated to two real men he turned into gods. One was his old chief Seng Meng Lee, beheaded in a tin war in 1860; followers swore white blood ran from his neck. The other was Yap's own general. Yap asked them for battle advice during the Selangor Civil War, won, and built this temple, which stands at an odd angle to both streets for feng shui and is reached through a narrow gateway between shophouses. Inside are incense coils, sedan chairs, a statue of Yap himself, and worshippers circling under the altar table three times for luck.",
+  "why": "The founder of Kuala Lumpur built it for a beheaded warlord said to have bled white, and people still circle under his altar for luck.",
+  "touristiness": 2,
+  "time_needed": "30-45 min",
+  "getting_there": "MRT or LRT to Pasar Seni, then 4 min on foot. Look for the small ornate gateway at 113A Jalan Tun H.S. Lee, or the side entrance at 14A Lebuh Pudu.",
+  "cost": "Free (fortune sticks read for about RM 1, unconfirmed)",
+  "best_time": "About 07:00-17:00 daily (sources vary between 16:00 and 18:00). Go in the morning when the incense is thickest. The small Pioneers of KL museum next door keeps its own hours (unconfirmed).",
+  "coords": [
+   3.14564,
+   101.6964
+  ],
+  "commons_category": "Sin Sze Si Ya Temple",
+  "photo_search": "Sin Sze Si Ya Temple",
+  "links": [
+   "https://en.wikipedia.org/wiki/Sin_Sze_Si_Ya_Temple",
+   "https://www.timeout.com/kuala-lumpur/things-to-do/sin-sze-si-ya-temple",
+   "https://www.freemalaysiatoday.com/category/leisure/2024/01/06/a-tribute-to-the-pioneers-who-helped-build-kuala-lumpur"
+  ],
+  "video": {
+   "id": "h00EPHanKJg",
+   "title": "Sin Sze Si Ya Temple | Kuala Lumpur",
+   "channel": "Roslan Go Walking",
+   "shows": "Walk in through the gateway and around the temple halls",
+   "start": 0
+  }
+ },
+ {
+  "id": "kl-d-sri-mahamariamman",
+  "region": "Kuala Lumpur",
+  "name": "Sri Mahamariamman Temple at evening prayers",
+  "area": "Chinatown (Jalan Tun H.S. Lee)",
+  "distance": "5 min walk from Pasar Seni MRT/LRT",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "sacred",
+   "grand",
+   "street-life",
+   "night"
+  ],
+  "blurb": "KL's oldest Hindu temple began in 1873 as the private family shrine of Thamboosamy Pillai, the Tamil businessman who later also founded the Batu Caves shrine. Its gate tower is 22.9 m high, in five tiers crowded with 228 painted gods, and it stands in the middle of Chinatown facing a Chinese temple to the war god Guan Di across the road. Kept inside is the 350 kg silver chariot with 240 bells, shipped from India in 12 pieces, that is pulled to Batu Caves every Thaipusam. Come at dusk, when drums and the nadaswaram horn play for the evening prayers and the tower is lit.",
+  "why": "A wall of 228 painted gods in the heart of Chinatown, most alive at dusk when the drums start.",
+  "touristiness": 3,
+  "time_needed": "30-45 min",
+  "getting_there": "MRT or LRT to Pasar Seni, then 5 min on foot. Leave shoes at the counter by the gate (small fee, about RM 0.20-1).",
+  "cost": "Free (small shoe-keeping fee)",
+  "best_time": "About 06:00-20:30 daily, Fri to 21:30, Sat to 21:00. Evening prayers around 18:00-19:00 (time unconfirmed). Friday 25 Dec will be the busiest and most atmospheric evening.",
+  "coords": [
+   3.14344,
+   101.69626
+  ],
+  "commons_category": "Sri Mahamariamman Temple, Kuala Lumpur",
+  "photo_search": "Sri Mahamariamman Temple Kuala Lumpur gopuram",
+  "links": [
+   "https://en.wikipedia.org/wiki/Sri_Mahamariamman_Temple,_Kuala_Lumpur",
+   "https://www.timeout.com/kuala-lumpur/attractions/sri-maha-mariamman-temple",
+   "https://www.lonelyplanet.com/malaysia/kuala-lumpur/chinatown-merdeka-square-bukit-nanas/attractions/sri-mahamariamman-temple/a/poi-sig/1151983/1336394"
+  ],
+  "video": {
+   "id": "wMKD9rp1oac",
+   "title": "Sri Maha Mariamman Kuala Lumpur Hindu Temple - Immersion in KL Malaysia 4K",
+   "channel": "ALVagabond",
+   "shows": "The gate tower and a walk around the inner shrines",
+   "start": 0
+  }
+ },
+ {
+  "id": "kl-d-pudu-jail-gate",
+  "region": "Kuala Lumpur",
+  "name": "Pudu Jail gate and the LaLaport rooftop garden",
+  "area": "Pudu / Bukit Bintang City Centre",
+  "distance": "3 min walk from Hang Tuah LRT/monorail; 15 min walk from Bukit Bintang",
+  "category": "History & temples",
+  "tags": [
+   "colonial",
+   "unusual",
+   "skyline",
+   "viewpoint",
+   "night"
+  ],
+  "blurb": "One white arched gate is all that is left of Pudu Jail, built by convicts in 1891-95 on top of a Chinese cemetery. Cholera and dysentery killed 68 inmates in August 1895, three months after it opened; the Japanese held over 1,000 Allied prisoners of war here in 1942; the gangster Botak Chin was hanged here in 1981 and two Australians in 1986, the same year inmates held two medical staff hostage for six days. In 1984 a prisoner, Khong Yen Chong, painted its outer wall with 2,000 litres of paint into a 260 m jungle scene, then the longest mural in the world. Everything was flattened by 2012 for the mall behind it. See the gate in its fountain park, then go up to the free rooftop garden on level 4 of LaLaport for a close view of the 679 m Merdeka 118 tower.",
+  "why": "A century of hangings, a prisoner-of-war camp and a world-record mural, reduced to one gate standing in front of a Japanese shopping mall.",
+  "touristiness": 2,
+  "time_needed": "45 min - 1 h",
+  "getting_there": "LRT (Ampang line) or monorail to Hang Tuah; the station opens into the BBCC complex and the gate is on the Jalan Hang Tuah side. Grab from KLCC about 10 min, RM 8-12.",
+  "cost": "Free",
+  "best_time": "Gate: any time. LaLaport rooftop garden: mall hours 10:00-22:00 (unconfirmed for 25 Dec). Go about 18:30 for the gate in daylight and Merdeka 118 lit up from the roof.",
+  "coords": [
+   3.1412,
+   101.7072
+  ],
+  "commons_category": "Pudu Prison",
+  "photo_search": "Pudu Prison gate Kuala Lumpur",
+  "links": [
+   "https://en.wikipedia.org/wiki/Pudu_Prison",
+   "https://www.atlasobscura.com/places/pudu-prison-gate",
+   "https://en.wikipedia.org/wiki/Bukit_Bintang_City_Centre"
+  ],
+  "video": {
+   "id": "R6okx1bxMNw",
+   "title": "Pudu Jail, Kuala Lumpur",
+   "channel": "spritlane77 chong",
+   "shows": "Old footage inside the cell blocks and yards before the jail was demolished",
+   "start": 0
+  }
+ },
+ {
+  "id": "kl-d-kwong-tong-cemetery",
+  "region": "Kuala Lumpur",
+  "name": "Kwong Tong Cemetery (广东义山): Yap Ah Loy's tomb and the skyline",
+  "area": "Bukit Petaling, 2.5 km south of Chinatown",
+  "distance": "8-10 min by Grab from Chinatown or KL Sentral",
+  "category": "History & temples",
+  "tags": [
+   "quiet",
+   "skyline",
+   "viewpoint",
+   "unusual",
+   "sacred"
+  ],
+  "blurb": "The city's oldest and biggest cemetery (opened 1895, over 260 acres) is a set of green hills covered in thousands of horseshoe-shaped Chinese tombs under frangipani trees, with Merdeka 118 and the other towers rising straight behind them. Yap Ah Loy, the penniless Hakka migrant who became the tin boss and rebuilt Kuala Lumpur after a civil war, a fire and a flood, is buried here under another of his names, Yap Mao Lan. Nearby are a mass grave of close to 1,000 people killed or buried alive under the Japanese occupation, and a 1947 monument, still carrying the faded Kuomintang sun, to the 3,200 drivers and mechanics from Southeast Asia who went to run trucks on the Burma Road in 1939.",
+  "why": "The founder of the city, a wartime mass grave and thousands of hillside tombs, all with the skyline as a backdrop and nobody else there.",
+  "touristiness": 1,
+  "time_needed": "1-1.5 h",
+  "getting_there": "Grab to 'Kwong Tong Cemetery office' off Jalan Dewan Bahasa, 8-10 min and RM 8-12 from Chinatown, KL Sentral or Bukit Bintang. Walk the internal roads; site maps are mostly in Chinese. Book the Grab back from the office gate.",
+  "cost": "Free",
+  "best_time": "Daylight only; no gate hours published (unconfirmed). Best 16:30-18:30 for soft light on the tombs and the skyline. Bring water, there is little shade.",
+  "coords": [
+   3.12334,
+   101.69696
+  ],
+  "commons_category": "",
+  "photo_search": "Kwong Tong Cemetery Kuala Lumpur",
+  "links": [
+   "https://en.wikipedia.org/wiki/Kwong_Tong_Cemetery",
+   "https://www.freemalaysiatoday.com/category/leisure/2020/09/02/kwong-tong-cemetery-the-burial-place-of-historical-greats",
+   "https://www.freemalaysiatoday.com/category/leisure/2026/01/14/jan-11-1942-remembering-one-of-kls-darkest-days"
+  ],
+  "video": {
+   "id": "WSvNuETrfrg",
+   "title": "Kwong Tong Cemetery Kuala Lumpur",
+   "channel": "MalaysiaTravellerTV",
+   "shows": "The hillside tombs, memorials and Yap Ah Loy's grave (older footage)",
+   "start": 0
+  }
+ },
+ {
+  "id": "kl-d-highland-towers",
+  "region": "Kuala Lumpur",
+  "name": "Highland Towers (abandoned tower blocks, last weeks before demolition)",
+  "area": "Taman Hillview, Ulu Klang (10 km north-east of KLCC)",
+  "distance": "About 20 min by Grab from KLCC",
+  "category": "Adventure",
+  "tags": [
+   "ruin",
+   "unusual",
+   "adventure",
+   "forest",
+   "quiet"
+  ],
+  "blurb": "At 1:35 pm on 11 December 1993, after two weeks of rain, a landslide of about 100,000 cubic metres of mud pushed Block 1 of this luxury condominium off its foundations and the 12-storey tower fell over, killing 48 people. The two identical blocks beside it were emptied the next day and never lived in again. For 33 years they have stood at the foot of the jungle hill, stripped, graffitied and half swallowed by trees, with a local reputation for ghosts. A court cleared their demolition in June 2026 and the site is to become a park, so this is close to the last chance to see them.",
+  "why": "Two 12-storey towers frozen since the day their twin fell over in 1993, about to disappear for good.",
+  "touristiness": 1,
+  "time_needed": "30-45 min on site (about 1.5 h with the ride)",
+  "getting_there": "Grab from KLCC or Bukit Bintang, about 20 min and RM 18-25 each way, to Jalan Hillview, Taman Hillview. Look from the road and the edge of the housing estate. Do not go inside: the blocks are structurally unsafe and entry is not allowed.",
+  "cost": "Free",
+  "best_time": "Daylight, any day. Check the news first: demolition was planned for late 2026 and was still stalled on 30 Oct 2026; whether the blocks are still standing on 24-26 Dec is unconfirmed.",
+  "coords": [
+   3.17668,
+   101.76184
+  ],
+  "commons_category": "",
+  "photo_search": "Highland Towers Ulu Klang abandoned",
+  "links": [
+   "https://en.wikipedia.org/wiki/Highland_Towers_collapse",
+   "https://www.thestar.com.my/metro/metro-news/2026/10/30/highland-towers-demolition-stalled-over-formal-application-delay",
+   "https://www.malaymail.com/news/malaysia/2026/06/14/court-ruling-clears-way-for-highland-towers-demolition-before-year-end-says-mpaj/223753"
+  ],
+  "video": {
+   "id": "EwlpR9E_ADo",
+   "title": "Highland Towers: 32 Years Later, A Landmark Frozen in Time",
+   "channel": "Chester Cheng - Real Estate",
+   "shows": "The two abandoned blocks today and the story of the 1993 collapse",
+   "start": 0
+  }
+ },
+ {
+  "id": "kl-d-christmas-eve-bukit-bintang",
+  "region": "Kuala Lumpur",
+  "name": "Christmas Eve snow-spray night on Jalan Bukit Bintang",
+  "area": "Bukit Bintang (outside Pavilion KL)",
+  "distance": "5 min walk from Bukit Bintang MRT/monorail",
+  "category": "Night",
+  "tags": [
+   "night",
+   "street-life",
+   "unusual",
+   "local",
+   "grand"
+  ],
+  "blurb": "On the night of 24 December thousands of locals and tourists pack the street outside the Pavilion mall and, as midnight comes, fight a huge war with cans of foam 'snow' until the road, the palm trees and everyone on it are white. It happens in a Muslim-majority city at 27 C and is not an official event; after the 2025 night the city council and a minister complained about the mess. Before it starts, walk through Pavilion's enormous Christmas hall (2026 theme: 'Journey of Wonders', Harry Potter sets, 18 Nov - 3 Jan) or the 80 ft tree beside the Petronas Towers, a 15 min walk away by the covered walkway.",
+  "why": "A tropical snowball fight with thousands of strangers that falls exactly on your first night in the city.",
+  "touristiness": 3,
+  "time_needed": "1.5-2.5 h",
+  "getting_there": "MRT or monorail to Bukit Bintang, then walk 5 min east to Pavilion. Roads around jam from about 21:00, so come and leave by rail (last trains about 23:30-00:00, unconfirmed) or on foot.",
+  "cost": "Free (a can of snow spray about RM 5-10 from street sellers)",
+  "best_time": "Thu 24 Dec only: crowd builds from about 21:00, peak at midnight. Mall displays 10:00-22:00 daily to 3 Jan. In 2025 the authorities said they would watch foam-spray sellers, so how much is tolerated in 2026 is unconfirmed. Protect your eyes, phone and camera.",
+  "coords": [
+   3.14915,
+   101.71295
+  ],
+  "commons_category": "",
+  "photo_search": "Pavilion Kuala Lumpur Christmas",
+  "links": [
+   "https://thesmartlocal.my/christmas-mall-decor/",
+   "https://says.com/my/news/kl-streets-strewn-rubbish-christmas-again",
+   "https://m.malaysiakini.com/news/504832"
+  ],
+  "video": {
+   "id": "lZpoV7ciOcE",
+   "title": "CRAZY Christmas Midnight Celebration at Pavilion Bukit Bintang! Snow Spray War",
+   "channel": "Fahad Nature Vlogs",
+   "shows": "The midnight foam-snow fight outside Pavilion at Christmas 2025",
+   "start": 0
+  }
+ },
+ {
+  "id": "kl-d-bukit-dinding",
+  "region": "Kuala Lumpur",
+  "name": "Bukit Dinding skyline lookout",
+  "area": "Setiawangsa / Wangsa Maju (8 km north-east of KLCC)",
+  "distance": "15-20 min by Grab from KLCC; or LRT to Setiawangsa then 5 min by Grab",
+  "category": "Nature & views",
+  "tags": [
+   "viewpoint",
+   "skyline",
+   "forest",
+   "hike",
+   "sunrise",
+   "quiet"
+  ],
+  "blurb": "A 291 m forested hill inside the city with a steep tarmac service road to the top (5.3 km return, about 300 m of climbing). From the City View lookout just off the summit you see the whole skyline in one line, Petronas Towers, KL Tower and Merdeka 118, and in the other direction the white quartz ridge of Klang Gates with Genting behind. It is not a forest reserve and developers want it, so it is kept open only by a local volunteer group. Be aware that the summit itself is partly closed in by trees and a telecom mast; the view is from the lookout.",
+  "why": "The full skyline from a jungle hilltop with only local joggers for company, on a hill that may not stay green.",
+  "touristiness": 1,
+  "time_needed": "2-2.5 h",
+  "getting_there": "Grab to 'Bukit Dinding Hiking Trail' (south entrance, Jalan 6/27A, Taman Setiawangsa), 15-20 min and RM 12-18 from KLCC. Walk up the tarmac road; from the summit follow the pink 'KL See See' markers a short way to the City View lookout. No toilets or water on the hill.",
+  "cost": "Free, no permit",
+  "best_time": "Open all hours. Start about 06:45 for sunrise (about 07:15 in late December) and clear air; December afternoons often bring storms, and the forest side trails are slippery when wet. Any of your three days works.",
+  "coords": [
+   3.1901,
+   101.75096
+  ],
+  "commons_category": "",
+  "photo_search": "Bukit Dinding Kuala Lumpur",
+  "links": [
+   "https://www.tahanoutdoor.com/blogs/camping/bukit-dinding-hikers-guide",
+   "https://www.malaysia-traveller.com/bukit-dinding.html",
+   "https://en.wikipedia.org/wiki/Bukit_Dinding"
+  ],
+  "video": {
+   "id": "xGZ76kqnmxo",
+   "title": "Explore and Hiking Bukit Dinding Trail, Wangsa Maju, Kuala Lumpur",
+   "channel": "AJAD RUN",
+   "shows": "The walk up Bukit Dinding and the views from the top",
+   "start": 0
+  }
+ },
+ {
+  "id": "kl-d-coliseum-theatre",
+  "region": "Kuala Lumpur",
+  "name": "Coliseum Theatre (a 1920 cinema still showing films)",
+  "area": "Jalan Tuanku Abdul Rahman",
+  "distance": "7 min walk from Masjid Jamek LRT; 5 min from Bandaraya LRT",
+  "category": "Neighbourhoods & life",
+  "tags": [
+   "colonial",
+   "unusual",
+   "local",
+   "night",
+   "street-life"
+  ],
+  "blurb": "Malaysia's oldest cinema has been showing films in the same building since 1920, stopping only during the Japanese occupation. It was built by Chua Cheng Bok, the tycoon behind the Cycle & Carriage car business; the planters' cafe he opened next door, a haunt of Somerset Maugham, lasted 100 years and closed in 2021, and in 2006 the government tried to shut the cinema and turn it into a heritage centre until the public objected. Today it is the city's home of Tamil and Hindi blockbusters: the old hall is now split into two screens, and you can buy a cheap ticket and watch a new release with an audience that often cheers the hero's entrance.",
+  "why": "A 106-year-old picture house that outlived a war, its own cafe and a government takeover, and still fills up for Tamil premieres.",
+  "touristiness": 1,
+  "time_needed": "20 min to look; 2.5-3 h with a film",
+  "getting_there": "LRT to Masjid Jamek or Bandaraya, then 5-7 min on foot to 96 Jalan Tuanku Abdul Rahman. Grab from KLCC about 10 min, RM 8-10.",
+  "cost": "Film ticket about RM 12-20 (unconfirmed); looking at the building is free",
+  "best_time": "Shows run from about midday to late evening; check the LFS Cinemas site for times and whether a film has English subtitles. Operating status for December 2026 is unconfirmed (last confirmed running in 2025). An evening show on Fri 25 or Sat 26 Dec will have the liveliest crowd.",
+  "coords": [
+   3.15344,
+   101.69646
+  ],
+  "commons_category": "Coliseum Theatre (Kuala Lumpur)",
+  "photo_search": "Coliseum Theatre Kuala Lumpur",
+  "links": [
+   "https://en.wikipedia.org/wiki/Coliseum_Theatre_(Kuala_Lumpur)",
+   "https://www.cinematreasures.org/theaters/1758",
+   "https://www.thestar.com.my/news/nation/2021/06/07/coliseum-cafe-closes-its-doors-for-good"
+  ],
+  "video": {
+   "id": "JLVxVPkY9Uc",
+   "title": "The Malaysia Story: The Coliseum Theater - Championing the Independent Heritage Cinema",
+   "channel": "Social House",
+   "shows": "The building, the auditorium and its history as a working cinema",
+   "start": 0
+  }
+ }
+]

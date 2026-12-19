@@ -35,7 +35,23 @@
    "title": "4k - National Mosque of Malaysia",
    "channel": "SM Khan VLOGS",
    "shows": "Walk through the verandas, pools and prayer hall"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-masjid-negara-2.jpg",
+    "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_National-Mosque-04.jpg"
+   },
+   {
+    "image": "images/kl-d-masjid-negara-3.jpg",
+    "image_credit": "Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Kuala_Lumpur,_Meczet_Narodowy_Malezji_(06).jpg"
+   },
+   {
+    "image": "images/kl-d-masjid-negara-4.jpg",
+    "image_credit": "Unknown, CC0, https://commons.wikimedia.org/wiki/File:20190822_National_Mosque_of_Malaysia_fountain-2.jpg"
+   }
+  ],
+  "km": 1.8,
+  "near": true
  },
  {
   "id": "kl-d-shah-alam-blue-mosque",
@@ -73,7 +89,23 @@
    "title": "Masjid Sultan Salahuddin Abdul Aziz Shah – The Majestic Blue Mosque of Malaysia (Shah Alam)",
    "channel": "Awan Biru Malaysia",
    "shows": "Drone views of dome and minarets, day and night"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-shah-alam-blue-mosque-2.jpg",
+    "image_credit": "Aimanabdulharis, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:SultanSalahuddinMosque2.jpg"
+   },
+   {
+    "image": "images/kl-d-shah-alam-blue-mosque-3.jpg",
+    "image_credit": "Bhadani (talk), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Petalingjayamosquemalaysia.JPG"
+   },
+   {
+    "image": "images/kl-d-shah-alam-blue-mosque-4.jpg",
+    "image_credit": "Chanilim714, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sultan_Salahuddin_Abdul_Aziz_Mosque_-_Shah_Ala,_Malaysia_-_panoramio.jpg"
+   }
+  ],
+  "km": 22.0,
+  "near": false
  },
  {
   "id": "kl-d-klia-mosque",
@@ -111,7 +143,15 @@
    "title": "Hidden Mosque Near KLIA You MUST See! 🕌 Malaysia 2025",
    "channel": "Scope360YT",
    "shows": "Prayer hall dome, colonnades, courtyard and palm gardens"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-klia-mosque-2.jpg",
+    "image_credit": "Chongkian, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sultan_Abdul_Samad_Mosque.jpg"
+   }
+  ],
+  "km": 40.2,
+  "near": false
  },
  {
   "id": "kl-d-dong-zen-temple",
@@ -148,7 +188,23 @@
    "title": "🇲🇾 Fo Guang Shan 佛光山 Dong Zen 東禪寺 Temple  | Grand & Largest Temple in Jenjarom Selangor, Malaysia!",
    "channel": "vFootprint รอยเท้าวี",
    "shows": "Daytime walk through the gardens, statues and shrine"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-dong-zen-temple-2.jpg",
+    "image_credit": "Marufish from Alor Setar, Malaysia, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Dong_Chan_Temple_(8363677800).jpg"
+   },
+   {
+    "image": "images/kl-d-dong-zen-temple-3.jpg",
+    "image_credit": "Zh9567, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cultivation_Center_at_Dong_Zen_Temple_(20220514).jpg"
+   },
+   {
+    "image": "images/kl-d-dong-zen-temple-4.jpg",
+    "image_credit": "Marufish from Alor Setar, Malaysia, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Dong_Chan_Temple_(8363877269).jpg"
+   }
+  ],
+  "km": 39.2,
+  "near": false
  },
  {
   "id": "kl-d-masjid-jamek-river-of-life",
@@ -186,7 +242,23 @@
    "title": "I Had No Idea Malaysia’s River of Life Was This Epic ",
    "channel": "Walking Visuals 4K",
    "shows": "Night walk along the blue-lit river and mist"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-masjid-jamek-river-of-life-2.jpg",
+    "image_credit": "Grayswoodsurrey, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Jamekmosque_KL.JPG"
+   },
+   {
+    "image": "images/kl-d-masjid-jamek-river-of-life-3.jpg",
+    "image_credit": "Unknown, CC0, https://commons.wikimedia.org/wiki/File:20190822_Sultan_Abdul_Samad_Jamek_Mosque-12.jpg"
+   },
+   {
+    "image": "images/kl-d-masjid-jamek-river-of-life-4.jpg",
+    "image_credit": "Unknown, CC0, https://commons.wikimedia.org/wiki/File:20190822_Sultan_Abdul_Samad_Jamek_Mosque_interior-4.jpg"
+   }
+  ],
+  "km": 1.2,
+  "near": true
  },
  {
   "id": "kl-d-wat-chetawan",
@@ -224,7 +296,23 @@
    "title": "🇲🇾 STUNNINGLY BEAUTIFUL Wat Chetawan วัดเชตวัน! | Thai Buddhist Temple in Petaling Jaya, Malaysia!",
    "channel": "vFootprint รอยเท้าวี",
    "shows": "Captioned tour of the shrine hall, statues and courtyards"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-wat-chetawan-2.jpg",
+    "image_credit": "Kenny, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chetawan_3.jpg"
+   },
+   {
+    "image": "images/kl-d-wat-chetawan-3.jpg",
+    "image_credit": "Kenny, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chetawan.jpg"
+   },
+   {
+    "image": "images/kl-d-wat-chetawan-4.jpg",
+    "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chetawan,_Petaling_Jaya_(240303)_02.jpg"
+   }
+  ],
+  "km": 7.9,
+  "near": true
  },
  {
   "id": "kl-d-stadium-merdeka",
@@ -262,7 +350,23 @@
    "title": "Merdeka 118 as seen from Stadium Merdeka",
    "channel": "Exploring Walk",
    "shows": "Grandstand and track with Merdeka 118 towering behind"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-stadium-merdeka-2.jpg",
+    "image_credit": "Fazley01, CC BY 4.0, https://commons.wikimedia.org/wiki/File:StadiumMerdeka_ViewFromSouthTowardsGrandstand_Sep2024.jpg"
+   },
+   {
+    "image": "images/kl-d-stadium-merdeka-3.jpg",
+    "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Stadium-Merdeka-01.jpg"
+   },
+   {
+    "image": "images/kl-d-stadium-merdeka-4.jpg",
+    "image_credit": "Kerajaan Tanah Melayu, Public domain, https://commons.wikimedia.org/wiki/File:Pengisytiharan_Kemerdekaan_Tanah_Melayu_1957.jpg"
+   }
+  ],
+  "km": 1.2,
+  "near": true
  },
  {
   "id": "kl-d-istana-budaya",
@@ -300,7 +404,23 @@
    "title": "Aerial Videography - Istana Budaya, Kuala Lumpur (Architecture)",
    "channel": "KAIO STUDIO",
    "shows": "Drone close-ups of the turquoise folded roof (2018)"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-istana-budaya-2.jpg",
+    "image_credit": "Andy Mitchell from Glasgow, UK, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Istana_Budaya,_Kuala_Lumpur_(4447701797).jpg"
+   },
+   {
+    "image": "images/kl-d-istana-budaya-3.jpg",
+    "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kuala-Lumpur_Malaysia_Istana-Budaya-03.jpg"
+   },
+   {
+    "image": "images/kl-d-istana-budaya-4.jpg",
+    "image_credit": "Pangalau, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Views_from_Kuala_Lumpur_Tower_2023_18.jpg"
+   }
+  ],
+  "km": 3.0,
+  "near": true
  },
  {
   "id": "kl-d-gurdwara-tatt-khalsa",
@@ -337,7 +457,10 @@
    "title": "Guru Nanak Darbar Tatt Khalsa Diwan: Southeast Asia’s largest gurdwara",
    "channel": "Free Malaysia Today",
    "shows": "Facade, prayer hall, hymns and the langar meal"
-  }
+  },
+  "photos": [],
+  "km": 2.0,
+  "near": true
  },
  {
   "id": "kl-d-sky-mirror",
@@ -376,7 +499,10 @@
    "title": "Best 13 Things to DO in SKY MIRROR Selangor | Won't believe what you see | Sky Kisses the Sea!",
    "channel": "Hobbymart Diaries",
    "shows": "Boat ride out and reflection photos on the sandbar"
-  }
+  },
+  "photos": [],
+  "km": 55.1,
+  "near": false
  },
  {
   "id": "kl-d-istana-lama-seri-menanti",
@@ -415,7 +541,23 @@
    "title": "Cinematic Drone Malaysia Istana Seri Menanti",
    "channel": "Malaysia Drone Travel",
    "shows": "Drone views of the timber palace and green valley"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-istana-lama-seri-menanti-2.jpg",
+    "image_credit": "Zahirul Nukman, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Muzium_Diraja_Seri_Menanti_3004_1.jpg"
+   },
+   {
+    "image": "images/kl-d-istana-lama-seri-menanti-3.jpg",
+    "image_credit": "Zahirulnukman, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Istana_Seri_Menanti_(30042023)_21.jpg"
+   },
+   {
+    "image": "images/kl-d-istana-lama-seri-menanti-4.jpg",
+    "image_credit": "Megat asyraf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:GOPR0635.jpg"
+   }
+  ],
+  "km": 70.7,
+  "near": false
  },
  {
   "id": "kl-d-istana-ampang-tinggi",
@@ -453,7 +595,19 @@
    "title": "Istana Ampang Tinggi di Muzium Negeri Sembilan di Seremban",
    "channel": "Declassified Malaysia",
    "shows": "Walk around and inside the carved timber palace"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-istana-ampang-tinggi-2.jpg",
+    "image_credit": "Zahirul Nukman, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Negeri_Sembilan_State_Museum_02072025_04.jpg"
+   },
+   {
+    "image": "images/kl-d-istana-ampang-tinggi-3.jpg",
+    "image_credit": "Ardzun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Negeri_Sembilan_Traditional_Houses_in_Muzium_Negeri.jpg"
+   }
+  ],
+  "km": 53.4,
+  "near": false
  },
  {
   "id": "kl-d-pengkalan-kempas",
@@ -491,7 +645,19 @@
    "title": "Kompleks Megalitik Pengkalan Kempas di Negeri Sembilan",
    "channel": "Declassified Malaysia",
    "shows": "Walk around the standing stones, tomb and old well"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-pengkalan-kempas-2.jpg",
+    "image_credit": "Chipmunkdavis, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tomb_of_Syeikh_Ahmad_Majnun_at_Pengkalan_Kempas.jpg"
+   },
+   {
+    "image": "images/kl-d-pengkalan-kempas-3.jpg",
+    "image_credit": "Chipmunkdavis, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pengkalan_Kempas_Historical_Complex.jpg"
+   }
+  ],
+  "km": 84.8,
+  "near": false
  },
  {
   "id": "kl-d-lata-kinjang",
@@ -530,7 +696,10 @@
    "title": "Cinematic Drone Malaysia air terjun Lata Kinjang",
    "channel": "Malaysia Drone Travel",
    "shows": "Drone views of the cascades, pools and suspension bridge"
-  }
+  },
+  "photos": [],
+  "km": 137.7,
+  "near": false
  },
  {
   "id": "kl-d-gua-tempurung",
@@ -568,7 +737,27 @@
    "title": "Exploring The MASSIVE Gua Tempurung Cave In Malaysia! | My Best Experience In Malaysia",
    "channel": "Alirenzo",
    "shows": "Dry-tour walkways through the lit giant chambers"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-gua-tempurung-2.jpg",
+    "image_credit": "Hafizwira, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Another_unique_world_to_explore.jpg"
+   },
+   {
+    "image": "images/kl-d-gua-tempurung-3.jpg",
+    "image_credit": "Hafizwira, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_mystery_hut.jpg"
+   },
+   {
+    "image": "images/kl-d-gua-tempurung-4.jpg",
+    "image_credit": "andre oortgijs, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gua_Tempurung_-_panoramio.jpg"
+   },
+   {
+    "image": "images/kl-d-gua-tempurung-5.jpg",
+    "image_credit": "Hafizwira, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wind_wave_at_the_wall.jpg"
+   }
+  ],
+  "km": 152.4,
+  "near": false
  },
  {
   "id": "kl-d-teluk-intan",
@@ -607,7 +796,19 @@
    "title": "Exploring Leaning Tower (Menara Condong) of Teluk Intan",
    "channel": "ijan sempoi",
    "shows": "Tower from the square, inside each level, by drone"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-teluk-intan-2.jpg",
+    "image_credit": "Williamtklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_Leaning_Clock_Tower_of_Teluk_Intan.jpg"
+   },
+   {
+    "image": "images/kl-d-teluk-intan-3.jpg",
+    "image_credit": "Christopherkent, Public domain, https://commons.wikimedia.org/wiki/File:Teluk_intan_clock_tower.JPG"
+   }
+  ],
+  "km": 123.9,
+  "near": false
  },
  {
   "id": "kl-d-sungai-selangor-dam",
@@ -646,7 +847,23 @@
    "title": "Sungai Selangor Dam - Amazing View Drone 4K Malaysia نمای  بند آب سنگای سلنگور مالزی",
    "channel": "Travel with HR",
    "shows": "Drone over the green reservoir, islands and lookout park"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-sungai-selangor-dam-2.jpg",
+    "image_credit": "Syahnaz Abdullah, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Empangan_SPLASH_-_panoramio.jpg"
+   },
+   {
+    "image": "images/kl-d-sungai-selangor-dam-3.jpg",
+    "image_credit": "Yousha Bin Younus, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Hydro_Electric_lack_-_panoramio.jpg"
+   },
+   {
+    "image": "images/kl-d-sungai-selangor-dam-4.jpg",
+    "image_credit": "Slleong, CC0, https://commons.wikimedia.org/wiki/File:Sungai_Selangor_Dam_4.jpg"
+   }
+  ],
+  "km": 47.7,
+  "near": false
  },
  {
   "id": "kl-d-tanjung-sepat",
@@ -684,7 +901,19 @@
    "title": "Relaxing 💝 Selangor Tanjong Sepat Lover’s Bridge Sunset Seaside Windy 放松雪兰莪丹绒士拔情人桥日 海边 马来西亚Malaysia",
    "channel": "relax life travel studio",
    "shows": "Walking the jetty at sunset over the sea"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-tanjung-sepat-2.jpg",
+    "image_credit": "Slleong, CC0, https://commons.wikimedia.org/wiki/File:Tanjung_Sepat_6.jpg"
+   },
+   {
+    "image": "images/kl-d-tanjung-sepat-3.jpg",
+    "image_credit": "Slleong, CC0, https://commons.wikimedia.org/wiki/File:Tanjung_Sepat_7.jpg"
+   }
+  ],
+  "km": 57.2,
+  "near": false
  },
  {
   "id": "kl-d-gunung-datuk",
@@ -723,7 +952,10 @@
    "title": "Gunung Datuk Hike, Negeri Sembilan | Rocky Trail, Huge Boulders & Amazing Views",
    "channel": "Travel with Lens",
    "shows": "Trail, steel ladders, summit boulders and the view"
-  }
+  },
+  "photos": [],
+  "km": 84.8,
+  "near": false
  },
  {
   "id": "kl-d-bukit-tinggi-japanese-village",
@@ -761,7 +993,15 @@
    "channel": "RandomvlogsbyZMA",
    "shows": "Misty 4K walk through the Japanese garden and tea house",
    "start": 330
-  }
+  },
+  "photos": [
+   {
+    "image": "images/kl-d-bukit-tinggi-japanese-village-2.jpg",
+    "image_credit": "Cerevisae, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Small_bridge_in_Japanese_Botanical_Garden.jpg"
+   }
+  ],
+  "km": 33.8,
+  "near": false
  },
  {
   "id": "bkk-d-wat-benchamabophit",
@@ -799,7 +1039,27 @@
    "title": "Marble Temple Walking Tour: Wat Benchamabophit Dusitwanaram Bangkok | วัดเบญจมบพิตร ดุสิตวนาราม",
    "channel": "EdragonXX",
    "shows": "Walk through the marble courtyard, cloister and ordination hall"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-benchamabophit-2.jpg",
+    "image_credit": "Nawit science, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:0024-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%A1%E0%B8%9A%E0%B8%9E%E0%B8%B4%E0%B8%95%E0%B8%A3.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-benchamabophit-3.jpg",
+    "image_credit": "Nawit science, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:010-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%A1%E0%B8%9A%E0%B8%9E%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%94%E0%B8%B8%E0%B8%AA%E0%B8%B4%E0%B8%95%E0%B8%A7%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-benchamabophit-4.jpg",
+    "image_credit": "Nawit science, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:0004-Wat_Benchamabophit.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-benchamabophit-5.jpg",
+    "image_credit": "Senda89, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:WAT_BENCHAMABOPHIT_,BANGKOK.JPG"
+   }
+  ],
+  "km": 2.4,
+  "near": true
  },
  {
   "id": "bkk-d-wat-ratchaorasaram",
@@ -837,7 +1097,27 @@
    "title": "ที่เที่ยว ฝั่งธน วัดสวย ศิลปะไทย จีน วัดดราชโอรสารามราชวรวิหาร (Wat Ratchaorasaram Bangkok )กรุงเทพ",
    "channel": "Say Hi Thailand | Amazing Thailand",
    "shows": "Canal-side approach, Chinese-style halls, interiors and reclining Buddha"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-ratchaorasaram-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2020)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(30).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-ratchaorasaram-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2020)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(26).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-ratchaorasaram-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(14).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-ratchaorasaram-5.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2019)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(8).jpg"
+   }
+  ],
+  "km": 7.7,
+  "near": true
  },
  {
   "id": "bkk-d-phaya-thai-palace",
@@ -877,7 +1157,23 @@
    "channel": "Ete on Tour",
    "shows": "Turreted palace exterior, painted halls, Roman garden and café",
    "start": 70
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-phaya-thai-palace-2.jpg",
+    "image_credit": "Kriengsak Jirasirirojanakorn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Phya_Thai_Palace_-_Thevarat_Sapharom_Throne_Hall_interior_(3).jpg"
+   },
+   {
+    "image": "images/bkk-d-phaya-thai-palace-3.jpg",
+    "image_credit": "Narongchaiv, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:NarongchaiV_0000194.jpg"
+   },
+   {
+    "image": "images/bkk-d-phaya-thai-palace-4.jpg",
+    "image_credit": "Tris T7, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%9E%E0%B8%8D%E0%B8%B2%E0%B9%84%E0%B8%97_0000194_03.jpg"
+   }
+  ],
+  "km": 2.9,
+  "near": true
  },
  {
   "id": "bkk-d-suan-pakkad-palace",
@@ -916,7 +1212,19 @@
    "title": "Suan Pakkad Palace Museum | Bangkok",
    "channel": "Destination Thailand",
    "shows": "Teak houses, Lacquer Pavilion, royal barge and museum collections"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-suan-pakkad-palace-2.jpg",
+    "image_credit": "Kasom SKULTAB, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:SUAN_PAKKAD_PALACE_MUSEUM_-_panoramio_(10).jpg"
+   },
+   {
+    "image": "images/bkk-d-suan-pakkad-palace-3.jpg",
+    "image_credit": "Kasom SKULTAB, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:SUAN_PAKKAD_PALACE_MUSEUM_-_panoramio_(5).jpg"
+   }
+  ],
+  "km": 2.2,
+  "near": true
  },
  {
   "id": "bkk-d-assumption-cathedral",
@@ -955,7 +1263,15 @@
    "channel": "คุณรตีKunRatee",
    "shows": "Cathedral front, then a slow walk through the interior",
    "start": 128
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-assumption-cathedral-2.jpg",
+    "image_credit": "Kriengsak Jirasirirojanakorn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Assumption_Cathedral,_Bangkok1.jpg"
+   }
+  ],
+  "km": 2.5,
+  "near": true
  },
  {
   "id": "bkk-d-lhong-1919",
@@ -994,7 +1310,27 @@
    "title": "ล้ง 1919: 廊 1919: Lhong 1919 in Bangkok [Eng Sub] ",
    "channel": "Friendly Transit",
    "shows": "Courtyard, Mazu shrine, old wall paintings and riverfront"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-lhong-1919-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%AE%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%88%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B9%88%E0%B8%87_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(1).jpg"
+   },
+   {
+    "image": "images/bkk-d-lhong-1919-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%AE%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%88%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B9%88%E0%B8%87_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg"
+   },
+   {
+    "image": "images/bkk-d-lhong-1919-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%AE%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%88%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B9%88%E0%B8%87_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(29).jpg"
+   },
+   {
+    "image": "images/bkk-d-lhong-1919-5.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%AE%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%88%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B9%88%E0%B8%87_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(38).jpg"
+   }
+  ],
+  "km": 1.8,
+  "near": true
  },
  {
   "id": "bkk-d-erawan-museum",
@@ -1033,7 +1369,27 @@
    "title": "Erawan Museum Bangkok / Inside the Three Headed Elephant Landmark.",
    "channel": "ThaiMoroTravels",
    "shows": "Giant elephant, pink stained-glass hall and gardens"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-erawan-museum-2.jpg",
+    "image_credit": "Ddalbiez, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Erawan_museum-003.jpg"
+   },
+   {
+    "image": "images/bkk-d-erawan-museum-3.jpg",
+    "image_credit": "mohigan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bang_Muang_Mai,_Mueang_Samut_Prakan_District,_Samut_Prakan_10270,_Thailand_-_panoramio_(2).jpg"
+   },
+   {
+    "image": "images/bkk-d-erawan-museum-4.jpg",
+    "image_credit": "mohigan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bang_Muang_Mai,_Mueang_Samut_Prakan_District,_Samut_Prakan_10270,_Thailand_-_panoramio_(4).jpg"
+   },
+   {
+    "image": "images/bkk-d-erawan-museum-5.jpg",
+    "image_credit": "mohigan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Samut_Prakan,_Mueang_Samut_Prakan_District,_Samut_Prakan,_Thailand_-_panoramio.jpg"
+   }
+  ],
+  "km": 15.0,
+  "near": false
  },
  {
   "id": "bkk-d-wat-asokaram",
@@ -1072,7 +1428,19 @@
    "title": "วัดอโศการาม (จังหวัดสมุทรปราการ) Shot By Air3S",
    "channel": "ไร้สาระ Variety",
    "shows": "Drone footage circling the white many-spired chedi"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-asokaram-2.jpg",
+    "image_credit": "Charin ninsu, CC BY 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B9%82%E0%B8%A8%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_-_panoramio.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-asokaram-3.jpg",
+    "image_credit": "Preecha.MJ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B9%82%E0%B8%A8%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg"
+   }
+  ],
+  "km": 24.0,
+  "near": false
  },
  {
   "id": "bkk-d-chulachomklao-fort",
@@ -1111,7 +1479,15 @@
    "title": "HTMS Mae Klong Museum and Chulachomklao Fort in Samut Prakan, Thailand",
    "channel": "Tall Thin Tom",
    "shows": "Warship decks and bridge, fort bunkers and old guns"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-chulachomklao-fort-2.jpg",
+    "image_credit": "Ahoerstemeier, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chulachomklao_fort_walkway.jpg"
+   }
+  ],
+  "km": 24.1,
+  "near": false
  },
  {
   "id": "bkk-d-wat-chaloem-phra-kiat",
@@ -1150,7 +1526,23 @@
    "title": "วัดเฉลิมพระเกียรติวรวิหาร จ.นนทบุรี | Wat Chaloem Phrakiat Worawihan Nonthaburi Thailand🇹🇭 [EP.286]",
    "channel": "MAX NUMMMM",
    "shows": "Ordination hall inside and out, white chedi, riverside"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-chaloem-phra-kiat-2.jpg",
+    "image_credit": "Preecha.MJ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chaloem_Phrakiat.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-chaloem-phra-kiat-3.jpg",
+    "image_credit": "::::=UT=::::, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4_%E0%B8%99%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_-_panoramio_(1).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-chaloem-phra-kiat-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_Wat_Chalerm_Phrakiat_Worawiharn_(7).jpg"
+   }
+  ],
+  "km": 12.0,
+  "near": false
  },
  {
   "id": "bkk-d-phutthamonthon",
@@ -1189,7 +1581,23 @@
    "title": "[4K] Phutthamonthon พุทธมณฑล - Nakhon Pathom | Virtual Walking Tour | Thailand",
    "channel": "Kamon walk",
    "shows": "Evening walk along park paths to the walking Buddha"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-phutthamonthon-2.jpg",
+    "image_credit": "Tevaprapas ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - , CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Phutthamonthon_Buddha.JPG"
+   },
+   {
+    "image": "images/bkk-d-phutthamonthon-3.jpg",
+    "image_credit": "Government of Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5_%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%9A%E0%B8%99%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E_-_Flickr_-_Abhisit_Vejjajiva_(5).jpg"
+   },
+   {
+    "image": "images/bkk-d-phutthamonthon-4.jpg",
+    "image_credit": "Nadanong, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Phutthamonthon.jpg"
+   }
+  ],
+  "km": 21.8,
+  "near": false
  },
  {
   "id": "bkk-d-wat-niwet-thammaprawat",
@@ -1228,7 +1636,23 @@
    "title": "ชวนไปนั่งกระเช้าเที่ยววัด ที่จังหวัดอยุธยา",
    "channel": "The Intelligence Sharing Channel",
    "shows": "Gothic chapel, stained-glass interior and river cable car"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-niwet-thammaprawat-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2019)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%AD.%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%B0%E0%B8%AD%E0%B8%B4%E0%B8%99_%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2_(10).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-niwet-thammaprawat-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2019)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%AD.%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%B0%E0%B8%AD%E0%B8%B4%E0%B8%99_%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2_(15).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-niwet-thammaprawat-4.jpg",
+    "image_credit": "Sven.petersen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bang_Pa_In_-_Wat_Niwet_Thamapravat.JPG"
+   }
+  ],
+  "km": 54.5,
+  "near": false
  },
  {
   "id": "bkk-d-wat-chedi-hoi",
@@ -1265,7 +1689,23 @@
    "title": "🐚 “วัดเจดีย์หอย” อันซีนปทุมธานี เจดีย์จากเปลือกหอยนับล้าน!",
    "channel": "นักรบตะวันออก",
    "shows": "Walk around the shell chedis, shrines and shell piles"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-chedi-hoi-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AB%E0%B8%AD%E0%B8%A2_%E0%B8%AD.%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%AB%E0%B8%A5%E0%B8%B8%E0%B8%A1%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%88.%E0%B8%9B%E0%B8%97%E0%B8%B8%E0%B8%A1%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_(4).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-chedi-hoi-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AB%E0%B8%AD%E0%B8%A2_%E0%B8%AD.%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%AB%E0%B8%A5%E0%B8%B8%E0%B8%A1%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%88.%E0%B8%9B%E0%B8%97%E0%B8%B8%E0%B8%A1%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_(9).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-chedi-hoi-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AB%E0%B8%AD%E0%B8%A2_%E0%B8%AD.%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%AB%E0%B8%A5%E0%B8%B8%E0%B8%A1%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%88.%E0%B8%9B%E0%B8%97%E0%B8%B8%E0%B8%A1%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_(18).jpg"
+   }
+  ],
+  "km": 43.6,
+  "near": false
  },
  {
   "id": "bkk-d-wat-phra-dhammakaya",
@@ -1303,7 +1743,23 @@
    "title": "🙏 Wat Phra Dhammakaya | Thailand’s Most Mysterious & Majestic Modern Temple 🇹🇭 | Full Tour & History",
    "channel": "Christian Bauer",
    "shows": "Aerial views of the golden dome and mass ceremonies"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-phra-dhammakaya-2.jpg",
+    "image_credit": "This Photo was taken by Adirach Toumlamoon. Feel free to use any of my images, b, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_Dhammakaya_Cetiya_Earth_Day_2022.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-phra-dhammakaya-3.jpg",
+    "image_credit": "Farang Rak Tham, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_older_areas_of_the_Dhammakaya_temple_complex.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-phra-dhammakaya-4.jpg",
+    "image_credit": "mohigan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Khlong_Song,_Khlong_Luang_District,_Pathum_Thani_12120,_Thailand_-_panoramio_(2).jpg"
+   }
+  ],
+  "km": 39.9,
+  "near": false
  },
  {
   "id": "bkk-d-wat-muang",
@@ -1341,7 +1797,27 @@
    "title": "🇹🇭 Wat Muang  | วัดม่วง | Ang Thong",
    "channel": "Goran BMW Overlander",
    "shows": "Drone views of the giant golden Buddha above rice fields"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-muang-2.jpg",
+    "image_credit": "Preecha.MJ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C%E0%B8%A8%E0%B8%B2%E0%B8%81%E0%B8%A2%E0%B8%A1%E0%B8%B8%E0%B8%99%E0%B8%B5%E0%B8%A8%E0%B8%A3%E0%B8%B5.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-muang-3.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ang_Thong_(2024)_Wat_Muang_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B9%88%E0%B8%A7%E0%B8%87_04.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-muang-4.jpg",
+    "image_credit": "Mr.Peerapong Prasutr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Angthong_Wat_Muang_3.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-muang-5.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ang_Thong_-_Wiset_Chai_Chan_(2024)_Great_Buddha_of_Thailand,_Wat_Muang_-_img_03.jpg"
+   }
+  ],
+  "km": 95.5,
+  "near": false
  },
  {
   "id": "bkk-d-wat-phra-phutthabat",
@@ -1379,7 +1855,27 @@
    "title": "[SARABURI] Wat Phra Phutthabat - Temple of Buddha's Footprint - วัดพระพุทธบาท [Walking Tour 4K HDR]",
    "channel": "Walkzilla Journey",
    "shows": "Walking tour up the naga stairs to the gilded mondop"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-phra-phutthabat-2.jpg",
+    "image_credit": "Yakuzakorat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3-2.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-phra-phutthabat-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97_%E0%B8%88.%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_(27).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-phra-phutthabat-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97_%E0%B8%88.%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_(22).jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-phra-phutthabat-5.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97_%E0%B8%88.%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_(10).jpg"
+   }
+  ],
+  "km": 112.0,
+  "near": false
  },
  {
   "id": "bkk-d-khao-ngu-stone-park",
@@ -1418,7 +1914,27 @@
    "title": "🇹🇭 Khao Ngu Stone Park | อุทยานหินเขางู | Ratchaburi",
    "channel": "Goran BMW Overlander",
    "shows": "Drone over the limestone cliffs, lake and suspension bridge"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-khao-ngu-stone-park-2.jpg",
+    "image_credit": "Manoonp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Khao_Ngoo_Rock_Park.jpg"
+   },
+   {
+    "image": "images/bkk-d-khao-ngu-stone-park-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%97%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%87%E0%B8%B9_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_(28).jpg"
+   },
+   {
+    "image": "images/bkk-d-khao-ngu-stone-park-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%97%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%87%E0%B8%B9_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_(25).jpg"
+   },
+   {
+    "image": "images/bkk-d-khao-ngu-stone-park-5.jpg",
+    "image_credit": "Panuwat Tansui, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B8%87%E0%B8%B9.jpg"
+   }
+  ],
+  "km": 82.8,
+  "near": false
  },
  {
   "id": "bkk-d-tham-khao-bin",
@@ -1456,7 +1972,10 @@
    "title": "เที่ยวถ้ำเขาบิน จ.ราชบุรี สวยงามอลังการจริงๆ",
    "channel": "The Worsham",
    "shows": "Walk through the lit cave chambers and rock formations"
-  }
+  },
+  "photos": [],
+  "km": 93.7,
+  "near": false
  },
  {
   "id": "bkk-d-wat-bang-kung",
@@ -1495,7 +2014,19 @@
    "title": "WAT BANG KUNG – Temple hidden under the roots of a Banyan tree",
    "channel": "gilbert riley",
    "shows": "Walk around the root-covered chapel and temple grounds"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-bang-kung-2.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Bang_Khon_Thi_-_Wat_Bang_Kung_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B9%89%E0%B8%87_(2022)_-_img_21.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-bang-kung-3.jpg",
+    "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Bang_Khon_Thi_-_Wat_Bang_Kung_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B9%89%E0%B8%87_(2022)_-_img_05.jpg"
+   }
+  ],
+  "km": 70.8,
+  "near": false
  },
  {
   "id": "bkk-d-dragon-descendants-museum",
@@ -1533,7 +2064,15 @@
    "title": "พาเที่ยวอุทยานมังกรสวรรค์ สุพรรณบุรี ที่เที่ยวใกล้กรุง ชมศิลปะจีนที่งดงาม",
    "channel": "Mua Mark Review",
    "shows": "Giant dragon building, Chinese village and exhibits inside"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-dragon-descendants-museum-2.jpg",
+    "image_credit": "Tnwq, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5.jpg"
+   }
+  ],
+  "km": 92.7,
+  "near": false
  },
  {
   "id": "bkk-d-phra-ram-ratchaniwet",
@@ -1572,7 +2111,27 @@
    "title": "ตามรอยประวัติศาสตร์ที่วังบ้านปืน | Princess Vlog Ep.203",
    "channel": "TO BE NUMBER ONE CHANNEL",
    "shows": "Aerial views, palace exterior, tiled halls and courtyard"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-phra-ram-ratchaniwet-2.jpg",
+    "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Phra_Ram_Ratchaniwet_Palace_(IV).jpg"
+   },
+   {
+    "image": "images/bkk-d-phra-ram-ratchaniwet-3.jpg",
+    "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Phra_Ram_Ratchaniwet_Palace_(II).jpg"
+   },
+   {
+    "image": "images/bkk-d-phra-ram-ratchaniwet-4.jpg",
+    "image_credit": "Peerawat.b, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%B7%E0%B8%99.jpg"
+   },
+   {
+    "image": "images/bkk-d-phra-ram-ratchaniwet-5.jpg",
+    "image_credit": "Thien Jira, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%95%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81.JPG"
+   }
+  ],
+  "km": 95.3,
+  "near": false
  },
  {
   "id": "bkk-d-wat-saman-rattanaram",
@@ -1611,7 +2170,10 @@
    "channel": "Capybara Walk",
    "shows": "4K walk past the pink Ganesh and riverside shrines",
    "start": 63
-  }
+  },
+  "photos": [],
+  "km": 67.2,
+  "near": false
  },
  {
   "id": "bkk-d-ko-si-chang",
@@ -1651,7 +2213,23 @@
    "channel": "Talkin Travel",
    "shows": "Atsadang Bridge, summer palace grounds, shrine and island viewpoints",
    "start": 421
-  }
+  },
+  "photos": [
+   {
+    "image": "images/bkk-d-ko-si-chang-2.jpg",
+    "image_credit": "Pongwit, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B8%E0%B8%91%E0%B8%B2%E0%B8%98%E0%B8%B8%E0%B8%8A%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%90%E0%B8%B2%E0%B8%99_%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%AA%E0%B8%B5%E0%B8%8A%E0%B8%B1%E0%B8%87.jpg"
+   },
+   {
+    "image": "images/bkk-d-ko-si-chang-3.jpg",
+    "image_credit": "Ruslik0, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sichang_Palace_04.JPG"
+   },
+   {
+    "image": "images/bkk-d-ko-si-chang-4.jpg",
+    "image_credit": "Yakuzakorat, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B8%E0%B8%91%E0%B8%B2%E0%B8%98%E0%B8%B8%E0%B8%8A%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%90%E0%B8%B2%E0%B8%99_3.JPG"
+   }
+  ],
+  "km": 73.7,
+  "near": false
  },
  {
   "id": "cm-d-wat-chet-yot",
@@ -1689,7 +2267,27 @@
    "title": "Beautiful Chiang Mai Temple Tour | Wat Jed Yot | Chiang Mai Travel 2023 | Thailand Travel 2023",
    "channel": "Thailand Travel",
    "shows": "Walk around the seven-spired hall, chedis and grounds"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-chet-yot-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88,Wat_Ched_Yod,Chiangmai_(4).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chet-yot-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88,Wat_Ched_Yod,Chiangmai_(45).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chet-yot-4.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88,Wat_Ched_Yod,Chiangmai_(14).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-chet-yot-5.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%A2%E0%B8%AD%E0%B8%94_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88,Wat_Ched_Yod,Chiangmai_(29).jpg"
+   }
+  ],
+  "km": 2.7,
+  "near": true
  },
  {
   "id": "cm-d-wat-ku-tao",
@@ -1726,7 +2324,10 @@
    "title": "Ep.112 ไม่ดัง !  แต่วัดสวย เจดีย์แปลกตา !? ..หนึ่งเดียวในล้านนา วัดกู่เต้า",
    "channel": "Aomy  วาไรตี้",
    "shows": "Watermelon chedi, main hall and Shan-Burmese details"
-  }
+  },
+  "photos": [],
+  "km": 1.6,
+  "near": true
  },
  {
   "id": "cm-d-wat-pa-pao",
@@ -1764,7 +2365,10 @@
    "title": "วัดป่าเป้า อารยธรรมพม่าในล้านนา เชียงใหม่",
    "channel": "pungpondkrub",
    "shows": "Walk through the gate, dark Shan chedi and shrines"
-  }
+  },
+  "photos": [],
+  "km": 1.1,
+  "near": true
  },
  {
   "id": "cm-d-wat-ram-poeng",
@@ -1801,7 +2405,15 @@
    "title": "Wat Ram Poeng International Insight Vipassana  Meditation Center in Chiang Mai, Thailand.",
    "channel": "Moon Chandaw",
    "shows": "White-robed meditators, wooden halls and the ringed chedi"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-ram-poeng-2.jpg",
+    "image_credit": "Chainwit., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%B3%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%87_%E0%B8%95%E0%B9%82%E0%B8%9B%E0%B8%97%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_2562.jpg"
+   }
+  ],
+  "km": 4.1,
+  "near": true
  },
  {
   "id": "cm-d-wat-phuak-hong",
@@ -1838,7 +2450,19 @@
    "title": "วัดพวกหงษ์ เมืองเชียงใหม่",
    "channel": "Prachasan Saenpakdee",
    "shows": "Round stepped brick chedi from all sides, plus halls"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-phuak-hong-2.jpg",
+    "image_credit": "Roma Neus, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai,_2016_april_-_panoramio_-_Roma_Neus_(54).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-phuak-hong-3.jpg",
+    "image_credit": "Roma Neus, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai,_2016_april_-_panoramio_-_Roma_Neus_(52).jpg"
+   }
+  ],
+  "km": 0.7,
+  "near": true
  },
  {
   "id": "cm-d-wat-buppharam",
@@ -1875,7 +2499,23 @@
    "title": "Wat Buppharam Chiang Mai - วัดบุพพาราม เชียงใหม่ [4K, no narration]",
    "channel": "4K Walking Videos by Explorertom",
    "shows": "Silent 4K walk through Wat Buppharam's halls and chedi"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-buppharam-2.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Viharns_of_Wat_Buppharam_in_Chiang_Mai.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-buppharam-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B8%E0%B8%9E%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88,Wat_Buppharam,Chiangmai_(6).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-buppharam-4.jpg",
+    "image_credit": "Chen Zhi, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Chang_Moi,_Mueang_Chiang_Mai_District,_Chiang_Mai,_Thailand_-_panoramio_(72).jpg"
+   }
+  ],
+  "km": 1.4,
+  "near": true
  },
  {
   "id": "cm-d-ang-kaew",
@@ -1913,7 +2553,10 @@
    "title": "พาเที่ยว \"อ่างแก้ว มช.\" ชมบรรยากาศยามเย็นสุดชิล",
    "channel": "KANGHOH CHANNEL",
    "shows": "Evening walk around the lake with students and mountain"
-  }
+  },
+  "photos": [],
+  "km": 4.2,
+  "near": true
  },
  {
   "id": "cm-d-wat-phra-that-doi-saket",
@@ -1951,7 +2594,27 @@
    "title": "WAT PHRA THAT DOI SAKET / OR DOI SAKET TEMPLE",
    "channel": "Oli Ivy's Channel",
    "shows": "Naga staircase, giant golden Buddhas and valley views"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-phra-that-doi-saket-2.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Saket_Muurschildering_5_P1000709.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-phra-that-doi-saket-3.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Saket_Overzicht_interieur_P1000712.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-phra-that-doi-saket-4.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Saket_Muurschildering_8_P1000714.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-phra-that-doi-saket-5.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Saket_Ubosot_van_de_Wat_P1000694.jpg"
+   }
+  ],
+  "km": 18.8,
+  "near": false
  },
  {
   "id": "cm-d-mae-kuang-dam",
@@ -1989,7 +2652,19 @@
    "title": "อาสาพาไปบิน : สะพานแขวน เขื่อนแม่กวงอุดมธารา เชียงใหม่ ",
    "channel": "YP. Channel อาสาพาไป",
    "shows": "Drone over the reservoir, then a walk across the bridge"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-mae-kuang-dam-2.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mae_Kuang_Dam_Suspension_Bridge_(8)_P_20190207.jpg"
+   },
+   {
+    "image": "images/cm-d-mae-kuang-dam-3.jpg",
+    "image_credit": "FredTC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mae_Kuang_Dam_Suspension_Bridge_(3)_P_20190207.jpg"
+   }
+  ],
+  "km": 23.2,
+  "near": false
  },
  {
   "id": "cm-d-ob-khan",
@@ -2027,7 +2702,23 @@
    "title": "Ob Khan National Park Chiang Mai Thailand 2026",
    "channel": "Enjoy Life ",
    "shows": "Dry-season walk along the river, rapids and carved rock"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-ob-khan-2.jpg",
+    "image_credit": "Apisit Wilaijit, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ob_Khan_National_Park_2.jpg"
+   },
+   {
+    "image": "images/cm-d-ob-khan-3.jpg",
+    "image_credit": "Luketaibai, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Op_Khan_Gorge_in_Op_Khan_National_Park,_Chiang_Mai,_Thailand.jpg"
+   },
+   {
+    "image": "images/cm-d-ob-khan-4.jpg",
+    "image_credit": "Sutham Jirapanakorn, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aobkan_National_Park_Chiangmai_Thailand_3_(121416877).jpeg"
+   }
+  ],
+  "km": 18.8,
+  "near": false
  },
  {
   "id": "cm-d-tham-muang-on",
@@ -2066,7 +2757,10 @@
    "title": "#ถ้ำเมืองออน ที่นี่ใหญ่และสวยกว่าที่คิดไปมาก!!! #MuangOnCave",
    "channel": "เที่ยวกิน Eat Trip Go!",
    "shows": "Stairs up, cave chambers, stalagmite shrine and hilltop view"
-  }
+  },
+  "photos": [],
+  "km": 26.6,
+  "near": false
  },
  {
   "id": "cm-d-wat-chamadevi",
@@ -2105,7 +2799,10 @@
    "title": "ที่เที่ยวลำพูน วัดจามเทวี จังหวัดลำพูน ไหว้พระลำพูน ( ทริปเที่ยวลำพูน 1 วัน )",
    "channel": "เที่ยวไทยกัน & BenYot",
    "shows": "Stepped brick chedi with Buddha niches and temple grounds"
-  }
+  },
+  "photos": [],
+  "km": 23.0,
+  "near": false
  },
  {
   "id": "cm-d-mae-taeng-rafting",
@@ -2142,7 +2839,15 @@
    "title": "Whitewater Rafting Chiang Mai 2025",
    "channel": "8Adventures: Rafting, ATV, Trekking in Chiang Mai",
    "shows": "Rafts running jungle rapids, filmed from bank and drone"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-mae-taeng-rafting-2.jpg",
+    "image_credit": "Deror Avi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chiang_Mai_Province_P1110499.JPG"
+   }
+  ],
+  "km": 54.1,
+  "near": false
  },
  {
   "id": "cm-d-pha-chor",
@@ -2180,7 +2885,23 @@
    "title": "EP.132 พาชมเส้นทางเดิน ผาช่อ แกรนด์แคนยอนเมืองไทย และ ลานกางเต็นท์วิวสวย ภายใน อช.แม่วาง จ.เชียงใหม่",
    "channel": "W ON EARTH CHANNEL",
    "shows": "Trail down to the orange cliffs and canyon floor"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-pha-chor-2.jpg",
+    "image_credit": "Chaiyathat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Maewang_National_Park_(1).jpg"
+   },
+   {
+    "image": "images/cm-d-pha-chor-3.jpg",
+    "image_credit": "Krerkkait, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%A7%E0%B8%B2%E0%B8%87.jpg"
+   },
+   {
+    "image": "images/cm-d-pha-chor-4.jpg",
+    "image_credit": "Krerkkait, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1112%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%A7%E0%B8%B2%E0%B8%878.jpg"
+   }
+  ],
+  "km": 39.9,
+  "near": false
  },
  {
   "id": "cm-d-wat-phra-that-si-chom-thong",
@@ -2217,7 +2938,23 @@
    "title": "ที่เที่ยวเชียงใหม่ วัดพระธาตุศรีจอมทองวรวิหาร อำเภอจอมทอง จังหวัดเชียงใหม่",
    "channel": "เที่ยวไทยกัน & BenYot",
    "shows": "Golden chedi, gilded relic shrine inside the hall"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-phra-that-si-chom-thong-2.jpg",
+    "image_credit": "Iudexvivorum, CC0, https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Si_Chom_Thong_-_2017-07-08_(002).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-phra-that-si-chom-thong-3.jpg",
+    "image_credit": "Mr Atsadang Katwibun, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Phrathan_Chomthong.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-phra-that-si-chom-thong-4.jpg",
+    "image_credit": "Takeaway, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2014_0525_Wat_Phra_That_Si_Chom_Thong_03.jpg"
+   }
+  ],
+  "km": 52.0,
+  "near": false
  },
  {
   "id": "cm-d-wat-phra-phutthabat-tak-pha",
@@ -2256,7 +2993,23 @@
    "title": "กราบสักการะพระธาตุเจดีย์ 4 ครูบา วัดพระพุทธบาทตากผ้า ป่าซาง ลำพูน",
    "channel": "แอ่วเหนือกันเจ้า /คุณานนท์ ",
    "shows": "Hilltop golden chedi, naga stair top and plain views"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-phra-phutthabat-tak-pha-2.jpg",
+    "image_credit": "Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:004_Ceiling_(9206824594).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-phra-phutthabat-tak-pha-3.jpg",
+    "image_credit": "Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:014_Multi-Coloured_Plinth_(9204004929).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-phra-phutthabat-tak-pha-4.jpg",
+    "image_credit": "Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:002_Five_Buddhas_(9206831028).jpg"
+   }
+  ],
+  "km": 37.7,
+  "near": false
  },
  {
   "id": "cm-d-doi-khun-tan",
@@ -2295,7 +3048,23 @@
    "title": "Hike to Doi Khun Tan",
    "channel": "Gil Villadores",
    "shows": "Train to Khun Tan, tunnel portal, trail and summit camp"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-doi-khun-tan-2.jpg",
+    "image_credit": "Khunkay, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:KhunTan_Tunnel_05.jpg"
+   },
+   {
+    "image": "images/cm-d-doi-khun-tan-3.jpg",
+    "image_credit": "Chit130512, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Khun_Tan_tunnel_cave_(%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%99).jpg"
+   },
+   {
+    "image": "images/cm-d-doi-khun-tan-4.jpg",
+    "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Khun_Tan_Tunnel_(I).jpg"
+   }
+  ],
+  "km": 43.5,
+  "near": false
  },
  {
   "id": "cm-d-wat-tham-pha-plong",
@@ -2335,7 +3104,23 @@
    "channel": "Adam's travel club",
    "shows": "Jungle staircase, cave shrine and chedi under the cliffs",
    "start": 160
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-tham-pha-plong-2.jpg",
+    "image_credit": "Andrea Schaffer from Sydney, Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Wat_Tham_Pha_Plong_(11900494616).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-tham-pha-plong-3.jpg",
+    "image_credit": "Alexey Komarov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Tham_Pha_Plong_2023-04-02-2.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-tham-pha-plong-4.jpg",
+    "image_credit": "Andrea Schaffer from Sydney, Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Wat_Tham_Pha_Plong_(11900013654).jpg"
+   }
+  ],
+  "km": 68.6,
+  "near": false
  },
  {
   "id": "cm-d-ob-luang",
@@ -2373,7 +3158,23 @@
    "title": "🇹🇭 Ob Luang Gorge | ออบหลวง | Chiang Mai",
    "channel": "Goran BMW Overlander",
    "shows": "Drone through the narrow rock gorge and its bridge"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-ob-luang-2.jpg",
+    "image_credit": "Yingthipc, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:National_Park_1068-AobLaung01.JPG"
+   },
+   {
+    "image": "images/cm-d-ob-luang-3.jpg",
+    "image_credit": "Ditsakul, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Obluang_National_Park.JPG"
+   },
+   {
+    "image": "images/cm-d-ob-luang-4.jpg",
+    "image_credit": "Monkey MM, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:OBLUANG_NATIONAL_PARK_Chiang_Mai.jpg"
+   }
+  ],
+  "km": 81.9,
+  "near": false
  },
  {
   "id": "cm-d-wat-lai-hin",
@@ -2410,7 +3211,23 @@
    "title": "วัดไหล่หินหลวง อ.เกาะคา ลำปาง",
    "channel": "Prachasan Saenpakdee",
    "shows": "Stucco gateway, low Lanna hall and its painted interior"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-lai-hin-2.jpg",
+    "image_credit": "Warin~commonswiki, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%9B%E0%B8%B1%E0%B8%9E%E0%B8%9E%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_(%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%AB%E0%B8%A5%E0%B9%88%E0%B8%AB%E0%B8%B4%E0%B8%99).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-lai-hin-3.jpg",
+    "image_credit": "อภิชิต พีรทิตยา, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%9B%E0%B8%B1%E0%B8%9E%E0%B8%9E%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_03.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-lai-hin-4.jpg",
+    "image_credit": "อภิชิต พีรทิตยา, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%9B%E0%B8%B1%E0%B8%9E%E0%B8%9E%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_02.jpg"
+   }
+  ],
+  "km": 74.0,
+  "near": false
  },
  {
   "id": "cm-d-wat-pong-yang-khok",
@@ -2447,7 +3264,15 @@
    "title": "วิหารจามเทวี วัดปงยางคก อ.ห้างฉัตร จ.ลำปาง",
    "channel": "Prachasan Saenpakdee",
    "shows": "Open-sided teak hall, gold-stencilled pillars and old shrine"
-  }
+  },
+  "photos": [
+   {
+    "image": "images/cm-d-wat-pong-yang-khok-2.jpg",
+    "image_credit": "คีโต, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B9%82%E0%B8%82%E0%B8%87%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99.jpg"
+   }
+  ],
+  "km": 70.3,
+  "near": false
  },
  {
   "id": "cm-d-wat-phra-that-doi-noi",
@@ -2484,7 +3309,10 @@
    "title": "เที่ยวดีกว่า วัดพระธาตุดอยน้อยอ.ดอยหล่อ จ.เชียงใหม่ อายุกว่า 1000 ปี ของล้านนา",
    "channel": "เที่ยวดีกว่า",
    "shows": "Naga staircase, hilltop chedi, shrines and river view"
-  }
+  },
+  "photos": [],
+  "km": 40.7,
+  "near": false
  },
  {
   "id": "sr-d-preah-pithu",
@@ -2523,7 +3351,10 @@
    "title": "Quiet Temples: Exploring the Hidden Preah Pithu Temples (Daun Mea, Kandork Yeak & Ta Tuot)",
    "channel": "Scott's Vlog of Retirement in Cambodia",
    "shows": "Walk through three of the forest temples, with captions"
-  }
+  },
+  "photos": [],
+  "km": 10.6,
+  "near": true
  },
  {
   "id": "sr-d-spean-thma",
@@ -2561,7 +3392,10 @@
    "channel": "Endless Journey",
    "shows": "Walk around the old bridge, arches and tree roots",
    "start": 135
-  }
+  },
+  "photos": [],
+  "km": 10.6,
+  "near": true
  },
  {
   "id": "sr-d-angkor-thom-moat-boat",
@@ -2599,7 +3433,10 @@
    "title": "Amazing Sunset Tour at The Angkor Thom🇰🇭Cambodia || Travel Video ",
    "channel": "Sumsooth",
    "shows": "Sunset paddle-boat ride on the moat, no narration"
-  }
+  },
+  "photos": [],
+  "km": 8.1,
+  "near": true
  },
  {
   "id": "sr-d-prasat-suor-prat",
@@ -2636,7 +3473,10 @@
    "title": "Exploring Prasat Sour Prat: The Twelve Towers of Angkor Thom",
    "channel": "Ancient Heritages",
    "shows": "Walk along the twelve towers, with English captions"
-  }
+  },
+  "photos": [],
+  "km": 10.3,
+  "near": true
  },
  {
   "id": "sr-d-prasat-kravan",
@@ -2673,7 +3513,10 @@
    "title": "Uncovering the Mysteries of Angkor Temples | Prasat Kravan documentary | May 2023 [4K/HDR]",
    "channel": "StrollAsia",
    "shows": "4K views of the towers and inner brick reliefs"
-  }
+  },
+  "photos": [],
+  "km": 8.8,
+  "near": true
  },
  {
   "id": "sr-d-royal-gardens-bats",
@@ -2711,7 +3554,10 @@
    "title": "Preah Ang Chek & Preah Ang Chom (SISTERS) Shrine 🛕 | Royal Independence Garden | Amazing Bats | 🙏🇰🇭",
    "channel": "Anbudan PBS  |  அன்புடன் PBS",
    "shows": "Inside the shrine, then fruit bats in the trees"
-  }
+  },
+  "photos": [],
+  "km": 1.0,
+  "near": true
  },
  {
   "id": "sr-d-banteay-prei",
@@ -2748,7 +3594,10 @@
    "title": "Banteay Prei Temple Tour (Angkor Off the Beaten Path) 🇰🇭 Cambodia Travel Vlog",
    "channel": "Pepé Le Pauly — Asia Travel Vlog",
    "shows": "Walking tour of Prasat Prei, then Banteay Prei"
-  }
+  },
+  "photos": [],
+  "km": 13.0,
+  "near": true
  },
  {
   "id": "sr-d-ang-trapeang-thmor",
@@ -2787,7 +3636,10 @@
    "title": "Cambodia from the sky- Ang Trapeang Thma Protected Landscape អាងត្រពាំងថ្ម",
    "channel": "Arunnapia",
    "shows": "Drone footage of the reservoir and dam; no cranes"
-  }
+  },
+  "photos": [],
+  "km": 82.9,
+  "near": false
  },
  {
   "id": "sr-d-mangalartha",
@@ -2824,7 +3676,10 @@
    "title": "East Top Temple or Prasat Top East | Mangalartha | Jayamangalartha | ប្រាសាទ​ តុប",
    "channel": "VISIT KH",
    "shows": "Walk around the mossy shrine in the forest"
-  }
+  },
+  "photos": [],
+  "km": 10.1,
+  "near": true
  },
  {
   "id": "sr-d-baksei-chamkrong",
@@ -2861,7 +3716,10 @@
    "title": "Baksei Chamkrong Temple walking video tour | Angkor Temples 2023 [4K]",
    "channel": "StrollAsia",
    "shows": "4K walk around the pyramid and its steep stairs"
-  }
+  },
+  "photos": [],
+  "km": 7.9,
+  "near": true
  },
  {
   "id": "sr-d-grand-hotel-dangkor",
@@ -2898,7 +3756,10 @@
    "title": "Raffles Grand Hotel D'Angkor Siem Reap",
    "channel": "For the Love of Travel",
    "shows": "Drone views, lobby, Elephant Bar and restaurant interiors"
-  }
+  },
+  "photos": [],
+  "km": 1.3,
+  "near": true
  },
  {
   "id": "sr-d-krol-ko",
@@ -2934,7 +3795,10 @@
    "title": "[4K] Krol Ko Temple Beautiful Tree inside temple",
    "channel": "Ton Travel & Eat",
    "shows": "4K walk through the gate, sanctuary and fallen carvings"
-  }
+  },
+  "photos": [],
+  "km": 13.4,
+  "near": false
  },
  {
   "id": "sr-d-bat-chum",
@@ -2970,7 +3834,10 @@
    "title": "Bat Chum Temple Walking Tour, Angkor Wat,Cambodia Heritage",
    "channel": "Derleng​ silent-ដេីរលេង",
    "shows": "Walk around the three brick towers, with captions"
-  }
+  },
+  "photos": [],
+  "km": 9.7,
+  "near": true
  },
  {
   "id": "sr-d-preah-dak",
@@ -3008,7 +3875,10 @@
    "title": "Preah Dak Village/Siem Reap/ Cambodia",
    "channel": "RAS In Nature",
    "shows": "Noodle restaurant, roadside stalls and the village street"
-  }
+  },
+  "photos": [],
+  "km": 13.7,
+  "near": false
  },
  {
   "id": "sr-d-ta-prohm-kel",
@@ -3044,7 +3914,10 @@
    "title": "Ta Prohm Kel temple",
    "channel": "Khem Piseth",
    "shows": "Walk around and inside the ruined chapel tower"
-  }
+  },
+  "photos": [],
+  "km": 6.9,
+  "near": true
  },
  {
   "id": "sr-d-apopo-herorats",
@@ -3080,7 +3953,10 @@
    "title": "I Held a Giant Landmine-Sniffing Rat in Cambodia! APOPO Siem Reap",
    "channel": "Time To Go Places",
    "shows": "Visitor tour: mine-detection demo and holding a rat"
-  }
+  },
+  "photos": [],
+  "km": 3.5,
+  "near": true
  },
  {
   "id": "sr-d-kutisvara",
@@ -3116,6 +3992,9 @@
    "title": "Prasat Kutisvara Documentary: Hidden 9th Century Ruins in Angkor",
    "channel": "Ancient Heritages",
    "shows": "Handheld walk through the three ruined brick towers"
-  }
+  },
+  "photos": [],
+  "km": 10.1,
+  "near": true
  }
 ]

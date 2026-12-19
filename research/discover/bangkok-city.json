@@ -1,0 +1,467 @@
+[
+  {
+    "id": "bkk-d-wang-derm-palace",
+    "region": "Bangkok",
+    "name": "Wang Derm, King Taksin's palace (Phra Racha Wang Derm)",
+    "area": "Thonburi riverside, next to Wat Arun",
+    "distance": "5 min walk from the Wat Arun ferry pier; 10–12 min walk from MRT Itsaraphap",
+    "category": "History & temples",
+    "tags": ["palace", "river", "unusual", "quiet", "grand"],
+    "blurb": "The palace of the king who rebuilt Siam, locked inside the Royal Thai Navy headquarters and normally closed to walk-in visitors. After the Burmese burned Ayutthaya in 1767, the general Taksin drove them out within months, crowned himself and built this palace beside an old riverside fort; fifteen years later he was deposed and executed (by tradition, beaten to death in a velvet sack so no royal blood touched the ground), and his successor moved the capital across the river to found Bangkok. You walk through his throne hall, two Chinese-style residences, King Pinklao's 19th-century Western-style house and the whitewashed Wichai Prasit Fort on the river.",
+    "why": "It is open to walk-ins for only eight days a year, and the last two fall on your first two days in Bangkok; almost no foreign visitor ever gets inside.",
+    "touristiness": 2,
+    "time_needed": "1–1.5 h",
+    "getting_there": "Cross-river ferry from Tha Tien to the Wat Arun pier (about 5 THB), then walk 5 min to the side gate beside Wat Arun; or MRT Itsaraphap and walk 10–12 min to the Navy headquarters main gate. Bring your passport and dress as for a temple (it is a working military base; ID and dress rules unconfirmed).",
+    "cost": "Free during the open week; no entry pass needed",
+    "best_time": "Open to the public only 21–28 Dec 2026, 09:00–15:30 (reported by Khaosod English on 12 Nov 2026; no official Navy notice found). For you that means Sun 27 Dec if you land early enough, or Mon 28 Dec, the last day. Go at 09:00, then continue to Wat Arun next door. Photography is reported to be restricted inside some buildings.",
+    "coords": [13.74254, 100.48966],
+    "commons_category": "Phra Racha Wang Derm",
+    "photo_search": "Phra Racha Wang Derm Thonburi Palace",
+    "links": [
+      "https://www.khaosodenglish.com/tourism/2026/11/12/king-taksins-royal-palace-to-open-for-free-visits-in-december/",
+      "https://en.wikipedia.org/wiki/Thonburi_Palace",
+      "https://thailand.un.org/en/254205-thailand%E2%80%99s-forgotten-palace"
+    ],
+    "video": {
+      "id": "zgN3K_VkcWg",
+      "title": "เปิดเที่ยวชมฟรี พระราชวังเดิม | พระราชวังกรุงธนบุรี วันที่14-28 ธ.ค.67",
+      "channel": "วีเอ็นพี มีเรื่องเล่า",
+      "shows": "A full walk through the palace buildings and fort during the December 2024 open days (narration in Thai).",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-wat-pariwat",
+    "region": "Bangkok",
+    "name": "Wat Pariwat, the 'David Beckham temple' (Wat Pariwat Ratchasongkhram)",
+    "area": "Rama III Road, Yan Nawa",
+    "distance": "15–20 min by taxi or BRT bus from Sathorn / BTS Chong Nonsi",
+    "category": "Architecture",
+    "tags": ["temple", "unusual", "art", "modern-architecture", "local"],
+    "blurb": "In 1998 a monk who loved Manchester United got the abbot's permission to put a gold statue of David Beckham at the foot of the main Buddha's altar, in the spot where a garuda normally holds it up. The temple then went much further: its newer hall is covered from ground to spire in hand-made coloured ceramic, and among the angels and mythical beasts you can find Captain America, Wolverine, Superman, Batman, Pikachu, Popeye and Pinocchio. The detail is so dense that it works as a treasure hunt, and the building glitters in the sun.",
+    "why": "A working temple, jaw-dropping in its ceramic detail, that hides a footballer and a cast of superheroes in its walls; almost nobody goes.",
+    "touristiness": 2,
+    "time_needed": "45 min–1 h",
+    "getting_there": "Taxi or Grab from Sathorn/Silom, 15–20 min, about 80–150 THB. Or the BRT bus from Sathorn station (next to BTS Chong Nonsi) to the Wat Pariwat stop, about 15 min, about 15 THB (fare unconfirmed); the temple is beside the stop, in Rama III Soi 30.",
+    "cost": "Free (donations welcome)",
+    "best_time": "Daily, about 08:00–18:00 (one source says 09:00–17:00; unconfirmed). Morning or late afternoon sun lights the ceramics best. Open on all your dates. Strict temple dress code.",
+    "coords": [13.67352, 100.53313],
+    "commons_category": "Wat Pariwat, Bangkok",
+    "photo_search": "Wat Pariwat Ratchasongkram Bangkok",
+    "links": [
+      "https://theculturetrip.com/asia/thailand/articles/a-guide-to-bangkoks-david-beckham-temple",
+      "https://gulfnews.com/photos/entertainment/superheroes-and-mythical-creatures-adorn-bangkoks-david-beckham-temple-1.1594810855669",
+      "https://touristbangkok.com/wat-pariwat/"
+    ],
+    "video": {
+      "id": "zIAEcgC6JsA",
+      "title": "Bangkok's Strangest Temple | Superheroes Meet Buddhism at Wat Pariwat",
+      "channel": "Travel With Roy",
+      "shows": "A walk around the ceramic hall, picking out the pop-culture figures and the Beckham statue.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-mae-nak-shrine",
+    "region": "Bangkok",
+    "name": "Mae Nak shrine at Wat Mahabut (the ghost wife of Phra Khanong)",
+    "area": "On Nut, on the Phra Khanong canal",
+    "distance": "15 min walk from BTS On Nut (2 stops past Ekkamai)",
+    "category": "Neighbourhoods & life",
+    "tags": ["sacred", "unusual", "local", "river"],
+    "blurb": "The shrine of Thailand's most famous ghost. In the story, set on this canal in the mid-1800s, Nak died in childbirth while her husband Mak was away at war; he came home and lived with her and the baby without knowing they were dead, until he saw her arm stretch down through the floorboards to pick up a dropped lime. Her gold-leaf-covered statue now sits under an old tree surrounded by racks of donated dresses, toys for the baby, portraits and a television left on to keep her company. People come to ask for lottery numbers, easy births and, because she hated the army that took Mak away, a lucky draw in the military draft.",
+    "why": "A crazy backstory that every Thai knows (filmed more than twenty times; the 2013 comedy version 'Pee Mak' is one of the biggest Thai films ever), and a living, slightly eerie shrine with almost no foreign visitors.",
+    "touristiness": 2,
+    "time_needed": "30–45 min",
+    "getting_there": "BTS to On Nut (about 5 min from Ekkamai, 15 min from Siam), exit 1, then a 15-min walk or a 20 THB motorbike taxi down On Nut Soi 7 to the temple at the end of the lane. The shrine is at the back, beside the canal.",
+    "cost": "Free",
+    "best_time": "Temple listed as daily 07:30–17:30; another source says the shrine itself never closes (unconfirmed). Late afternoon is the most atmospheric. Open on all your dates.",
+    "coords": [13.71487, 100.60706],
+    "commons_category": "Wat Mahabut",
+    "photo_search": "Mae Nak shrine Wat Mahabut",
+    "links": [
+      "https://en.wikipedia.org/wiki/Mae_Nak_Phra_Khanong",
+      "https://www.atlasobscura.com/places/wat-mahabut",
+      "https://www.timeout.com/bangkok/things-to-do/wat-mahabut-mae-nak-phra-khanong"
+    ],
+    "video": {
+      "id": "jmyQINo_0aA",
+      "title": "【4K】Wat Mahabut 🇹🇭 | Home of the Legendary Mae Nak Ghost | Bangkok 4K Walking Tour",
+      "channel": "Go with Joe",
+      "shows": "A 2026 walking tour of the temple grounds and the Mae Nak shrine with its dresses and offerings.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-sathorn-unique",
+    "region": "Bangkok",
+    "name": "Sathorn Unique, the 'Ghost Tower' (seen from outside)",
+    "area": "Saphan Taksin, riverside",
+    "distance": "2 min walk from BTS Saphan Taksin",
+    "category": "Architecture",
+    "tags": ["unusual", "skyline", "modern-architecture", "river", "sunset"],
+    "blurb": "A 49-storey, 185-metre luxury condominium tower with Roman columns and balconies that has stood empty and unfinished since 1997. Its architect and developer, Rangsan Torsuwan, was arrested in 1993 on a charge of plotting to murder the president of the Supreme Court (convicted in 2008, acquitted in 2010); the money dried up, and the 1997 Asian financial crisis stopped work with the building about 80–90% complete. It has been a rotting shell on some of the city's best riverside land ever since: a man was found hanged on the 43rd floor in 2014, a horror film was shot inside, and in 2025 it came through the earthquake that brought down a brand-new tower elsewhere in the city. Its finished twin by the same architect, the gold-domed State Tower, stands a short walk up the same road.",
+    "why": "The strangest story on the Bangkok skyline, and you will walk right past it on the way to the river boats.",
+    "touristiness": 2,
+    "time_needed": "15–30 min",
+    "getting_there": "BTS Silom line to Saphan Taksin. The best views are from the station platform and exit ramps, from the grounds of Wat Yannawa next door, from Charoen Krung Soi 51–53 at its foot, and from the river at Sathorn pier. Do not go in: the building is closed, guarded, unsafe, and the owner has pressed trespass charges against people who climbed it.",
+    "cost": "Free",
+    "best_time": "Any time; most striking in late-afternoon light or at dusk, when every tower around it lights up and this one stays black. Viewable on all your dates.",
+    "coords": [13.71732, 100.51522],
+    "commons_category": "Sathorn Unique Tower",
+    "photo_search": "Sathorn Unique Tower Bangkok",
+    "links": [
+      "https://en.wikipedia.org/wiki/Sathorn_Unique_Tower",
+      "https://www.atlasobscura.com/places/bangkoks-ghost-tower-the-sathorn-unqiue",
+      "https://thethaiger.com/news/bangkok/bangkoks-ghost-tower-survives-7-7-magnitude-earthquake"
+    ],
+    "video": {
+      "id": "E7qOxFoeudg",
+      "title": "The Bangkok Ghost Tower TRUE Story...",
+      "channel": "keis one",
+      "shows": "The tower's history told over footage of the building inside and out.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-wat-traimit-golden-buddha",
+    "region": "Bangkok",
+    "name": "The Golden Buddha at Wat Traimit",
+    "area": "Chinatown, by Hua Lamphong",
+    "distance": "5 min walk from MRT Hua Lamphong",
+    "category": "History & temples",
+    "tags": ["temple", "grand", "sacred", "museum", "unusual"],
+    "blurb": "A three-metre seated Buddha made of about 5.5 tonnes of gold, which nobody knew was gold for roughly two centuries. It had been covered in plaster and coloured glass to hide it from thieves, was moved to Bangkok as an ordinary statue, and sat for twenty years under a tin roof at this minor temple because there was no hall big enough for it. In May 1955, while it was being hoisted into a new building, the ropes gave way; the plaster chipped and gold showed through. Today it sits at the top of a white marble hall, with a museum below that shows pieces of the plaster shell and tells the story.",
+    "why": "Probably the best lost-and-found story in Asia, and you stand a few metres from several hundred million dollars of gold.",
+    "touristiness": 4,
+    "time_needed": "45 min–1 h",
+    "getting_there": "MRT Blue Line to Hua Lamphong, exit 1, then 5 min on foot; it is at the eastern gate of Chinatown, so it joins easily onto a walk down Yaowarat Road.",
+    "cost": "About 100 THB for the Golden Buddha hall (some sources say 40 THB) plus about 100 THB for the museum floors; unconfirmed",
+    "best_time": "Daily about 08:00–17:00; the museum floors are closed on Mondays (so on Mon 28 Dec you see the Buddha but not the museum). Go at 08:00, before the tour buses. It is the best known place on this list.",
+    "coords": [13.738, 100.51365],
+    "commons_category": "Wat Traimit Witthayaram",
+    "photo_search": "Golden Buddha Wat Traimit",
+    "links": [
+      "https://en.wikipedia.org/wiki/Golden_Buddha_(statue)",
+      "https://www.atlasobscura.com/places/the-golden-buddha-of-wat-traimit-thailand",
+      "https://www.thaiholidayguide.com/attraction/wat-traimit-withayaram/"
+    ],
+    "video": {
+      "id": "pOAqtjJz9Yc",
+      "title": "Wat Traimit (Golden Buddha) Walking Tour | 4K Bangkok Walk",
+      "channel": "HP Walking Tours",
+      "shows": "A 2026 walk through the temple, up the marble hall and around the Golden Buddha.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-wat-chakrawat-crocodiles",
+    "region": "Bangkok",
+    "name": "Wat Chakrawat, the crocodile temple (Wat Sam Pluem)",
+    "area": "Chinatown, between Sampheng and the river",
+    "distance": "8–10 min walk from MRT Sam Yot or MRT Wat Mangkon",
+    "category": "History & temples",
+    "tags": ["temple", "unusual", "local", "quiet", "sacred"],
+    "blurb": "A large royal temple hidden in the wholesale lanes of Chinatown that keeps live crocodiles in a pond beside the monks' quarters. The tale told here is that a one-eyed crocodile called Ai Bod terrorised people along the river until it was caught, or took refuge under a monk's hut, and the monks kept it rather than kill it (accounts differ on when); its stuffed body is in a glass case above the pond where its successors lie today. A few steps away are a black-painted tower with gold patterns, a man-made rock grotto with a painted 'shadow of the Buddha', and the shrine of the general who rebuilt the temple.",
+    "why": "Crocodiles living in a monastery in the middle of Chinatown: a five-minute detour that hardly any visitor knows about.",
+    "touristiness": 1,
+    "time_needed": "30 min",
+    "getting_there": "MRT Blue Line to Sam Yot or Wat Mangkon, then walk 8–10 min to Chakkrawat Road; the entrance is a lane between shophouses, and the crocodile pond is towards the back of the compound. Easy to add to a Chinatown or Sampheng walk.",
+    "cost": "Free",
+    "best_time": "Daylight hours, about 08:00–18:00 (unconfirmed; one listing says the grounds never close). Open on all your dates.",
+    "coords": [13.74157, 100.50361],
+    "commons_category": "Wat Chakkrawat Ratchawat",
+    "photo_search": "Wat Chakkrawat crocodile Bangkok",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Chakkrawat",
+      "https://www.phuket101.net/bangkok/wat-chakrawat-the-crocodile-temple/",
+      "https://thailandmagazine.com/bangkok/temples/crocodile-temple/"
+    ],
+    "video": {
+      "id": "83Mzfs1UisU",
+      "title": "Bangkok's Crocodile Temple - Wat Chakrawat - Bangkok, Thailand Travel",
+      "channel": "Travsight",
+      "shows": "A short visit to the temple: the crocodile pond, the stuffed crocodile and the black tower.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-wat-prayun",
+    "region": "Bangkok",
+    "name": "Wat Prayun: the hollow white chedi and turtle mountain (Wat Prayurawongsawat)",
+    "area": "Thonburi, at the foot of Memorial Bridge",
+    "distance": "3 min walk from the Thonburi end of the Chao Phraya Sky Park; 15–20 min walk from MRT Sanam Chai",
+    "category": "History & temples",
+    "tags": ["temple", "unusual", "garden", "museum", "quiet", "river"],
+    "blurb": "A temple built in 1828 by the most powerful nobleman of his day on his coffee garden, with three odd things to see. The 60-metre white chedi is hollow: you duck through a low door and stand inside it, around a huge central pillar and old timber frame. Beside it is 'turtle mountain', a miniature rock mountain in a pond, said to be modelled on a lump of melted candle wax the king noticed, covered in doll-sized shrines and surrounded by hundreds of turtles. And a memorial of three upturned cannons recalls the opening party in 1836, when a cannon used to launch fireworks blew up and killed seven people; the American missionary Dr Dan Beach Bradley amputated a wounded monk's arm, which is counted as the first Western surgery in Siam.",
+    "why": "Strange stories at every turn, a chedi you can walk inside, and it is a three-minute walk from the Sky Park you rated 9.",
+    "touristiness": 2,
+    "time_needed": "1 h",
+    "getting_there": "Walk across the Chao Phraya Sky Park or Memorial Bridge to the Thonburi side; the white chedi is straight ahead. Or taxi from the Old Town, 10 min, about 70 THB.",
+    "cost": "Free (donation box for the chedi and museum; turtle food about 20 THB)",
+    "best_time": "Daily; sources give 08:00–17:00 up to 07:00–20:00 (unconfirmed), so go between 08:00 and 17:00 to be sure the chedi interior is open. Pair it with the Sky Park at sunset. Open on all your dates.",
+    "coords": [13.73679, 100.49542],
+    "commons_category": "Wat Prayurawongsawat",
+    "photo_search": "Wat Prayurawongsawat chedi Khao Mo",
+    "links": [
+      "https://en.wikipedia.org/wiki/Wat_Prayurawongsawat",
+      "https://www.tour-bangkok-legacies.com/wat-prayurawongsawas.html",
+      "https://www.thaiholidayguide.com/attraction/wat-prayurawongsawat-worawihan/"
+    ],
+    "video": {
+      "id": "c2rE2wtS5Oo",
+      "title": "The Best Bangkok Temple You Won't Visit - Wat Prayoon & Khao Mo | Bangkok, Thailand Travel",
+      "channel": "Travsight",
+      "shows": "Turtle mountain, the cannon memorial and the climb inside the white chedi.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-wat-kalayanamit",
+    "region": "Bangkok",
+    "name": "Wat Kalayanamit and its 15-metre indoor Buddha",
+    "area": "Thonburi riverside, opposite the flower market",
+    "distance": "3 min cross-river ferry from Atsadang (Ratchini) pier, near MRT Sanam Chai",
+    "category": "History & temples",
+    "tags": ["temple", "grand", "sacred", "river", "local"],
+    "blurb": "From the river it is just a very tall hall. Inside, a gilded seated Buddha more than 15 metres high and nearly 12 metres across the knees fills the building almost to the roof, so that you look up at it from between red pillars through incense smoke. King Rama III had it built in 1837 because he wanted Bangkok to have a riverside giant like the one in the lost capital of Ayutthaya; Chinese-Thai worshippers call it Sam Po Kong and come in crowds to shake fortune sticks. Outside hangs the largest bronze bell in Thailand.",
+    "why": "The biggest seated Buddha in central Bangkok, in a working temple with almost no foreign visitors, reached by a 5-baht ferry.",
+    "touristiness": 2,
+    "time_needed": "30–45 min",
+    "getting_there": "MRT Sanam Chai, walk 3–5 min to Atsadang (Ratchini) pier, then the cross-river ferry straight to the temple's own pier (about 5 THB). Or walk 10 min along the riverside path from Wat Prayun.",
+    "cost": "Free",
+    "best_time": "Daily about 07:00–17:00 (unconfirmed). Early morning is coolest and quietest. Open on all your dates; busier with worshippers on 31 Dec.",
+    "coords": [13.74009, 100.49124],
+    "commons_category": "Wat Kanlayanamit",
+    "photo_search": "Wat Kanlayanamit Buddha Bangkok",
+    "links": [
+      "https://www.thaiholidayguide.com/attraction/wat-kalayanamit-woramahawiharn/",
+      "https://renown-travel.com/temples/wat-kalayanamit.html",
+      "https://www.timeout.com/bangkok/attractions/wat-kalayanamitr"
+    ],
+    "video": {
+      "id": "Xm9yavQUqiA",
+      "title": "Wat Kalayanamit - has one of Thailand's biggest Buddha images",
+      "channel": "GoingToBangkok",
+      "shows": "A short 2026 clip of the hall and the giant Buddha inside.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-wat-intharawihan",
+    "region": "Bangkok",
+    "name": "Wat Intharawihan and the 32-metre standing Buddha (Luang Pho To)",
+    "area": "Bang Khun Phrom, north of Khao San",
+    "distance": "10 min by taxi from the Old Town; 10 min walk from Thewet pier",
+    "category": "History & temples",
+    "tags": ["temple", "grand", "sacred", "local", "night"],
+    "blurb": "A standing Buddha as tall as a ten-storey building, wedged into a back lane and covered in gold mosaic. It was begun in 1867 by Somdet To, the most revered monk in Thai history (the same monk who, in legend, tamed the ghost Mae Nak); he died at its feet a few years later with the statue only half built, and it was not finished until 1927, sixty years after it was started. Worshippers lay garlands and food offerings on its giant toes, and the topknot holds a relic of the Buddha sent from Sri Lanka.",
+    "why": "The scale is a shock when it appears above the rooftops, the sixty-year story is a good one, and it is ten minutes from Khao San with a fraction of the visitors.",
+    "touristiness": 2,
+    "time_needed": "30–45 min",
+    "getting_there": "Taxi or tuk-tuk from Khao San or the Old Town, 10 min, about 60–80 THB (agree a price and refuse any 'special stop'); or Chao Phraya Express boat to Thewet pier and walk 10 min. The entrance is on Wisut Kasat Road.",
+    "cost": "Free (some sources report a 40 THB fee for foreigners; unconfirmed)",
+    "best_time": "Most sources say daily 08:30–20:00, others 06:00–18:00 (unconfirmed). Late afternoon into dusk is best, when the statue is lit. Open on all your dates.",
+    "coords": [13.76681, 100.50298],
+    "commons_category": "Laung Pho To, Wat Intharawihan",
+    "photo_search": "Wat Intharawihan standing Buddha",
+    "links": [
+      "https://renown-travel.com/temples/wat-intharawihan.html",
+      "https://www.atlasobscura.com/places/the-standing-buddha",
+      "https://www.thaiholidayguide.com/attraction/wat-indharawihan/"
+    ],
+    "video": {
+      "id": "lbT9G1AaFKc",
+      "title": "🙏 Wat Intharawihan Walking Tour | Home of the Giant Standing Buddha in Bangkok 🇹🇭 Part 1",
+      "channel": "Charlie Walking Tours",
+      "shows": "A 2025 walking tour of the temple and around the base of the standing Buddha.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-sanam-chai-mrt",
+    "region": "Bangkok",
+    "name": "Sanam Chai MRT, the throne-hall metro station (and its three neighbours)",
+    "area": "Old Town (Rattanakosin), beside Wat Pho",
+    "distance": "On the MRT Blue Line; 5 min walk from Wat Pho",
+    "category": "Architecture",
+    "tags": ["modern-architecture", "unusual", "grand", "museum"],
+    "blurb": "A metro station deep under the royal quarter, designed by a National Artist to look like a palace audience hall: rows of red-and-gold columns, a stencilled ceiling and chandeliers above the ticket gates. When engineers dug it they hit the brick foundations of old princes' palaces, and a small free display in the station shows what they found. From here the line runs under the Chao Phraya, and the next stations each have their own design: golden swans at Itsaraphap, old shophouse fronts at Sam Yot, and dragons in red and gold at Wat Mangkon.",
+    "why": "A jaw-drop for the price of a metro ticket, and you will need this line anyway for Wat Pho, Chinatown and Wat Arun.",
+    "touristiness": 3,
+    "time_needed": "20–40 min, including a ride through the other stations",
+    "getting_there": "MRT Blue Line to Sanam Chai; the grand hall is the concourse level between the platforms and exit 1 (Museum Siam). To see all four, ride Itsaraphap – Sanam Chai – Sam Yot – Wat Mangkon and step out at each (trains every few minutes).",
+    "cost": "Metro fare only, 17–45 THB per ride",
+    "best_time": "Trains run about 06:00–24:00 daily, including public holidays. Avoid 07:30–09:00 and 17:00–19:00 for emptier photos.",
+    "coords": [13.74433, 100.49462],
+    "commons_category": "Sanam Chai MRT Station",
+    "photo_search": "Sanam Chai MRT station interior",
+    "links": [
+      "https://en.wikipedia.org/wiki/Sanam_Chai_MRT_station",
+      "https://www.khaosodenglish.com/life/arts/2026/08/28/beneath-bangkoks-subway-the-ancient-palace-foundations-found-at-sanam-chai/",
+      "https://nationthailand.com/life/travel/40046898"
+    ],
+    "video": {
+      "id": "59A35uRGkUQ",
+      "title": "The Most Beautiful MRT Station Sanam Chai MRT Blue Line Bangkok Thailand",
+      "channel": "Explore Thailand",
+      "shows": "A one-minute 2026 look at the columned concourse and ceiling.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-kukrit-house",
+    "region": "Bangkok",
+    "name": "M.R. Kukrit's Heritage Home",
+    "area": "Sathorn",
+    "distance": "10–12 min walk from BTS Chong Nonsi",
+    "category": "Museums & art",
+    "tags": ["garden", "quiet", "museum", "unusual", "local"],
+    "blurb": "The home of a man with one of the oddest careers in politics. Kukrit Pramoj, a great-grandson of King Rama II, newspaper founder and novelist, was hired as cultural adviser on the 1963 Hollywood film 'The Ugly American' and ended up playing the prime minister of a fictional Southeast Asian country opposite Marlon Brando; twelve years later he became the real Prime Minister of Thailand. His house is five antique teak stilt houses that he bought in the central plains, took apart and rebuilt here around a formal garden and lotus pond, still furnished with his books, dance masks and antiques, in the shadow of Sathorn's office towers.",
+    "why": "A crazy true story, and a calm, unguided wander through old teak houses that the tour groups going to Jim Thompson's never see.",
+    "touristiness": 1,
+    "time_needed": "45 min–1 h",
+    "getting_there": "BTS Silom line to Chong Nonsi, exit 2, then walk 10–12 min south down Narathiwat Road and left into Soi Phra Phinit (Narathiwat Soi 7); or a 5-min taxi from Silom or Sathorn.",
+    "cost": "50 THB",
+    "best_time": "Time Out lists daily 10:00–16:00, but another listing says weekends and public holidays only (unconfirmed; call 02 286 8185 to check). Safest days for you: Sun 27 Dec or the public holiday Thu 31 Dec.",
+    "coords": [13.71978, 100.53362],
+    "commons_category": "M.R. Kukrit's Heritage Home",
+    "photo_search": "Kukrit Heritage Home Bangkok",
+    "links": [
+      "https://en.wikipedia.org/wiki/M.R._Kukrit%27s_House",
+      "https://en.wikipedia.org/wiki/Kukrit_Pramoj",
+      "https://www.timeout.com/bangkok/museums/kukrits-heritage-home"
+    ],
+    "video": {
+      "id": "ch6m_fA_JNc",
+      "title": "บ้านนายกคนที่ 13 ม.ร.ว คึกฤทธิ์ ปราโมช",
+      "channel": "Zoom Tour",
+      "shows": "A 2025 room-by-room tour of the teak houses and garden (narration in Thai).",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-dusit-central-park-roof",
+    "region": "Bangkok",
+    "name": "Dusit Central Park Roof Park (Suan Dusit Arun)",
+    "area": "Silom, facing Lumphini Park",
+    "distance": "Connected to MRT Si Lom and BTS Sala Daeng",
+    "category": "Nature & views",
+    "tags": ["viewpoint", "skyline", "garden", "modern-architecture", "sunset", "night"],
+    "blurb": "A free public park of about 11,000 square metres stepped up the roof of a new shopping centre, from the 4th to the 7th floor, opened in September 2025 on the site of the old Dusit Thani hotel. Lawns, trees and walkways climb to lookouts that face straight over Lumphini Park, so the park's treetops and lake run into a wall of towers behind. After dark the whole skyline lights up around you, and in December the park has had Christmas lights.",
+    "why": "A new, free, open-air skyline view in the middle of the city: the same kind of place as the Chao Phraya Sky Park you rated 9, with no bar and no ticket.",
+    "touristiness": 3,
+    "time_needed": "45 min–1 h",
+    "getting_there": "MRT Si Lom or BTS Sala Daeng, both linked to the Central Park mall; take the escalators to the 6th floor and walk out onto the park. Outside mall hours there are separate lifts to the park.",
+    "cost": "Free (a few terraces are reserved for hotel guests and residents)",
+    "best_time": "Daily 06:00–22:00 as announced at opening (hours on 31 Dec unconfirmed). Arrive 45 minutes before sunset (about 17:55 in late December) and stay for the lights.",
+    "coords": [13.72832, 100.53781],
+    "commons_category": "Dusit Arun at Dusit Central Park",
+    "photo_search": "Dusit Central Park roof park",
+    "links": [
+      "https://www.khaosodenglish.com/sustain/2025/08/20/thailands-largest-urban-roof-park-opens-at-dusit-central-park/",
+      "https://thethaiger.com/guides/best-of/lifestyle/dusit-central-park-bangkok-rooftop-garden-silom",
+      "https://www.timeout.com/asia/things-to-do/central-park-bangkok-how-to-experience-thailands-largest-rooftop-lifestyle-park-from-day-to-night"
+    ],
+    "video": {
+      "id": "BRNdFr-nsds",
+      "title": "4K HDR | The Most Beautiful Rooftop Park in Bangkok | Dusit Central Park | Thailand 2025",
+      "channel": "VISUAL THAILAND",
+      "shows": "A walk up through every level of the roof park, with the views over Lumphini Park and the skyline.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-wat-thammamongkhon",
+    "region": "Bangkok",
+    "name": "Wat Thammamongkhon: Bangkok's tallest chedi and the Canadian jade Buddha (Wat Dhammamongkol)",
+    "area": "Punnawithi, Sukhumvit Soi 101",
+    "distance": "10 min walk from BTS Punnawithi (4 stops past Ekkamai)",
+    "category": "History & temples",
+    "tags": ["temple", "unusual", "grand", "viewpoint", "quiet", "local"],
+    "blurb": "A 95-metre square tower with a chedi on top, the tallest in Bangkok, finished in 1985; a lift goes to the 10th floor, where a dusty museum of monks' fans and scriptures leads up to a chapel lined with mirror tiles inside the spire. The stranger half is next door. In 1987 the abbot dreamed of a giant jade Buddha, and his followers tracked down a huge boulder of nephrite jade in the mountains of British Columbia through a Canadian jade-mining company; it was carved by Italian sculptors into a dark green Buddha, finished in 1994, with a goddess Guanyin cut from the leftover piece. It sits in its own domed hall lined with bronze panels.",
+    "why": "A temple tower you ride a lift up, plus a jade Buddha with a Canadian riverbed in its backstory, and no other tourists.",
+    "touristiness": 1,
+    "time_needed": "1 h",
+    "getting_there": "BTS Sukhumvit line to Punnawithi (about 8 min from Ekkamai, 22–25 min from Siam), then walk 10 min or take a motorbike taxi (about 15 THB) up Sukhumvit Soi 101.",
+    "cost": "Free",
+    "best_time": "Listed as about 06:00–18:00 daily, but hours may differ by building and public access to the upper floors of the tower is unconfirmed; go on a weekday morning or mid-afternoon and ask at the base. Open on all your dates as far as known.",
+    "coords": [13.68809, 100.61545],
+    "commons_category": "",
+    "photo_search": "Wat Dhammamongkol Bangkok",
+    "links": [
+      "https://bangkokforvisitors.com/temples/wat-dhammamongkol/",
+      "https://www.buddhanet.net/wat_m4",
+      "https://www.lovethailand.org/travel/en/17-Bangkok/913-Wat-Thamma-Mongkhol.html"
+    ],
+    "video": {
+      "id": "9ytLfIu6mxg",
+      "title": "The World’s Biggest Jade Buddha at Wat Dhammamongkol, Bangkok, Thailand",
+      "channel": "English Meditation by the Willpower Institute",
+      "shows": "The jade Buddha and its hall, with the story of how the stone was found and carved.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-chee-chin-khor-pagoda",
+    "region": "Bangkok",
+    "name": "Chee Chin Khor pagoda",
+    "area": "Khlong San riverside, opposite Talat Noi",
+    "distance": "Cross-river ferry from Si Phraya pier, then 10 min walk; or 10–12 min walk from BTS Gold Line Khlong San",
+    "category": "Nature & views",
+    "tags": ["viewpoint", "skyline", "river", "sacred", "quiet", "unusual"],
+    "blurb": "An eight-storey Chinese pagoda in green, red and gold standing right on the bank of the Chao Phraya, built in 2001 by a Chinese-Thai charity best known for giving free coffins to the poor. Each floor holds a different set of gods in granite and bronze, and from the upper windows you look across the water to the towers of Bang Rak and Silom. You have probably seen it from a river boat without knowing you could go in.",
+    "why": "A photogenic riverside pagoda with a skyline view and nobody else there; included for the view, not for a big story.",
+    "touristiness": 1,
+    "time_needed": "30–45 min",
+    "getting_there": "Cross-river ferry from Si Phraya pier (beside River City) to Khlong San pier, about 5 THB, then walk 10 min along Somdet Chao Phraya Road to Soi 17. Or BTS Gold Line to Khlong San and walk 10–12 min.",
+    "cost": "Free (donations welcome)",
+    "best_time": "Daily; sources give 08:00–16:30 or 08:30–16:00 (unconfirmed). Sources also disagree on whether visitors may climb the pagoda (two say yes, one says no), so ask at the hall. Go mid-afternoon for light on the skyline. Open on all your dates as far as known.",
+    "coords": [13.73374, 100.50861],
+    "commons_category": "Chee Chin Khor Foundation",
+    "photo_search": "Chee Chin Khor pagoda Bangkok",
+    "links": [
+      "https://bangkokforvisitors.com/thonburi/cheechin/",
+      "https://www.phuket101.net/bangkok/che-chin-khor-temple/",
+      "https://www.touristbangkok.com/che-chin-khor-temple/"
+    ],
+    "video": {
+      "id": "cdBGmL_OGP8",
+      "title": "Off the Tourist Path - Explore Chee Chin Khor Sino-Thai Temple | Bangkok, Thailand Travel",
+      "channel": "Travsight",
+      "shows": "A walk through the temple halls and the riverside pagoda.",
+      "start": 0
+    }
+  },
+  {
+    "id": "bkk-d-snake-farm",
+    "region": "Bangkok",
+    "name": "The Red Cross Snake Farm (Queen Saovabha Memorial Institute)",
+    "area": "Rama IV Road, between Silom and Siam",
+    "distance": "10 min walk from MRT Sam Yan or MRT Si Lom / BTS Sala Daeng",
+    "category": "Museums & art",
+    "tags": ["unusual", "museum", "adventure", "local"],
+    "blurb": "A working antivenom laboratory in the middle of the business district that has kept venomous snakes since 1923, when it opened as only the second snake farm in the world. It grew out of an institute founded after a young Thai princess died of rabies in 1911. On weekdays at 11:00 staff pin cobras and kraits by hand and squeeze their venom into glass cups in front of you, and in the afternoon handlers bring king cobras, vipers and pythons out onto an open floor a couple of metres from the seats. A museum upstairs explains how the venom becomes the antivenom used across Thailand.",
+    "why": "A hundred-year-old oddity with a real purpose: you watch venom being taken from a cobra a few steps from the Silom skyscrapers.",
+    "touristiness": 3,
+    "time_needed": "1.5–2 h",
+    "getting_there": "MRT Sam Yan (exit 2) or MRT Si Lom / BTS Sala Daeng, then walk about 10 min along Rama IV Road to the corner of Henri Dunant Road. It is 10 minutes on foot from the Dusit Central Park roof park.",
+    "cost": "200 THB adults (Time Out lists a higher foreigner price; unconfirmed)",
+    "best_time": "Mon–Fri 09:30–15:30, with venom extraction at 11:00 and the snake-handling show at 14:30; weekends and public holidays 09:30–13:00, handling show at 11:00 only. For you: Mon 28, Tue 29 or Wed 30 Dec for the full programme (arrive by 10:30); Sun 27 and Thu 31 Dec are short days. Holiday timetable unconfirmed.",
+    "coords": [13.73237, 100.53268],
+    "commons_category": "",
+    "photo_search": "Queen Saovabha Memorial Institute snake farm",
+    "links": [
+      "https://www.atlasobscura.com/places/queen-saovabha-memorial-institute",
+      "https://www.thaiholidayguide.com/attraction/snake-farm-queen-saovabha-memorial-institute/",
+      "https://www.lonelyplanet.com/points-of-interest/queen-saovabha-memorial-institute/407330"
+    ],
+    "video": {
+      "id": "CPYwlMutDgs",
+      "title": "Bangkok Snake Farm 2026 🇹🇭 One of the World’s Most Extraordinary Snake Farms • 4K HDR",
+      "channel": "Window to Thailand",
+      "shows": "A full 2026 visit: the snake enclosures, the museum and the live handling show.",
+      "start": 0
+    }
+  }
+]
