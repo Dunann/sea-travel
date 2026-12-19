@@ -50,7 +50,10 @@ def main():
             print(f"  ! missing {f}")
             continue
         kept = 0
+        vpath = SRC / ("videos-" + f)
+        videos = json.load(open(vpath, encoding="utf-8")) if vpath.exists() else {}
         for p in json.load(open(path, encoding="utf-8")):
+            p["video"] = videos.get(p.get("id"))
             missing = [k for k in REQUIRED if not p.get(k)]
             n = norm(p.get("name", ""))
             if missing:
@@ -84,7 +87,8 @@ def main():
 
     (PAGE / "places.json").write_text(json.dumps(places, ensure_ascii=False, indent=1), encoding="utf-8")
     size = sum(i.stat().st_size for i in OUT_IMAGES.glob("*.jpg")) / 1e6
-    print(f"total: {len(places)} places | images {size:.1f} MB")
+    with_video = sum(1 for p in places if p.get("video"))
+    print(f"total: {len(places)} places | {with_video} with video | images {size:.1f} MB")
 
 
 if __name__ == "__main__":
