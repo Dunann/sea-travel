@@ -1,0 +1,78 @@
+{
+ "sr-d-techo-peace-museum": [
+  {
+   "image": "images/discover/sr-d-techo-peace-museum.jpg",
+   "image_credit": "មរតក និងរឿងរ៉ាវ | Heritage & Stories KH, video still, https://www.youtube.com/watch?v=ZvJDgdDOOBA"
+  }
+ ],
+ "sr-d-sihanouk-angkor-museum": [
+  {
+   "image": "images/discover/sr-d-sihanouk-angkor-museum.jpg",
+   "image_credit": "Sumsooth, video still, https://www.youtube.com/watch?v=xEbVt5JM7vU"
+  },
+  {
+   "image": "images/discover/sr-d-sihanouk-angkor-museum-2.jpg",
+   "image_credit": "Sumsooth, video still, https://www.youtube.com/watch?v=xEbVt5JM7vU"
+  }
+ ],
+ "sr-d-prampil-loveng-buddha": [
+  {
+   "image": "images/discover/sr-d-prampil-loveng-buddha.jpg",
+   "image_credit": "Ancient Heritages, video still, https://www.youtube.com/watch?v=DWweOyzmOsg"
+  },
+  {
+   "image": "images/discover/sr-d-prampil-loveng-buddha-2.jpg",
+   "image_credit": "Ancient Heritages, video still, https://www.youtube.com/watch?v=DWweOyzmOsg"
+  }
+ ],
+ "sr-d-banteay-thom": [
+  {
+   "image": "images/discover/sr-d-banteay-thom.jpg",
+   "image_credit": "Deo Entity, video still, https://www.youtube.com/watch?v=7-0f32SyVqY"
+  }
+ ],
+ "sr-d-kampong-phluk": [
+  {
+   "image": "images/discover/sr-d-kampong-phluk.jpg",
+   "image_credit": "PsamatheM, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:03-Kampong_Phluk-nX-15.jpg"
+  },
+  {
+   "image": "images/discover/sr-d-kampong-phluk-2.jpg",
+   "image_credit": "The Silent Rider, video still, https://www.youtube.com/watch?v=f_int8uz84w"
+  },
+  {
+   "image": "images/discover/sr-d-kampong-phluk-3.jpg",
+   "image_credit": "PsamatheM, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:03-Kampong_Phluk-nX-59.jpg"
+  },
+  {
+   "image": "images/discover/sr-d-kampong-phluk-4.jpg",
+   "image_credit": "Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Houses_on_the_water_in_Kampong_Phlouk.jpg"
+  },
+  {
+   "image": "images/discover/sr-d-kampong-phluk-5.jpg",
+   "image_credit": "Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20171129_Boys_in_Kampong_Phlouk_5838_DxO.jpg"
+  }
+ ],
+ "sr-d-srah-damrei": [
+  {
+   "image": "images/discover/sr-d-srah-damrei.jpg",
+   "image_credit": "Khmer temples and relaxing, video still, https://www.youtube.com/watch?v=AUxS51F5_AU"
+  }
+ ],
+ "sr-d-peung-komnou": [
+  {
+   "image": "images/discover/sr-d-peung-komnou.jpg",
+   "image_credit": "Ancient Heritages, video still, https://www.youtube.com/watch?v=MNqpvM2NoZY"
+  }
+ ],
+ "sr-d-banteay-ampil": [
+  {
+   "image": "images/discover/sr-d-banteay-ampil.jpg",
+   "image_credit": "Global Walks, video still, https://www.youtube.com/watch?v=eVJS-0Qkrqc"
+  },
+  {
+   "image": "images/discover/sr-d-banteay-ampil-2.jpg",
+   "image_credit": "Global Walks, video still, https://www.youtube.com/watch?v=eVJS-0Qkrqc"
+  }
+ ]
+}

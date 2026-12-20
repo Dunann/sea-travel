@@ -37,7 +37,8 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.25fr) min
 .photo{position:relative;background:#111;overflow:hidden}
 .slides{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .slides::-webkit-scrollbar{display:none}
-.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block;scroll-snap-align:start;scroll-snap-stop:always}
+.slides>*{flex:0 0 100%;width:100%;height:100%;display:block;scroll-snap-align:start;scroll-snap-stop:always}
+.slides img{object-fit:cover}
 .slides img.tall{object-fit:contain}
 .arrow{position:absolute;top:50%;width:46px;height:46px;margin-top:-23px;border-radius:50%;border:1px solid rgba(246,244,238,.5);background:rgba(20,24,24,.6);color:#f6f4ee;display:grid;place-content:center;padding:0}
 .arrow svg{width:22px;height:22px}.arrow[hidden]{display:none}
@@ -161,7 +162,8 @@ const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } ca
 const st = id => state[id] || {};
 const shortTime = d => { const m = String(d || "").match(/\d+\s?h(?:\s?\d+)?|\d+(?:[–-]\d+)?\s?min/); return m ? m[0] + " away" : "nearby"; };
 const pool = () => places.filter(p => (city === "All" || p.region === city) && (!nearOnly || p.near));
-const photosOf = p => [{ image: p.image, image_credit: p.image_credit }].concat(Array.isArray(p.photos) ? p.photos : []);
+// a place's photos: its main photo, then the frames of its "more" picture (the extra photos stacked in one file)
+const photosOf = p => [{ image: p.image, image_credit: p.image_credit }].concat(p.more && Array.isArray(p.more.frames) ? p.more.frames : []);
 function saveLocal() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
 function setSync(t, warn) { const el = $("sync"); if (!el) return; el.textContent = t; el.classList.toggle("warn", !!warn); }
 let syncText = ["choices save in this browser until the page connects", true];
@@ -219,7 +221,8 @@ function render() {
   const toggle = (k, val) => (k === "saved" ? !!r.saved : r.reaction === val) ? "true" : "false";
   $("main").innerHTML = `
   <section class="photo">
-    <div class="slides" id="slides">${photos.map((ph, i) => `<img src="${esc(ph.image)}" alt="${esc(p.name)}${i ? ", photo " + (i + 1) : ""}"${i ? ' loading="lazy"' : ""}>`).join("")}</div>
+    <div class="slides" id="slides"><img src="${esc(p.image)}" alt="${esc(p.name)}">${photos.slice(1).map((f, i) =>
+      `<svg viewBox="0 ${Number(f.y)} ${Number(f.w)} ${Number(f.h)}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(p.name)}, photo ${i + 2}"><image width="${Number(p.more.size[0])}" height="${Number(p.more.size[1])}"/></svg>`).join("")}</div>
     ${photos.length > 1 ? `<button class="arrow" id="pPrev" type="button" aria-label="Previous photo" title="Previous photo (Shift+P)">${ICON.left}</button>
     <button class="arrow" id="pNext" type="button" aria-label="Next photo" title="Next photo (P)">${ICON.right}</button>
     <div class="dots" id="dots">${photos.map(() => "<i></i>").join("")}</div>` : ""}
@@ -263,10 +266,14 @@ function render() {
   if (photoAt) slides.scrollLeft = photoAt * slides.clientWidth;   // keep the same photo after Like, Save or Pass
   slides.onscroll = () => { if (Date.now() < stepUntil) return; const i = Math.round(slides.scrollLeft / (slides.clientWidth || 1)); if (i !== photoAt) { photoAt = i; markPhoto(); } };
   // a tall photo in a wide frame would lose its top and bottom (a statue's head), so show it whole instead
-  slides.querySelectorAll("img").forEach(im => {
-    const fit = () => im.classList.toggle("tall", im.naturalWidth / im.naturalHeight < 0.87 * slides.clientWidth / (slides.clientHeight || 1));
-    im.complete && im.naturalWidth ? fit() : im.addEventListener("load", fit);
-  });
+  const frame = slides.clientWidth / (slides.clientHeight || 1);
+  const main = slides.querySelector("img");
+  const fit = () => main.classList.toggle("tall", main.naturalWidth / main.naturalHeight < 0.87 * frame);
+  // the extra photos are frames of one stacked picture; fetch it once the main photo is in
+  const more = () => slides.querySelectorAll("svg image").forEach(im => im.setAttribute("href", p.more.image));
+  if (main.complete) { if (main.naturalWidth) fit(); more(); }
+  else { main.addEventListener("load", () => { fit(); more(); }); main.addEventListener("error", more); }
+  photos.slice(1).forEach((f, i) => { if (f.w / f.h < 0.87 * frame) slides.children[i + 1].setAttribute("preserveAspectRatio", "xMidYMid meet"); });
   if ($("pPrev")) { $("pPrev").onclick = () => stepPhoto(-1); $("pNext").onclick = () => stepPhoto(1); }
   markPhoto();
   $("nope").onclick = () => react("dislike");

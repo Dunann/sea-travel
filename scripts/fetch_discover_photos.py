@@ -12,6 +12,10 @@ For a place with no main photo yet, the first pick becomes the main photo, <id>.
 Optional second pass for places that found little (simpler Commons searches; a query written "ov:words" searches Openverse):
     python scripts/fetch_discover_photos.py extra <work_dir> <queries.json>
 
+Places with no photo yet also get up to four frames from their YouTube video as last-resort candidates.
+To add those frames to places searched earlier:
+    python scripts/fetch_discover_photos.py stills <work_dir> <place id> [place id ...]
+
 All requests go through one slow queue, because Commons rate-limits parallel callers.
 """
 import html
@@ -29,7 +33,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "research" / "discover"
 # batch 1 files already have a main photo; the "-city" batch gets its main photo here too
-SETS = [f"{c}{batch}" for batch in ("", "-city", "-photo") for c in ("kl", "bangkok", "chiang-mai", "siem-reap")]
+SETS = [f"{c}{batch}" for batch in ("", "-city", "-photo", "-more") for c in ("kl", "bangkok", "chiang-mai", "siem-reap")]
 API = "https://commons.wikimedia.org/w/api.php"
 SESSION = requests.Session()
 SESSION.headers["User-Agent"] = "TripPhotoFetch/1.0 (personal trip planning script; python-requests)"
@@ -152,6 +156,37 @@ def find_candidates(place):
     return list(by_title.values()), picked_cats
 
 
+def video_of(place, set_name):
+    """The place's YouTube video: inline, or from videos-<set>.json for batch 1."""
+    if place.get("video"):
+        return place["video"]
+    vpath = SRC / f"videos-{set_name}.json"
+    return json.load(open(vpath, encoding="utf-8")).get(place["id"]) if vpath.exists() else None
+
+
+def add_stills(place, set_name, kept, folder):
+    """Add frames from the place's video as last-resort candidates (not free-licensed; credited to the channel)."""
+    video = video_of(place, set_name)
+    if not video or not re.fullmatch(r"[\w-]{11}", video.get("id", "")):
+        return 0
+    page = f"https://www.youtube.com/watch?v={video['id']}"
+    if any(c["page"] == page for c in kept):
+        return 0
+    added = 0
+    for name in ("maxres1", "maxres2", "maxres3", "maxresdefault"):   # three frames from the video, then its cover
+        url = f"https://i.ytimg.com/vi/{video['id']}/{name}.jpg"
+        r = get(url)
+        if r.status_code != 200 or len(r.content) < 15_000:
+            continue
+        n = len(kept) + 1
+        (folder / f"{n}.jpg").write_bytes(r.content)
+        kept.append({"n": n, "title": f"Video still ({name}) from: {video.get('title', '')}"[:110], "thumb": url, "full": url,
+                     "page": page, "artist": (video.get("channel") or "YouTube")[:80], "license": "video still",
+                     "source": "video still"})
+        added += 1
+    return added
+
+
 def contact_sheet(place, cands, folder, sheet_path):
     """Main photo (tile 0) plus numbered candidates, 4 per row."""
     tile_w, tile_h, cols = 400, 300, 4
@@ -198,6 +233,8 @@ def candidates(work, sets):
                 c["n"] = len(kept) + 1
                 (folder / f"{c['n']}.jpg").write_bytes(r.content)
                 kept.append(c)
+            if not place.get("image"):   # places with no photo yet may fall back on a frame from their video
+                add_stills(place, city, kept, folder)
             (folder / "candidates.json").write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
             sheets = work / "sheets" / city
             sheets.mkdir(parents=True, exist_ok=True)
@@ -269,6 +306,25 @@ def extra(work, args):
         print(f"{pid}: +{added} (now {len(kept)})")
 
 
+def stills(work, ids):
+    """Add video stills to places that already went through the search (place ids given on the command line)."""
+    for st in SETS:
+        if not (SRC / f"{st}.json").exists():
+            continue
+        for place in json.load(open(SRC / f"{st}.json", encoding="utf-8")):
+            if place["id"] not in ids:
+                continue
+            folder = work / "cand" / place["id"]
+            folder.mkdir(parents=True, exist_ok=True)
+            path = folder / "candidates.json"
+            kept = json.load(open(path, encoding="utf-8")) if path.exists() else []
+            added = add_stills(place, st, kept, folder)
+            path.write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
+            (work / "sheets" / st).mkdir(parents=True, exist_ok=True)
+            contact_sheet(place, kept, folder, work / "sheets" / st / f"{place['id']}.jpg")
+            print(f"{place['id']}: +{added} stills (now {len(kept)})")
+
+
 def download(work, sets):
     out_dir = ROOT / "images" / "discover"
     for city in sets:
@@ -306,4 +362,4 @@ def download(work, sets):
 
 if __name__ == "__main__":
     mode, work = sys.argv[1], Path(sys.argv[2])
-    {"candidates": candidates, "download": download, "extra": extra}[mode](work, sys.argv[3:] or SETS)
+    {"candidates": candidates, "download": download, "extra": extra, "stills": stills}[mode](work, sys.argv[3:] or SETS)

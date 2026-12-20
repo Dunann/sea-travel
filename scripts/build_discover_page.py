@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "research" / "discover"
 PAGE = ROOT / "discover-page"
 OUT_IMAGES = PAGE / "images"
-# batch 1, the in-city batch, then the photography batch (giants looming over ordinary scenes)
+# batch 1, the in-city batch, the photography batch (giants looming over ordinary scenes), then the big batch
 CITY_FILES = ["kl", "bangkok", "chiang-mai", "siem-reap"]
-FILES = [f"{c}{batch}.json" for batch in ("", "-city", "-photo") for c in CITY_FILES]
+FILES = [f"{c}{batch}.json" for batch in ("", "-city", "-photo", "-more") for c in CITY_FILES]
 MAX_WIDTH = 1400        # main photo
 EXTRA_WIDTH = 1280      # other slideshow photos
 REQUIRED = ["id", "region", "name", "blurb", "why", "coords", "image", "image_credit", "links", "distance", "tags"]
@@ -37,19 +37,73 @@ def km_between(a, b):
     return 6371 * math.hypot(lat, lon)
 
 
-def compress(src: Path, dest: Path, max_width: int = MAX_WIDTH) -> bool:
+def compress(src: Path, dest: Path, max_width: int = MAX_WIDTH, crop=None, trim: bool = False) -> bool:
+    """Shrink a photo into the page folder.
+
+    crop: optional [left, top, right, bottom] as fractions of the picture, to cut off captions.
+    trim: cut off black bars at the edges (video stills often have them).
+    """
     if dest.exists() and dest.stat().st_mtime >= src.stat().st_mtime:
         return True
+    im = prepare(src, max_width, crop, trim)
+    if im is None:
+        return False
+    im.save(dest, "JPEG", quality=78, optimize=True, progressive=True)
+    return True
+
+
+def prepare(src: Path, max_width: int, crop=None, trim: bool = False):
+    """Open a photo, cut it as asked and shrink it. Returns None for a broken file."""
     try:
         with Image.open(src) as im:
             im = im.convert("RGB")
+            if crop:
+                w, h = im.size
+                im = im.crop((round(crop[0] * w), round(crop[1] * h), round(crop[2] * w), round(crop[3] * h)))
+            if trim:
+                box = im.convert("L").point(lambda v: 255 if v > 28 else 0).getbbox()
+                if box and (box[2] - box[0]) * (box[3] - box[1]) < 0.94 * im.width * im.height:
+                    im = im.crop(box)
             if im.width > max_width:
                 im = im.resize((max_width, round(im.height * max_width / im.width)), Image.LANCZOS)
-            im.save(dest, "JPEG", quality=78, optimize=True, progressive=True)
-        return True
+            return im
     except Exception as e:  # broken download, HTML error page, etc.
         print(f"  ! bad image {src.name}: {e}")
-        return False
+        return None
+
+
+def pack_extras(place_id: str, extra: list, crops: dict):
+    """Stack a place's extra photos into one tall picture, <id>-x.jpg.
+
+    A page may hold at most 512 files, so each place gets two: its main photo and this stack.
+    Returns {"image", "size": [width, height], "frames": [{"y", "w", "h", "image_credit"}]} or None.
+    """
+    sources = [(ROOT / ph["image"], ph["image_credit"]) for ph in extra]
+    sources = [(src, credit) for src, credit in sources if src.exists() and src.stat().st_size >= 30_000]
+    if not sources:
+        return None
+    dest = OUT_IMAGES / f"{place_id}-x.jpg"
+    meta = OUT_IMAGES / f"{place_id}-x.json"   # what the stack was built from, so unchanged places are skipped
+    key = [[src.name, src.stat().st_mtime, crops.get(src.name)] for src, _ in sources]
+    if dest.exists() and meta.exists():
+        saved = json.load(open(meta, encoding="utf-8"))
+        if saved["key"] == key:
+            return saved["extra"]
+    frames, y = [], 0
+    for src, credit in sources:
+        im = prepare(src, EXTRA_WIDTH, crops.get(src.name), "video still" in credit)
+        if im is not None:
+            frames.append((im, {"y": y, "w": im.width, "h": im.height, "image_credit": credit}))
+            y += im.height
+    if not frames:
+        return None
+    stack = Image.new("RGB", (max(im.width for im, _ in frames), y), "#111")
+    for im, f in frames:
+        stack.paste(im, (0, f["y"]))
+    stack.save(dest, "JPEG", quality=78, optimize=True, progressive=True)
+    extra_data = {"image": "images/" + dest.name, "size": list(stack.size), "frames": [f for _, f in frames]}
+    meta.write_text(json.dumps({"key": key, "extra": extra_data}), encoding="utf-8")
+    return extra_data
 
 
 def norm(name: str) -> str:
@@ -69,6 +123,9 @@ def main():
         tpath = SRC / f"photo-tips-{c}.json"
         if tpath.exists():
             tips.update(json.load(open(tpath, encoding="utf-8")))
+
+    crops_path = SRC / "crops.json"   # picture file name -> [left, top, right, bottom] fractions to keep
+    crops = json.load(open(crops_path, encoding="utf-8")) if crops_path.exists() else {}
 
     places, seen_ids, seen_names = [], set(), set()
     for f in FILES:
@@ -103,15 +160,10 @@ def main():
                 print(f"  ! no usable photo for {p['id']}")
                 continue
             dest = OUT_IMAGES / (p["id"] + ".jpg")
-            if not compress(src, dest):
+            if not compress(src, dest, crop=crops.get(dest.name), trim="video still" in p["image_credit"]):
                 continue
             p["image"] = "images/" + dest.name
-            p["photos"] = []
-            for ph in extra:
-                esrc = ROOT / ph["image"]
-                edest = OUT_IMAGES / esrc.name
-                if esrc.exists() and esrc.stat().st_size >= 30_000 and compress(esrc, edest, EXTRA_WIDTH):
-                    p["photos"].append({"image": "images/" + edest.name, "image_credit": ph["image_credit"]})
+            p["more"] = pack_extras(p["id"], extra, crops)
             centre, limit = CENTRES[p["region"]]
             p["km"] = round(km_between(centre, p["coords"]), 1)
             # every place in a "-city" file was researched as in-city (some sit at a rail station further out)
@@ -125,19 +177,23 @@ def main():
         print(f"{f}: {kept} places")
 
     # remove photos of places that were dropped
-    keep = {Path(ph["image"]).name for p in places for ph in [p] + p["photos"]}
-    for img in OUT_IMAGES.glob("*.jpg"):
+    keep = {p["id"] + ".jpg" for p in places} | {p["id"] + "-x.jpg" for p in places if p["more"]}
+    keep |= {name.replace(".jpg", ".json") for name in keep if name.endswith("-x.jpg")}
+    for img in list(OUT_IMAGES.glob("*.jpg")) + list(OUT_IMAGES.glob("*.json")):
         if img.name not in keep:
             img.unlink()
 
     (PAGE / "places.json").write_text(json.dumps(places, ensure_ascii=False, indent=1), encoding="utf-8")
     size = sum(i.stat().st_size for i in OUT_IMAGES.glob("*.jpg")) / 1e6
     with_video = sum(1 for p in places if p.get("video"))
-    n_photos = sum(1 + len(p["photos"]) for p in places)
+    n_photos = sum(1 + len(p["more"]["frames"] if p["more"] else []) for p in places)
+    n_files = len(places) + sum(1 for p in places if p["more"]) + 2
     near = {r: sum(1 for p in places if p["region"] == r and p["near"]) for r in CENTRES}
     print(f"total: {len(places)} places | {n_photos} photos | {with_video} with video | images {size:.1f} MB")
+    print(f"files on the page: {n_files} of 512 allowed")
     print("in the city:", ", ".join(f"{r} {n}" for r, n in near.items()))
     print("with a photo spot:", sum(1 for p in places if p.get("photo_tip")))
+    print("main picture is a video still:", sum(1 for p in places if "video still" in p["image_credit"]))
 
 
 if __name__ == "__main__":
