@@ -29,7 +29,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "research" / "discover"
 # batch 1 files already have a main photo; the "-city" batch gets its main photo here too
-SETS = ["kl", "bangkok", "chiang-mai", "siem-reap", "kl-city", "bangkok-city", "chiang-mai-city", "siem-reap-city"]
+SETS = [f"{c}{batch}" for batch in ("", "-city", "-photo") for c in ("kl", "bangkok", "chiang-mai", "siem-reap")]
 API = "https://commons.wikimedia.org/w/api.php"
 SESSION = requests.Session()
 SESSION.headers["User-Agent"] = "TripPhotoFetch/1.0 (personal trip planning script; python-requests)"

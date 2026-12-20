@@ -1,0 +1,352 @@
+[
+ {
+  "id": "bkk-d-elephant-building",
+  "region": "Bangkok",
+  "name": "Elephant Building (Tuek Chang)",
+  "area": "Ratchayothin, Chatuchak",
+  "distance": "5 min walk from BTS Phahon Yothin 24; about 25 min by BTS from Siam",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "unusual",
+   "photography",
+   "street-life",
+   "local"
+  ],
+  "blurb": "A 102-metre, 32-storey block built in 1997 in the shape of an elephant: three towers joined across the top form the legs and back, with round windows for eyes, yellow balconies for tusks, ears made of stacked balconies and a 20-storey glass tail down the back. It was the idea of the engineer and elephant collector Arun Chaisaree, drawn up by the architect Ong-ard Satrabhandhu. From the lanes behind it, the grey elephant stands over two-storey houses, mango trees and tangled power lines.",
+  "why": "An absurd object-shaped tower that you can frame over ordinary houses, the same kind of shot as the Erawan elephant, and it is on the BTS.",
+  "photo_tip": "Stand in the lane Phahon Yothin 24 Yaek 1, about 200 m south of the building (a 5-minute walk from BTS Phahon Yothin 24): low houses, a striped awning and a mess of cables fill the foreground and the whole elephant, eye and tusk on the left, rises behind. In December the sun is in the south all day, so this south side is lit from mid-morning to late afternoon; 24-35 mm takes it all in. The textbook full-profile view is from the pavement at Ratchayothin junction looking south (best on a bright overcast day, as that face is in shade); the building is not lit at night.",
+  "photo_coords": [
+   13.82355,
+   100.56836
+  ],
+  "touristiness": 1,
+  "time_needed": "30-45 min",
+  "getting_there": "BTS Sukhumvit line to Phahon Yothin 24 (N10), about 25 min from Siam, 47 THB or so; walk 5 min. For the junction view, walk 10 min north or ride one stop to Ratchayothin (N11).",
+  "cost": "Free (view from the street; the building is private offices and flats)",
+  "best_time": "Any day, daylight. 09:30-16:30 for sun on the south side from the lanes. Fine on all the traveler's dates.",
+  "coords": [
+   13.82535,
+   100.56836
+  ],
+  "commons_category": "Elephant Building",
+  "photo_search": "Elephant Building Bangkok",
+  "links": [
+   "https://en.wikipedia.org/wiki/Elephant_Building",
+   "https://www.timeout.com/bangkok/attractions/elephant-tower",
+   "https://atlasobscura.com/places/elephant-building"
+  ],
+  "video": {
+   "id": "e0Yphc9JjuI",
+   "title": "Exploring the World's Biggest Elephant Building (Abandoned?)",
+   "channel": "Valentin LZ",
+   "shows": "A visit to the building from the street and up close.",
+   "start": 0
+  }
+ },
+ {
+  "id": "bkk-d-bhumibol-bridge-phra-pradaeng",
+  "region": "Bangkok",
+  "name": "Bhumibol Bridges over Phra Pradaeng (Lat Pho Park)",
+  "area": "Phra Pradaeng, Samut Prakan, on the southern river bend",
+  "distance": "25-35 min by taxi from Silom / Sathorn",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "river",
+   "photography",
+   "unusual",
+   "sunset",
+   "night"
+  ],
+  "blurb": "Two cable-stayed bridges with golden diamond-shaped pylons 173 and 164 metres high carry the Industrial Ring Road across a loop of the Chao Phraya, and between them a three-way interchange hangs 50 metres in the air on concrete stilts, with spiral ramps curling down. Underneath is a free riverside park, and next to it the old Mon town of Phra Pradaeng, where wooden houses and a market street sit directly under the flyovers.",
+  "why": "A motorway junction in the sky over wooden houses and a canal: the 'expressway giant' version of the Erawan shot, with no tourists.",
+  "photo_tip": "Stand on the east bank of the Lat Pho canal in Soi Khlong Lat Pho, facing south-west: the canal and its sluice gate are in front, the spiral ramps stack up in the middle and the golden pylon of the southern bridge stands at the left; wide angle, 16-24 mm. Then walk 400 m south into the lanes off Si Khuean Khan Road, where red wooden houses with washing on the line sit right under the ramps (35-50 mm). Come for the last hour of light and stay for dusk, when the pylons and cables are lit; one photographer reports that park guards may question a tripod.",
+  "photo_coords": [
+   13.66655,
+   100.53978
+  ],
+  "touristiness": 1,
+  "time_needed": "1-1.5 h",
+  "getting_there": "Grab or taxi to 'Lat Pho Park' (Suan Sukkhaphap Lat Pho), 25-35 min from Silom, about 150-220 THB; cars for the ride back are easier to find on Si Khuean Khan Road in Phra Pradaeng town than at the park.",
+  "cost": "Free",
+  "best_time": "Park open daily, about 05:00-20:00 (unconfirmed). Arrive around 16:45; sunset is about 17:55 in late December. Fine on all the traveler's dates.",
+  "coords": [
+   13.66496,
+   100.53815
+  ],
+  "commons_category": "Bhumibol Bridge",
+  "photo_search": "Bhumibol Bridge Bangkok",
+  "links": [
+   "https://en.wikipedia.org/wiki/Bhumibol_Bridge",
+   "https://www.locationscout.net/thailand/6872-lat-pho-park",
+   "https://thesmartlocal.com/thailand/photogenic-bridges-thailand"
+  ],
+  "video": {
+   "id": "5xytPbIzeCE",
+   "title": "The Bhumibol Bridge and Lat Pho Park in Bangkok, Thailand",
+   "channel": "Chile N Thailand Travel",
+   "shows": "A walk through the park under the bridges and interchange.",
+   "start": 0
+  }
+ },
+ {
+  "id": "bkk-d-wat-samphran",
+  "region": "Bangkok",
+  "name": "Wat Samphran, the dragon tower (Wat Sam Phran)",
+  "area": "Sam Phran, Nakhon Pathom",
+  "distance": "45-60 min by car west of Bangkok (about 40 km)",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "unusual",
+   "grand",
+   "photography",
+   "village"
+  ],
+  "blurb": "A pink cylinder 17 storeys and 80 metres high (one metre for each year of the Buddha's life) with a giant red-and-green dragon coiled round it from the ground to the roof, where its head rears over the town. The dragon's body is hollow and you can walk up inside parts of it. The temple was registered in 1985; in 2004 several of its clergy were given long prison sentences in a sexual-abuse case. All around it are plain houses, a school and food stalls.",
+  "why": "One of the most surreal buildings in Thailand, and from the streets outside the dragon's head hangs over tin roofs and power lines exactly as the Erawan elephant does.",
+  "photo_tip": "Do not shoot only from the car park. Walk about 200 m south-east along the main road past the school with the green fence: from the pavement by the roadside food stalls the top third of the tower and the dragon's head rise above corrugated roofs and cables (50-85 mm). A quieter frame is from the lane Soi Bun Nan to the south, where the tower stands over one house and a flowering hedge. In December both views are lit by the sun most of the day; morning has the cleanest air.",
+  "photo_coords": [
+   13.73451,
+   100.21643
+  ],
+  "touristiness": 3,
+  "time_needed": "1-1.5 h",
+  "getting_there": "Grab or taxi, 45-60 min from the centre, about 400-600 THB each way (ask the driver to wait or book the return in advance). Cheaper: MRT Blue Line to Lak Song, then a taxi for the last 25 min.",
+  "cost": "Free to enter; a donation of about 80 THB is asked for going up the tower",
+  "best_time": "Daily about 06:00-18:00 (some listings say 09:00-17:00 on weekdays). Morning. Open on all the traveler's dates; whether the upper floors and the dragon tunnel are open varies (unconfirmed).",
+  "coords": [
+   13.7352,
+   100.2151
+  ],
+  "commons_category": "Wat Sam Phran",
+  "photo_search": "Wat Samphran dragon",
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Samphran",
+   "https://thesmartlocal.com/thailand/wat-samphran-thailand",
+   "https://www.atlasobscura.com/places/wat-samphran-temple"
+  ],
+  "video": {
+   "id": "cmzl_neEeZE",
+   "title": "Visiting the Dragon Temple (Wat Sam Phran) in Thailand - 4K",
+   "channel": "Cess Rey",
+   "shows": "The tower from the grounds and the climb inside.",
+   "start": 0
+  }
+ },
+ {
+  "id": "bkk-d-rama-viii-bridge-wat-kharuehabodi",
+  "region": "Bangkok",
+  "name": "Rama VIII Bridge pylon over Wat Kharuehabodi",
+  "area": "Bang Yi Khan, Thonburi bank opposite the Old Town",
+  "distance": "20 min walk from Khao San / Phra Athit, across the bridge",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "river",
+   "temple",
+   "photography",
+   "quiet",
+   "sunset"
+  ],
+  "blurb": "The Rama VIII Bridge hangs from a single 160-metre pylon shaped like an upside-down Y, with 84 golden cables fanning out from it; it is the bridge on the back of the 20-baht note. The pylon stands on the Thonburi bank, in a neighbourhood of low wooden houses, and right beside it is Wat Kharuehabodi, a quiet riverside monastery whose old timber monks' quarters sit directly below the mast and cables.",
+  "why": "A giant modern mast over wooden monastery houses, a short walk from where you are staying, and nobody goes to that side.",
+  "photo_tip": "Go into Wat Kharuehabodi, 250 m north of the pylon, and stand in the yard by the two-storey wooden monks' quarters, looking south: the pylon and its cables rise in the gap between the timber building and a gilded gable (24-35 mm, vertical works well). Early morning gives side light; at dusk the cables are lit gold against the blue sky. The park at the foot of the pylon gives the plain view straight up the cables.",
+  "photo_coords": [
+   13.77172,
+   100.4962
+  ],
+  "touristiness": 1,
+  "time_needed": "45 min-1 h",
+  "getting_there": "Walk over the bridge on its footpath from Wisut Kasat Road (15-20 min from Khao San), take the stairs or lift down on the Thonburi side, and follow the riverside lanes north to the temple (Soi Charan Sanit Wong 42). A taxi from the Old Town is about 60-80 THB.",
+  "cost": "Free",
+  "best_time": "Temple grounds open in daylight (about 06:00-18:00, unconfirmed). 07:00-08:30 or from 17:15 into dusk. Fine on all the traveler's dates; it is a working monastery, so keep quiet and dress modestly.",
+  "coords": [
+   13.76918,
+   100.49675
+  ],
+  "commons_category": "Rama VIII Bridge",
+  "photo_search": "Rama VIII Bridge pylon",
+  "links": [
+   "https://en.wikipedia.org/wiki/Rama_VIII_Bridge",
+   "https://www.youtube.com/watch?v=NxygkqBCmgE"
+  ],
+  "video": {
+   "id": "NxygkqBCmgE",
+   "title": "EP.106 [4K] walking tour at Rama 8 Bridge in Bangkok, Thailand",
+   "channel": "Just Around Trip",
+   "shows": "A walk across the bridge and under the pylon.",
+   "start": 0
+  }
+ },
+ {
+  "id": "bkk-d-kuan-yin-pagoda-chokchai-4",
+  "region": "Bangkok",
+  "name": "Kuan Yin pagoda of Chok Chai 4 (Guanyin Bodhisattva's Hall)",
+  "area": "Chok Chai 4 Road, Lat Phrao",
+  "distance": "MRT Yellow Line to Chok Chai 4, then 2 km by taxi; about 45 min from Siam",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "unusual",
+   "local",
+   "photography",
+   "quiet",
+   "sacred"
+  ],
+  "blurb": "In a suburb of townhouses and noodle shops a brick-red Chinese pagoda of some 21 storeys stands far above every roof around it. It belongs to a Chinese Mahayana shrine founded in 1983, which also holds an eight-metre gilded Guanyin with a thousand arms; the temple calls the tower its 'pagoda of ten thousand Buddhas'. Seen down the side lanes it looks as if it has been pasted onto the wrong city.",
+  "why": "One unreal tower at the end of a completely ordinary Bangkok lane, with no other visitors.",
+  "photo_tip": "Stand in the side lane Chok Chai 4 Soi 32, about 200 m east of the pagoda, facing west: the lane, its gates, power poles and parked cars lead straight to the tower at the far end. Use 85-135 mm from further back to make the pagoda loom larger over the houses. The side facing you is lit in the morning; in the last hour of the day the tower becomes a silhouette against the sunset.",
+  "photo_coords": [
+   13.80987,
+   100.5968
+  ],
+  "touristiness": 1,
+  "time_needed": "45 min",
+  "getting_there": "MRT Yellow Line to Chok Chai 4 station, then a taxi or motorbike taxi 2 km north up Chok Chai 4 Road to the shrine near Soi 37-39 (about 50-60 THB), or Grab direct from Siam, 30-45 min, about 180-250 THB.",
+  "cost": "Free",
+  "best_time": "Shrine open daily 07:00-19:00; the lane view works at any hour. Morning for light on the tower. Fine on all the traveler's dates.",
+  "coords": [
+   13.80987,
+   100.59495
+  ],
+  "commons_category": "",
+  "photo_search": "Kuan Im Chokchai 4",
+  "links": [
+   "https://www.timeout.com/bangkok/attractions/guanyin-bodhisattvas-hall",
+   "https://www.wongnai.com/attractions/345546mq-%E0%B8%95%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%81%E0%B8%A7%E0%B8%99%E0%B8%AD%E0%B8%B4%E0%B8%A1-%E0%B9%82%E0%B8%8A%E0%B8%84%E0%B8%8A%E0%B8%B1%E0%B8%A2-4"
+  ],
+  "video": {
+   "id": "bm1JrzjxSas",
+   "title": "Guan Yin Bodhisattva Hall - Chokchai 4 Bangkok - Beautiful Guan Yin Shrine",
+   "channel": "Endless Journey",
+   "shows": "A walk round the shrine, its halls and the pagoda.",
+   "start": 0
+  }
+ },
+ {
+  "id": "bkk-d-chang-chui-plane",
+  "region": "Bangkok",
+  "name": "Chang Chui, the airliner in a night market",
+  "area": "Sirindhorn Road, Bang Phlat (Pinklao side)",
+  "distance": "20-25 min by taxi from the Old Town",
+  "category": "Night",
+  "tags": [
+   "unusual",
+   "market",
+   "night",
+   "art",
+   "photography",
+   "food"
+  ],
+  "blurb": "A retired wide-body airliner, a Lockheed TriStar, sits on stilts in the middle of a market of sheds made from scrap timber, old windows and corrugated iron. Stalls, bars and sculptures spread out under its wings and belly, and after dark the fuselage is lit up. The site was opened in 2017 by a Thai fashion designer as a home for young makers.",
+  "why": "A full-size jet looming over food stalls, lit at night, with no ticket on normal days.",
+  "photo_tip": "Enter by the main gate and stand in the open gravel yard in front of the nose, slightly to one side, so that the stalls and people are small in the foreground and the whole fuselage runs across the frame; 16-24 mm. Then go under the wing and shoot upwards with the engine and the red slide for scale. The 20 minutes after sunset (about 18:00-18:25 in late December) balance the sky with the lights.",
+  "touristiness": 2,
+  "time_needed": "1-1.5 h",
+  "getting_there": "Taxi or Grab from Khao San / the Old Town, 20-25 min, about 100-150 THB. SRT Light Red Line to Bang Bamru is the nearest station, about 1 km away.",
+  "cost": "Free on normal days. 'ChangChui Fest: Countdown 2027' runs 31 Dec-2 Jan: 200 THB on 31 Dec.",
+  "best_time": "Hours differ by source (daily 11:00-23:00, or 16:00-23:00; older listings say closed Wednesday, unconfirmed). Go at about 17:30 on 27-30 Dec; on 31 Dec it is a ticketed countdown festival.",
+  "coords": [
+   13.78918,
+   100.47021
+  ],
+  "commons_category": "",
+  "photo_search": "Chang Chui plane",
+  "links": [
+   "https://www.timeout.com/bangkok/attractions/changchui",
+   "https://www.phuket101.net/bangkok/chang-chui-plane-market-bangkok"
+  ],
+  "video": {
+   "id": "xMRLDToNY8Q",
+   "title": "Chang Chui Bangkok Plane Market [4K]",
+   "channel": "Paul G Eats",
+   "shows": "A walk through the market and around the plane.",
+   "start": 0
+  }
+ },
+ {
+  "id": "bkk-d-parliament-from-the-river",
+  "region": "Bangkok",
+  "name": "The Parliament (Sappaya-Sapasathan) seen from the river",
+  "area": "Kiak Kai, Dusit, on the Chao Phraya",
+  "distance": "About 15-20 min by Chao Phraya Express boat north of Phra Athit pier",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "grand",
+   "river",
+   "boat",
+   "photography",
+   "unusual"
+  ],
+  "blurb": "Thailand's parliament is called the largest parliament building in the world, with about 424,000 square metres of floor: a stepped mountain of glass and timber along the river, with a golden pagoda standing on its roof. The design follows a medieval Thai Buddhist text and was meant to look like a temple. It opened years late in 2019-2021 after the budget grew from about 14 to 23 billion baht. From the water it dwarfs the express boats and the old temple roofs beside it.",
+  "why": "A temple-mountain the size of a town block, best seen from an ordinary 16-baht commuter boat.",
+  "photo_tip": "Take the orange-flag Chao Phraya Express boat north and sit at the back on the right-hand side: from mid-river, just before Kiak Kai pier, the whole terraced front and the golden pagoda fill a 24-50 mm frame, with boats and floating water plants in front. From the Kiak Kai pier pontoon, looking south, you get the terraces and pagoda at an angle across the water. The river front faces west, so go between 15:30 and sunset.",
+  "photo_coords": [
+   13.79869,
+   100.51685
+  ],
+  "touristiness": 1,
+  "time_needed": "1 h including the boat",
+  "getting_there": "Orange-flag express boat from Phra Athit (N13) or Thewet (N15) to Kiak Kai (N21), about 16 THB (if your boat does not stop there, stay on to Bang Pho and shoot in passing). By rail: MRT Blue Line to Bang Pho, then a 15-minute walk south.",
+  "cost": "Free from the river or pier (boat about 16 THB)",
+  "best_time": "Late afternoon, 15:30-17:45. Boats run daily in daylight; timetable on 31 Dec unconfirmed. Unconfirmed: the latest street imagery found is from 2021-2023, and a new road bridge at Kiak Kai was planned beside the building, so the pier view may now include building works.",
+  "coords": [
+   13.79597,
+   100.51733
+  ],
+  "commons_category": "Sappaya-Sapasathan",
+  "photo_search": "Sappaya-Sapasathan parliament",
+  "links": [
+   "https://en.wikipedia.org/wiki/Sappaya-Sapasathan",
+   "https://www.chaophrayaexpressboat.com/en/home"
+  ]
+ },
+ {
+  "id": "bkk-d-khlong-khuean-ganesha",
+  "region": "Bangkok",
+  "name": "The standing Ganesha of Khlong Khuean",
+  "area": "Khlong Khuean, Chachoengsao, on the Bang Pakong River",
+  "distance": "About 1 h 30 by car east of Bangkok; 20 min beyond Wat Saman Rattanaram",
+  "category": "History & temples",
+  "tags": [
+   "unusual",
+   "grand",
+   "river",
+   "village",
+   "photography",
+   "sacred"
+  ],
+  "blurb": "A bronze Ganesha 39 metres high, cast in 854 pieces between 2008 and 2012, stands upright on the bank of the Bang Pakong River, said to be the tallest standing Ganesha in the world. The land around it is flat farmland: rice paddies, coconut palms, fish ponds and a few farmhouses. From the lanes outside the park the dark figure rises alone over the fields; its hands hold fruit and sugar cane, signs of plenty.",
+  "why": "You saved the pink Ganesha 20 minutes away; this is the bigger one, and it stands over open rice fields where you can frame it from the road.",
+  "photo_tip": "Before going in, stop on the small country road about 300 m south-west of the statue: an irrigation ditch and a green paddy run towards it, with coconut palms left and right and the Ganesha on the horizon; 70-135 mm pulls it up over the palms. The afternoon sun is behind you there. Inside the park (free), shoot from the back of the forecourt with the shrine tents and people at its feet for scale.",
+  "photo_coords": [
+   13.73445,
+   101.1732
+  ],
+  "touristiness": 2,
+  "time_needed": "45 min-1 h",
+  "getting_there": "By hired car with Wat Saman Rattanaram in one trip: about 1 h 30 from Bangkok (85-90 km), a day's car and driver about 2,500-3,500 THB; a one-way Grab is about 1,100-1,500 THB and return cars are scarce.",
+  "cost": "Free (no fee listed on the park's own site)",
+  "best_time": "Daily 08:00-17:00. Afternoon, 14:30-16:30, for the road view. Weekdays (28-30 Dec) are quieter than the weekend and the holiday.",
+  "coords": [
+   13.73604,
+   101.17483
+  ],
+  "commons_category": "",
+  "photo_search": "Khlong Khuean Ganesha",
+  "links": [
+   "https://ganeshthailand.com/en/home-eng",
+   "https://www.lovethailand.org/travel/en/56-Chachoengsao/1362-Ganesha-Park.html"
+  ],
+  "video": {
+   "id": "9OZUCAMnfOU",
+   "title": "[4K] Khlong Khuean Ganesh International Park, Chachoengsao, Thailand",
+   "channel": "Exploring Thailand",
+   "shows": "A walk round the park and the statue.",
+   "start": 0
+  }
+ }
+]

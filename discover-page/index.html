@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hidden places finder</title>
-<meta name="claude:search" content="A one-at-a-time finder for unusual, little-known but beautiful places near Kuala Lumpur, Bangkok, Chiang Mai and Siem Reap. Each place fills the screen with a photo and a short write-up; you like it, pass on it, save it, or move to the next. It looks like a quiet travel postcard with a postmark, in muted paper and celadon tones, with a slideshow of photos and a video link for most places, and places in the city shown first. Similar to a swipe deck or a travel inspiration shuffle.">
+<meta name="claude:search" content="A one-at-a-time finder for unusual, little-known but beautiful places near Kuala Lumpur, Bangkok, Chiang Mai and Siem Reap. Each place fills the screen with a photo and a short write-up; you like it, pass on it, save it, or move to the next. It looks like a quiet travel postcard with a postmark, in muted paper and celadon tones, with a slideshow of photos and a video link for most places, places in the city shown first, and for some places a note on where to stand for the best photograph. Similar to a swipe deck or a travel inspiration shuffle.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -38,6 +38,7 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.25fr) min
 .slides{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .slides::-webkit-scrollbar{display:none}
 .slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block;scroll-snap-align:start;scroll-snap-stop:always}
+.slides img.tall{object-fit:contain}
 .arrow{position:absolute;top:50%;width:46px;height:46px;margin-top:-23px;border-radius:50%;border:1px solid rgba(246,244,238,.5);background:rgba(20,24,24,.6);color:#f6f4ee;display:grid;place-content:center;padding:0}
 .arrow svg{width:22px;height:22px}.arrow[hidden]{display:none}
 #pPrev{left:12px}#pNext{right:12px}
@@ -211,6 +212,7 @@ function render() {
   const map = Array.isArray(p.coords) ? `<a href="https://www.google.com/maps/search/?api=1&query=${Number(p.coords[0])},${Number(p.coords[1])}" target="_blank" rel="noopener">Open in Google Maps</a>` : "";
   const photos = photosOf(p);
   if (photoFor !== p.id) { photoFor = p.id; photoAt = 0; }
+  const spot = Array.isArray(p.photo_coords) ? ` <a href="https://www.google.com/maps/search/?api=1&query=${Number(p.photo_coords[0])},${Number(p.photo_coords[1])}" target="_blank" rel="noopener">Map of the spot</a>` : "";
   const tour = [1,2,3,4,5].map(i => `<i class="${i <= (p.touristiness || 0) ? "on" : ""}"></i>`).join("");
   const v = p.video && /^[\w-]{11}$/.test(p.video.id || "") ? p.video : null;
   const vUrl = v ? `https://www.youtube.com/watch?v=${v.id}${v.start ? "&t=" + Math.floor(Number(v.start) || 0) + "s" : ""}` : "";
@@ -240,6 +242,7 @@ function render() {
         <dt>Getting there</dt><dd>${esc(p.getting_there)}</dd>
         <dt>Cost</dt><dd>${esc(p.cost)}</dd>
         <dt>When</dt><dd>${esc(p.best_time)}</dd>
+        ${p.photo_tip ? `<dt>Photo spot</dt><dd>${esc(p.photo_tip)}${spot}</dd>` : ""}
         ${v ? `<dt>Video</dt><dd><a href="${vUrl}" target="_blank" rel="noopener">${esc(v.shows || v.title)}</a> · ${esc(v.channel)} on YouTube</dd>` : ""}
         <dt>Crowds</dt><dd><span class="tour" title="${esc(p.touristiness)} of 5">${tour}</span></dd>
       </dl>
@@ -259,6 +262,11 @@ function render() {
   const slides = $("slides");
   if (photoAt) slides.scrollLeft = photoAt * slides.clientWidth;   // keep the same photo after Like, Save or Pass
   slides.onscroll = () => { if (Date.now() < stepUntil) return; const i = Math.round(slides.scrollLeft / (slides.clientWidth || 1)); if (i !== photoAt) { photoAt = i; markPhoto(); } };
+  // a tall photo in a wide frame would lose its top and bottom (a statue's head), so show it whole instead
+  slides.querySelectorAll("img").forEach(im => {
+    const fit = () => im.classList.toggle("tall", im.naturalWidth / im.naturalHeight < 0.87 * slides.clientWidth / (slides.clientHeight || 1));
+    im.complete && im.naturalWidth ? fit() : im.addEventListener("load", fit);
+  });
   if ($("pPrev")) { $("pPrev").onclick = () => stepPhoto(-1); $("pNext").onclick = () => stepPhoto(1); }
   markPhoto();
   $("nope").onclick = () => react("dislike");

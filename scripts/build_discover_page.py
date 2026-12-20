@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "research" / "discover"
 PAGE = ROOT / "discover-page"
 OUT_IMAGES = PAGE / "images"
-# batch 1, then the in-city batch
-FILES = ["kl.json", "bangkok.json", "chiang-mai.json", "siem-reap.json",
-         "kl-city.json", "bangkok-city.json", "chiang-mai-city.json", "siem-reap-city.json"]
+# batch 1, the in-city batch, then the photography batch (giants looming over ordinary scenes)
+CITY_FILES = ["kl", "bangkok", "chiang-mai", "siem-reap"]
+FILES = [f"{c}{batch}.json" for batch in ("", "-city", "-photo") for c in CITY_FILES]
 MAX_WIDTH = 1400        # main photo
 EXTRA_WIDTH = 1280      # other slideshow photos
 REQUIRED = ["id", "region", "name", "blurb", "why", "coords", "image", "image_credit", "links", "distance", "tags"]
@@ -63,6 +63,13 @@ def main():
     excluded = {norm(n) for names in exclude.values() for n in names}
     OUT_IMAGES.mkdir(parents=True, exist_ok=True)
 
+    # where to stand for the shot, researched later for places the traveler saved
+    tips = {}
+    for c in CITY_FILES:
+        tpath = SRC / f"photo-tips-{c}.json"
+        if tpath.exists():
+            tips.update(json.load(open(tpath, encoding="utf-8")))
+
     places, seen_ids, seen_names = [], set(), set()
     for f in FILES:
         path = SRC / f
@@ -75,8 +82,10 @@ def main():
         photos = json.load(open(ppath, encoding="utf-8")) if ppath.exists() else {}
         for p in json.load(open(path, encoding="utf-8")):
             p["video"] = videos.get(p.get("id")) or p.get("video")
+            for k, v in tips.get(p.get("id"), {}).items():
+                p.setdefault(k, v)
             extra = list(photos.get(p.get("id"), []))
-            if not p.get("image") and extra:   # in-city batch: the first chosen photo is the main one
+            if not p.get("image") and extra:   # later batches: the first chosen photo is the main one
                 p.update(extra.pop(0))
             missing = [k for k in REQUIRED if not p.get(k)]
             n = norm(p.get("name", ""))
@@ -128,6 +137,7 @@ def main():
     near = {r: sum(1 for p in places if p["region"] == r and p["near"]) for r in CENTRES}
     print(f"total: {len(places)} places | {n_photos} photos | {with_video} with video | images {size:.1f} MB")
     print("in the city:", ", ".join(f"{r} {n}" for r, n in near.items()))
+    print("with a photo spot:", sum(1 for p in places if p.get("photo_tip")))
 
 
 if __name__ == "__main__":

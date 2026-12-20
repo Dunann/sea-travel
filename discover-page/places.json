@@ -1375,6 +1375,11 @@
    "channel": "ThaiMoroTravels",
    "shows": "Giant elephant, pink stained-glass hall and gardens"
   },
+  "photo_tip": "The street is Soi Bang Duan, directly opposite the museum on the far (west) side of Sukhumvit Road. Stand in the soi 250-300 m from the elephant, facing north-east: apartment blocks, shop signs and tangled cables line both sides and the three heads stand at the end of the street, framed under the Skytrain viaduct; use 100-200 mm to make it loom, and wait for a train or a truck. The elephant faces west, so its faces are lit from about 15:00 until sunset. For the head-on view, stand on the west pavement of Sukhumvit Road opposite the gate (24-35 mm). From BTS Chang Erawan walk 10 minutes north on the left side of the road.",
+  "photo_coords": [
+   13.62744,
+   100.58671
+  ],
   "photos": [
    {
     "image": "images/bkk-d-erawan-museum-2.jpg",
@@ -1587,6 +1592,11 @@
    "channel": "Kamon walk",
    "shows": "Evening walk along park paths to the walking Buddha"
   },
+  "photo_tip": "The Buddha faces east. Stand on the brick causeway that crosses the big lawn east of the statue, 100-150 m away, for the full figure against open sky with tiny people on the white terraces (50-85 mm); in the early morning the face is lit, and before sunset the same spot gives a silhouette with the sun behind it. For a profile with a reflection, go to the lotus pond on the south side and shoot north across the water (35 mm). The long tree-lined avenue on the west side shows only the statue's back.",
+  "photo_coords": [
+   13.77684,
+   100.322
+  ],
   "photos": [
    {
     "image": "images/bkk-d-phutthamonthon-2.jpg",
@@ -5263,6 +5273,7 @@
    "shows": "A walk up through every level of the roof park, with the views over Lumphini Park and the skyline.",
    "start": 0
   },
+  "photo_tip": "Go to the top level and the 'Bird Nest' viewpoint on the park (north-east) edge, where the roof garden's trees line up with the treetops and lake of Lumphini Park and the towers of Ratchadamri and Wireless Road stand behind; 16-24 mm for the whole sweep, 70 mm to stack the towers over the lake. The sun sets behind you, so the towers glow from about 17:15, and the best frames are 18:05-18:30, when the windows are lit and the sky is still blue. Some terraces are for hotel guests and residents only, so follow the public-route signs.",
   "image": "images/bkk-d-dusit-central-park-roof.jpg",
   "image_credit": "Chainwit., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Dusit_Arun_at_Dusit_Central_Park_(07-09-2025)_-_img_20.jpg",
   "photos": [
@@ -5470,6 +5481,11 @@
    "shows": "Walk around the temple halls and the elephant chedi",
    "start": 0
   },
+  "photo_tip": "The elephant chedi stands directly behind (west of) the main hall. Crouch at its south-west corner and shoot up along the row of elephants with a wide lens (16–24 mm), so the trunks lead to the gold spire against the sky. For the whole chedi with the hall's gilded gable beside it, step back to the south side. In January the sun stays in the south: the south face is lit all day and the west face glows from about 15:30, while the north face stays in shade.",
+  "photo_coords": [
+   18.79383,
+   98.98898
+  ],
   "image": "images/cm-d-wat-chiang-man.jpg",
   "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Wat_Chiang_Man_(I).jpg",
   "photos": [
@@ -5638,6 +5654,7 @@
    "shows": "The lotus pond, the bamboo bridge and the old chedi (Thai narration)",
    "start": 0
   },
+  "photo_tip": "Stand under the red gateway on the bamboo bridge and shoot straight down the deck, so the woven bamboo and the rows of Lanna parasols and paper lanterns run to the far bank (35–50 mm keeps it symmetrical; wait for a monk or one person crossing). For a wider frame, walk along the pond edge on the side with the giant Victoria lily pads and shoot back across them to the bridge and the hall roofs. Go before 09:00 or in the last hour before sunset for low light and an empty bridge; the parasols and lanterns change through the year (unconfirmed for January 2027).",
   "image": "images/cm-d-wat-chet-lin.jpg",
   "image_credit": "MikSed, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D1%83%D0%B4_%D0%9D%D0%BE%D0%BD%D0%B3-%D0%A7%D0%B0%D1%80%D0%B8%D0%BD_(20260429102048).jpg",
   "photos": [
@@ -6084,6 +6101,7 @@
    "shows": "4K walk past the tanks, aircraft, guns and weapon sheds (2023)",
    "start": 0
   },
+  "photo_tip": "The strongest single subject is the Mi-8 helicopter in its own clearing with the MiG-19 fighter just behind it: stand a few metres off the nose, slightly to one side, crouch and shoot wide (16–24 mm) so a drooping rotor blade sweeps across the top of the frame. For the tanks, get low in front of a T-54 so the gun barrel runs over your head with the tree canopy behind; rust and bullet holes make good close details at 50–85 mm. The site is under trees, so midday light is harsh and patchy: go at the 08:00 opening, after 15:30, or on an overcast day.",
   "image": "images/sr-d-war-museum-cambodia.jpg",
   "image_credit": "Gary Todd from Xinzheng, China, CC0, https://commons.wikimedia.org/wiki/File:Soviet-made_Battle_Tank_(9733049106).jpg",
   "photos": [
@@ -6149,6 +6167,775 @@
    }
   ],
   "km": 3.5,
+  "near": true
+ },
+ {
+  "id": "kl-d-merdeka-118-kuan-yin-temple",
+  "region": "Kuala Lumpur",
+  "name": "Merdeka 118 over the Kuan Yin Temple roofs (Wei Zhen Gong, Jalan Maharajalela)",
+  "area": "Jalan Maharajalela, south edge of Chinatown",
+  "distance": "2 min walk from Maharajalela monorail; 5 min from Merdeka MRT; 8 min from Pasar Seni",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "skyline",
+   "modern-architecture",
+   "unusual",
+   "photography"
+  ],
+  "blurb": "A small Hokkien temple from the 1880s (its bronze incense burner is dated 1898) sits on a grass bank at the foot of the 678.9 m Merdeka 118, the second-tallest building in the world, only about 300 m away. It was just a pavilion until the Japanese occupation, when an army officer cycling past recognised the goddess as Kannon, wrote out a 'Guan Yin Temple' scroll and donated a pile of military banknotes; part of its retaining wall later collapsed while the tower was being built. Freshly repainted, the red-and-gold gateway now stands directly under the glass shaft, with the new Al-Sultan Abdullah Mosque on one side and the 1906 Chan See Shu Yuen clan house on the other. For the whole tower above shophouse roofs, a 2026 photo guide suggests the far end of Jalan Hang Jebat (not checked).",
+  "why": "It is the closest thing in KL to the Erawan street shot: an old temple roof with a 118-storey giant rising straight out of it.",
+  "photo_tip": "Stand on the Jalan Maharajalela pavement below the temple's archway, a few steps from Maharajalela monorail station, and look north-east: the gateway sits on its grass bank with the shaft of Merdeka 118 rising directly behind it. Then walk 2 minutes to the west pavement of Jalan Petaling, opposite Chan See Shu Yuen, where the tower stands right behind the green ceramic roof ridge. The tower is so close that you need 14-16 mm held upright to fit the spire, or 24-35 mm for the shaft alone above the roofs; go 16:30-19:30, when the west-facing glass takes the sun and then lights up at dusk.",
+  "photo_coords": [
+   3.1394,
+   101.69852
+  ],
+  "touristiness": 2,
+  "time_needed": "45 min",
+  "getting_there": "Monorail to Maharajalela (the temple is beside the station), or MRT to Merdeka and walk 5 min down Jalan Stadium. Grab from KLCC about 10-15 min, RM 8-12.",
+  "cost": "Free",
+  "best_time": "The street shots work at any hour; best 16:30-19:30. Temple interior about 9:00-17:00 daily (hours on 25 Dec unconfirmed).",
+  "coords": [
+   3.13957,
+   101.6988
+  ],
+  "links": [
+   "https://penang-traveltips.com/malaysia/kuala-lumpur/kuan-yin-temple.htm",
+   "https://www.malaysiakini.com/news/327464",
+   "https://travelbits.info/instagrammable-places-kuala-lumpur/"
+  ],
+  "video": {
+   "id": "t7y7iMAKaOI",
+   "title": "I Found a Newly Renovated Temple Beside Merdeka 118!!",
+   "channel": "Samson Ohsem",
+   "shows": "Chan See Shu Yuen and the renovated Kuan Yin Temple from the street, each with Merdeka 118 rising directly behind the roof",
+   "start": 0
+  },
+  "image": "images/kl-d-merdeka-118-kuan-yin-temple.jpg",
+  "image_credit": "Shesmax, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KL._Kuan_Yin_Temple._2019-12-07_16-32-02.jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-merdeka-118-kuan-yin-temple-2.jpg",
+    "image_credit": "Shesmax, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KL._Kuan_Yin_Temple._Interior._2019-12-07_16-13-23.jpg"
+   },
+   {
+    "image": "images/kl-d-merdeka-118-kuan-yin-temple-3.jpg",
+    "image_credit": "Shesmax, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KL._Kuan_Yin_Temple._Interior._Altar_main._2019-12-07_16-14-12.jpg"
+   },
+   {
+    "image": "images/kl-d-merdeka-118-kuan-yin-temple-4.jpg",
+    "image_credit": "Shesmax, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KL._Kuan_Yin_Temple._Interior._Altar_main._2019-12-07_16-20-07.jpg"
+   }
+  ],
+  "km": 1.3,
+  "near": true
+ },
+ {
+  "id": "kl-d-plaza-rakyat-wreck",
+  "region": "Kuala Lumpur",
+  "name": "Plaza Rakyat, the abandoned megaproject seen from its own LRT platform",
+  "area": "Jalan Pudu, between Chinatown and Bukit Bintang",
+  "distance": "On the Plaza Rakyat LRT platform; 5 min indoor walk from Merdeka MRT; 10 min walk from Petaling Street",
+  "category": "Architecture",
+  "tags": [
+   "ruin",
+   "unusual",
+   "skyline",
+   "local",
+   "photography"
+  ],
+  "blurb": "KL's most famous failure fills 24 acres in the middle of the city. The 1990s plan, designed by Skidmore, Owings and Merrill, was a 79-storey office tower, a hotel, flats and a seven-storey mall over a new bus terminal; work stopped in the 1997-98 Asian financial crisis with only the podium built. Almost 30 years on, the LRT station still operates inside the bare concrete shell and looks out over puddled decks, rusting rebar and a dead tower crane, with the glass towers of Bukit Bintang behind. It was sold for RM 740 million in 2015 and nothing happened; the Federal Territories minister toured it in May 2026 and it is still standing, and up for sale again.",
+  "why": "A legal, close view into a 30-year-old dead megaproject, with the working city wrapped around it.",
+  "photo_tip": "Get off the LRT at Plaza Rakyat and walk to the open, unglazed end of the platform on the side facing Jalan Pudu: the railing looks straight down onto the abandoned decks and rebar, with the Bukit Bintang towers behind. A 24-70 mm covers it; go in the afternoon with the sun behind you, ideally after rain when the slabs hold water, and shoot handheld because station staff may stop tripods. Which end of which platform is clearest is unconfirmed, so check both; from Jalan Pudu itself the site is hidden by hoarding.",
+  "photo_coords": [
+   3.14432,
+   101.70233
+  ],
+  "touristiness": 1,
+  "time_needed": "20-30 min",
+  "getting_there": "LRT Ampang or Sri Petaling line to Plaza Rakyat (one stop from Masjid Jamek), or MRT Kajang line to Merdeka and take the 180 m indoor linkway, which stays inside the ticketed area. From the street you must tap in to reach the platform.",
+  "cost": "Free with any LRT or MRT fare (about RM 1-3)",
+  "best_time": "Trains run about 6:00-24:00 every day, including 25 Dec. Best mid to late afternoon, or just after a rain shower.",
+  "coords": [
+   3.1447,
+   101.7029
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Plaza_Rakyat",
+   "https://www.freemalaysiatoday.com/category/nation/2026/05/29/govt-looking-into-best-solution-for-abandoned-plaza-rakyat",
+   "https://www.thestar.com.my/metro/metro-news/2024/04/01/plaza-rakyats-city-centre-location-still-does-not-help-revival-efforts"
+  ],
+  "video": {
+   "id": "PSeeyd4Yks4",
+   "title": "Plaza Rakyat — How a Mega-Project Became Malaysia’s Biggest Mosquito Farm",
+   "channel": "Aerial360",
+   "shows": "The story of the project with aerial views of the flooded pit and bare concrete podium",
+   "start": 0
+  },
+  "image": "images/kl-d-plaza-rakyat-wreck.jpg",
+  "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Plaza_Rakyat_(211106).jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-plaza-rakyat-wreck-2.jpg",
+    "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Plaza_Rakyat_LRT_Station_outview_(220512)_01.jpg"
+   },
+   {
+    "image": "images/kl-d-plaza-rakyat-wreck-3.jpg",
+    "image_credit": "User:Two hundred percent, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Plaza_Rakyat_construction_site,_Kuala_Lumpur_(February_2007).jpg"
+   }
+  ],
+  "km": 0.6,
+  "near": true
+ },
+ {
+  "id": "kl-d-kota-darul-ehsan-arch",
+  "region": "Kuala Lumpur",
+  "name": "Kota Darul Ehsan, the palace-gate arch over the Federal Highway",
+  "area": "KL-Selangor border, Kerinchi / Petaling Jaya",
+  "distance": "Seen from Universiti LRT station, 10 min by LRT from KL Sentral",
+  "category": "Architecture",
+  "tags": [
+   "unusual",
+   "grand",
+   "sunset",
+   "night",
+   "photography"
+  ],
+  "blurb": "A Moorish gateway with onion-domed pavilions and cannons, built right across the Federal Highway at the point where Kuala Lumpur ends and Selangor begins; it is described as the biggest arch in Malaysia, and every lane of traffic drives through it. The Sultan of Selangor commissioned it on 1 February 1974, the day his state gave up Kuala Lumpur to the federal government, as a monument to that sacrifice. It was built in 1979-81, opened in 1982 and refitted in 2015-17, and the council bans billboards within 500 m of it.",
+  "why": "A piece of palace architecture standing astride a motorway, with rush-hour traffic pouring through it.",
+  "photo_tip": "Stand on the footbridge that crosses the Federal Highway at Universiti LRT station and look west-south-west down the road: the arch spans all the lanes about 700 m away, with traffic streaming through it. You need a long lens (about 200-400 mm equivalent); at sunset (around 19:10 in late December) the domes turn to silhouette and the headlights and brake lights make trails through blue hour. Wikipedia carries a photo of the arch taken from this station, but it shows the arch before the 2015-17 refit, so whether road signs now cut into the view is unconfirmed.",
+  "photo_coords": [
+   3.11508,
+   101.66239
+  ],
+  "touristiness": 1,
+  "time_needed": "30-40 min",
+  "getting_there": "LRT Kelana Jaya line to Universiti (KJ19): 4 stops and about 10 min from KL Sentral, about 20 min from KLCC, RM 2-3. The footbridge is part of the station link towards Universiti Malaya. There is no safe way to walk to the arch itself.",
+  "cost": "Free",
+  "best_time": "Any day. Best 18:45-19:45 for sunset and light trails; the evening rush gives the densest traffic.",
+  "coords": [
+   3.1123,
+   101.65658
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Kota_Darul_Ehsan",
+   "https://www.malaymail.com/news/malaysia/2017/11/20/selangor-sultan-happy-with-upgraded-kota-darul-ehsan-arch/1514135",
+   "https://www.thestar.com.my/metro/metro-news/2025/09/09/illegal-billboard-near-kota-darul-ehsan-arch-taken-down"
+  ],
+  "video": {
+   "id": "2YloacXK6iM",
+   "title": "Petaling Jaya Drone Aerial Video Federal Highway, Kota Darul Ehsan, Arch, Pintu Gerbang, Sprint LDP",
+   "channel": "GREGS Video",
+   "shows": "Drone views of the arch with traffic passing through it and the KL skyline behind",
+   "start": 0
+  },
+  "image": "images/kl-d-kota-darul-ehsan-arch.jpg",
+  "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kota_Darul_Ehsan_(230405)_01.jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-kota-darul-ehsan-arch-2.jpg",
+    "image_credit": "User:Two hundred percent, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Kota_Darul_Ehsan,_Kuala_Lumpur-Selangor.jpg"
+   },
+   {
+    "image": "images/kl-d-kota-darul-ehsan-arch-3.jpg",
+    "image_credit": "Azreey, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:KL_-_Kota_Darul_Ehsan.jpg"
+   }
+  ],
+  "km": 6.8,
+  "near": true
+ },
+ {
+  "id": "kl-d-sunway-pyramid-lion",
+  "region": "Kuala Lumpur",
+  "name": "The giant lion of Sunway Pyramid",
+  "area": "Bandar Sunway, Subang Jaya (18 km south-west of the centre)",
+  "distance": "About 30 min by Grab from Bukit Bintang; about 1 h by train and BRT",
+  "category": "Architecture",
+  "tags": [
+   "unusual",
+   "modern-architecture",
+   "grand",
+   "night",
+   "photography"
+  ],
+  "blurb": "A sphinx with a lion's head, several storeys high, crouches over the main doors of a pyramid-shaped shopping mall that opened in 1997 in a suburb built on worked-out tin mines. The designer, Nelson Yong, first drew the sphinx with a man's face, said to resemble the developer, Jeffrey Cheah; the authorities rejected that on religious grounds, so it became a lion. Pharaoh statues, hieroglyph walls and a glass pyramid complete the set, with cars and shoppers passing under the paws.",
+  "why": "A building with a giant animal on it, like the Erawan Museum, except that this one is an ordinary suburban mall.",
+  "photo_tip": "Stand on the far side of the drop-off road in front of the main entrance, on the Jalan PJS 11/15 side, and shoot back at the lion with taxis and shoppers passing under its paws; a wide lens close in exaggerates its size, or back off along the pavement to bring the pyramid in behind. The lion faces roughly north, so its face is in shade for most of the day: go at blue hour (about 19:15-19:45), when it is floodlit. The exact best position on the forecourt is unconfirmed.",
+  "photo_coords": [
+   3.0739,
+   101.60757
+  ],
+  "touristiness": 4,
+  "time_needed": "30 min (about 2 h with the ride)",
+  "getting_there": "Grab from Bukit Bintang or KL Sentral, 25-35 min and RM 25-40 each way. By public transport: KTM Komuter (Port Klang line) from KL Sentral to Setia Jaya, then the BRT Sunway line two stops to Sunway Lagoon and the covered Canopy Walk to the mall, about 1 h and RM 6-8.",
+  "cost": "Free",
+  "best_time": "The lion is outside, so any time; mall 10:00-22:00 daily. Expect heavy Christmas crowds and traffic on 24-26 Dec.",
+  "coords": [
+   3.07353,
+   101.60757
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Sunway_Pyramid",
+   "https://stories.sunway.com.my/from-blueprints-to-malaysias-favourite-landmarks/",
+   "https://www.penang-traveltips.com/malaysia/selangor/sunway-pyramid.htm"
+  ],
+  "video": {
+   "id": "HEx6V8wHTcc",
+   "title": "[4K Walk] Sunway Pyramid (Malaysia)",
+   "channel": "Zhong’s Travel",
+   "shows": "Starts below the giant lion at the main entrance, then walks through the Egyptian-themed mall",
+   "start": 0
+  },
+  "image": "images/kl-d-sunway-pyramid-lion.jpg",
+  "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunway_Pyramid_Lion_Head_Entrance.jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-sunway-pyramid-lion-2.jpg",
+    "image_credit": "Img by Calvin Teo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sunway_Pyramid_Motiff.jpg"
+   },
+   {
+    "image": "images/kl-d-sunway-pyramid-lion-3.jpg",
+    "image_credit": "irvin calicut, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sunway_pyramid_mall_malaysia_photos_(20).JPG"
+   },
+   {
+    "image": "images/kl-d-sunway-pyramid-lion-4.jpg",
+    "image_credit": "irvin calicut, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sunway_pyramid_mall_malaysia_photos_(16).JPG"
+   }
+  ],
+  "km": 13.8,
+  "near": false
+ },
+ {
+  "id": "kl-d-chin-swee-caves-temple",
+  "region": "Kuala Lumpur",
+  "name": "Chin Swee Caves Temple (清水岩庙), Genting Highlands",
+  "area": "Genting Highlands, Pahang (50 km north-east of KL, 1,400 m up)",
+  "distance": "About 1 h by Grab from KLCC; about 1 h 30 by bus and cable car",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "mountain",
+   "viewpoint",
+   "unusual",
+   "grand",
+   "photography"
+  ],
+  "blurb": "A red-pillared temple fixed to a near-vertical rock face 1,400 m up the Genting road, with a nine-storey pagoda holding thousands of blessing lamps, a 15 m seated Buddha on the slope above, and a hillside path through the Ten Chambers of Hell, where painted statues of sinners are sawn, boiled and speared. The casino tycoon Lim Goh Tong, founder of Genting, spent 18 years building it (it opened in 1994), acting as his own planner, architect and contractor; workers dug the foundations by hand, 80-100 feet deep, because machines could not work on the slope. Cloud regularly blows straight through the terrace.",
+  "why": "A colossal Buddha and a pagoda hanging off a mountain in the clouds, built by a casino billionaire, with a walk through hell attached.",
+  "photo_tip": "The main frame is from the Sky Terrace, the large open square in front of the main hall: stand at its outer edge and shoot back at the hall with the nine-storey pagoda rising beside it, ideally as cloud drifts across. Then take the hillside path, where the seated Buddha sits above the rocks and can be framed over the painted statues. Wide to normal lens; mist is most likely early in the morning and late in the afternoon, and the pagoda is lit red at dusk, but cloud can also hide everything, so allow time.",
+  "touristiness": 3,
+  "time_needed": "1.5-2 h on site (half a day with travel)",
+  "getting_there": "Express bus from KL Sentral to Awana Bus Terminal (about 1 h, RM 10-12), then the Awana SkyWay cable car, getting off at Chin Swee station at no extra cost (one way about RM 17). Or Grab direct, about 1 h and RM 80-120; cars back down cost more and can be scarce.",
+  "cost": "Temple free; transport as above",
+  "best_time": "Open daily, about 8:00-19:00 (sources differ, unconfirmed). 24-26 Dec is peak season at Genting: expect cable-car queues and slow traffic, book the bus ahead and go early (9:00-11:00). It is about 10 degrees cooler than KL.",
+  "coords": [
+   3.41274,
+   101.7883
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Chin_Swee_Caves_Temple",
+   "https://nst.com.my/amp/lifestyle/sunday-vibes/2024/11/1138783/heavenly-views-hellish-lessons-exploring-chin-swee-temple",
+   "https://www.rwgenting.com/en/things-to-do/attractions/chinswee.html"
+  ],
+  "video": {
+   "id": "RRVdMG1rrUs",
+   "title": "[4K] Chin Swee Caves Temple 清水岩庙 in Genting Highlands, Malaysia 🇲🇾 Walking Tour Vlog & Travel Guide",
+   "channel": "Wind Walk Travel Videos ʬ",
+   "shows": "A full walk: the terrace and pagoda in mist, the Buddha above the statue garden and the Ten Chambers of Hell",
+   "start": 0
+  },
+  "image": "images/kl-d-chin-swee-caves-temple.jpg",
+  "image_credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Genting-Highlands_Malaysia_Chin-Swee-Caves-Temple-02.jpg",
+  "photos": [
+   {
+    "image": "images/kl-d-chin-swee-caves-temple-2.jpg",
+    "image_credit": "Mistervip.wa, CC0, https://commons.wikimedia.org/wiki/File:Chin_Swee_Caves_Temple_-_Malaysia.jpg"
+   },
+   {
+    "image": "images/kl-d-chin-swee-caves-temple-3.jpg",
+    "image_credit": "Shesmax, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chin_Swee_Caves_Temple._Paifang._2019-12-01_13-43-39.jpg"
+   },
+   {
+    "image": "images/kl-d-chin-swee-caves-temple-4.jpg",
+    "image_credit": "*angys*, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chin_Swee_Caves_Temple_(230918)_05.jpg"
+   },
+   {
+    "image": "images/kl-d-chin-swee-caves-temple-5.jpg",
+    "image_credit": "Shesmax, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chin_Swee_Caves_Temple._Chinese_Pavilion_North._2019-12-01_13-48-49.jpg"
+   }
+  ],
+  "km": 30.8,
+  "near": false
+ },
+ {
+  "id": "bkk-d-elephant-building",
+  "region": "Bangkok",
+  "name": "Elephant Building (Tuek Chang)",
+  "area": "Ratchayothin, Chatuchak",
+  "distance": "5 min walk from BTS Phahon Yothin 24; about 25 min by BTS from Siam",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "unusual",
+   "photography",
+   "street-life",
+   "local"
+  ],
+  "blurb": "A 102-metre, 32-storey block built in 1997 in the shape of an elephant: three towers joined across the top form the legs and back, with round windows for eyes, yellow balconies for tusks, ears made of stacked balconies and a 20-storey glass tail down the back. It was the idea of the engineer and elephant collector Arun Chaisaree, drawn up by the architect Ong-ard Satrabhandhu. From the lanes behind it, the grey elephant stands over two-storey houses, mango trees and tangled power lines.",
+  "why": "An absurd object-shaped tower that you can frame over ordinary houses, the same kind of shot as the Erawan elephant, and it is on the BTS.",
+  "photo_tip": "Stand in the lane Phahon Yothin 24 Yaek 1, about 200 m south of the building (a 5-minute walk from BTS Phahon Yothin 24): low houses, a striped awning and a mess of cables fill the foreground and the whole elephant, eye and tusk on the left, rises behind. In December the sun is in the south all day, so this south side is lit from mid-morning to late afternoon; 24-35 mm takes it all in. The textbook full-profile view is from the pavement at Ratchayothin junction looking south (best on a bright overcast day, as that face is in shade); the building is not lit at night.",
+  "photo_coords": [
+   13.82355,
+   100.56836
+  ],
+  "touristiness": 1,
+  "time_needed": "30-45 min",
+  "getting_there": "BTS Sukhumvit line to Phahon Yothin 24 (N10), about 25 min from Siam, 47 THB or so; walk 5 min. For the junction view, walk 10 min north or ride one stop to Ratchayothin (N11).",
+  "cost": "Free (view from the street; the building is private offices and flats)",
+  "best_time": "Any day, daylight. 09:30-16:30 for sun on the south side from the lanes. Fine on all the traveler's dates.",
+  "coords": [
+   13.82535,
+   100.56836
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Elephant_Building",
+   "https://www.timeout.com/bangkok/attractions/elephant-tower",
+   "https://atlasobscura.com/places/elephant-building"
+  ],
+  "video": {
+   "id": "e0Yphc9JjuI",
+   "title": "Exploring the World's Biggest Elephant Building (Abandoned?)",
+   "channel": "Valentin LZ",
+   "shows": "A visit to the building from the street and up close.",
+   "start": 0
+  },
+  "image": "images/bkk-d-elephant-building.jpg",
+  "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87_%E0%B9%81%E0%B8%A5%E0%B8%B0_%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%8A%E0%B9%82%E0%B8%A2%E0%B8%98%E0%B8%B4%E0%B8%99_(Elephant_Building_and_BTS_Skytrain).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-elephant-building-2.jpg",
+    "image_credit": "Yu tptw, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Elephant_Building_20240702.jpg"
+   },
+   {
+    "image": "images/bkk-d-elephant-building-3.jpg",
+    "image_credit": "Jarcje, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Elephant_tower.jpg"
+   },
+   {
+    "image": "images/bkk-d-elephant-building-4.jpg",
+    "image_credit": "Pier Alessio Rizzardi, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Phahon_Yothin_Rd,_Bangkok_looking_north_with_Elephant_Tower_-_Flickr.jpg"
+   }
+  ],
+  "km": 10.3,
+  "near": false
+ },
+ {
+  "id": "bkk-d-bhumibol-bridge-phra-pradaeng",
+  "region": "Bangkok",
+  "name": "Bhumibol Bridges over Phra Pradaeng (Lat Pho Park)",
+  "area": "Phra Pradaeng, Samut Prakan, on the southern river bend",
+  "distance": "25-35 min by taxi from Silom / Sathorn",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "river",
+   "photography",
+   "unusual",
+   "sunset",
+   "night"
+  ],
+  "blurb": "Two cable-stayed bridges with golden diamond-shaped pylons 173 and 164 metres high carry the Industrial Ring Road across a loop of the Chao Phraya, and between them a three-way interchange hangs 50 metres in the air on concrete stilts, with spiral ramps curling down. Underneath is a free riverside park, and next to it the old Mon town of Phra Pradaeng, where wooden houses and a market street sit directly under the flyovers.",
+  "why": "A motorway junction in the sky over wooden houses and a canal: the 'expressway giant' version of the Erawan shot, with no tourists.",
+  "photo_tip": "Stand on the east bank of the Lat Pho canal in Soi Khlong Lat Pho, facing south-west: the canal and its sluice gate are in front, the spiral ramps stack up in the middle and the golden pylon of the southern bridge stands at the left; wide angle, 16-24 mm. Then walk 400 m south into the lanes off Si Khuean Khan Road, where red wooden houses with washing on the line sit right under the ramps (35-50 mm). Come for the last hour of light and stay for dusk, when the pylons and cables are lit; one photographer reports that park guards may question a tripod.",
+  "photo_coords": [
+   13.66655,
+   100.53978
+  ],
+  "touristiness": 1,
+  "time_needed": "1-1.5 h",
+  "getting_there": "Grab or taxi to 'Lat Pho Park' (Suan Sukkhaphap Lat Pho), 25-35 min from Silom, about 150-220 THB; cars for the ride back are easier to find on Si Khuean Khan Road in Phra Pradaeng town than at the park.",
+  "cost": "Free",
+  "best_time": "Park open daily, about 05:00-20:00 (unconfirmed). Arrive around 16:45; sunset is about 17:55 in late December. Fine on all the traveler's dates.",
+  "coords": [
+   13.66496,
+   100.53815
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Bhumibol_Bridge",
+   "https://www.locationscout.net/thailand/6872-lat-pho-park",
+   "https://thesmartlocal.com/thailand/photogenic-bridges-thailand"
+  ],
+  "video": {
+   "id": "5xytPbIzeCE",
+   "title": "The Bhumibol Bridge and Lat Pho Park in Bangkok, Thailand",
+   "channel": "Chile N Thailand Travel",
+   "shows": "A walk through the park under the bridges and interchange.",
+   "start": 0
+  },
+  "image": "images/bkk-d-bhumibol-bridge-phra-pradaeng.jpg",
+  "image_credit": "Mike Behnken, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Bhumibol_Bridge_Sunset_-_Bangkok_(5020676079).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-bhumibol-bridge-phra-pradaeng-2.jpg",
+    "image_credit": "User:HAH, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Chao_Phraya_Phra_Pradaeng_Mega_Bridge_2-edit.jpg"
+   },
+   {
+    "image": "images/bkk-d-bhumibol-bridge-phra-pradaeng-3.jpg",
+    "image_credit": "Nik Cyclist from Bangkok, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Southbound_(8769210342).jpg"
+   },
+   {
+    "image": "images/bkk-d-bhumibol-bridge-phra-pradaeng-4.jpg",
+    "image_credit": "Mr.Sivakrit Saravit, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Samutprakarn_Khlong_Lat_Pho_3.jpg"
+   }
+  ],
+  "km": 9.2,
+  "near": false
+ },
+ {
+  "id": "bkk-d-wat-samphran",
+  "region": "Bangkok",
+  "name": "Wat Samphran, the dragon tower (Wat Sam Phran)",
+  "area": "Sam Phran, Nakhon Pathom",
+  "distance": "45-60 min by car west of Bangkok (about 40 km)",
+  "category": "Architecture",
+  "tags": [
+   "temple",
+   "unusual",
+   "grand",
+   "photography",
+   "village"
+  ],
+  "blurb": "A pink cylinder 17 storeys and 80 metres high (one metre for each year of the Buddha's life) with a giant red-and-green dragon coiled round it from the ground to the roof, where its head rears over the town. The dragon's body is hollow and you can walk up inside parts of it. The temple was registered in 1985; in 2004 several of its clergy were given long prison sentences in a sexual-abuse case. All around it are plain houses, a school and food stalls.",
+  "why": "One of the most surreal buildings in Thailand, and from the streets outside the dragon's head hangs over tin roofs and power lines exactly as the Erawan elephant does.",
+  "photo_tip": "Do not shoot only from the car park. Walk about 200 m south-east along the main road past the school with the green fence: from the pavement by the roadside food stalls the top third of the tower and the dragon's head rise above corrugated roofs and cables (50-85 mm). A quieter frame is from the lane Soi Bun Nan to the south, where the tower stands over one house and a flowering hedge. In December both views are lit by the sun most of the day; morning has the cleanest air.",
+  "photo_coords": [
+   13.73451,
+   100.21643
+  ],
+  "touristiness": 3,
+  "time_needed": "1-1.5 h",
+  "getting_there": "Grab or taxi, 45-60 min from the centre, about 400-600 THB each way (ask the driver to wait or book the return in advance). Cheaper: MRT Blue Line to Lak Song, then a taxi for the last 25 min.",
+  "cost": "Free to enter; a donation of about 80 THB is asked for going up the tower",
+  "best_time": "Daily about 06:00-18:00 (some listings say 09:00-17:00 on weekdays). Morning. Open on all the traveler's dates; whether the upper floors and the dragon tunnel are open varies (unconfirmed).",
+  "coords": [
+   13.7352,
+   100.2151
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Wat_Samphran",
+   "https://thesmartlocal.com/thailand/wat-samphran-thailand",
+   "https://www.atlasobscura.com/places/wat-samphran-temple"
+  ],
+  "video": {
+   "id": "cmzl_neEeZE",
+   "title": "Visiting the Dragon Temple (Wat Sam Phran) in Thailand - 4K",
+   "channel": "Cess Rey",
+   "shows": "The tower from the grounds and the climb inside.",
+   "start": 0
+  },
+  "image": "images/bkk-d-wat-samphran.jpg",
+  "image_credit": "Suikotei, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Samphran.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-wat-samphran-2.jpg",
+    "image_credit": "Suikotei, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Samphran-3.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-samphran-3.jpg",
+    "image_credit": "Suikotei, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Samphran-2.jpg"
+   },
+   {
+    "image": "images/bkk-d-wat-samphran-4.jpg",
+    "image_credit": "Suikotei, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Samphran-5.jpg"
+   }
+  ],
+  "km": 33.0,
+  "near": false
+ },
+ {
+  "id": "bkk-d-rama-viii-bridge-wat-kharuehabodi",
+  "region": "Bangkok",
+  "name": "Rama VIII Bridge pylon over Wat Kharuehabodi",
+  "area": "Bang Yi Khan, Thonburi bank opposite the Old Town",
+  "distance": "20 min walk from Khao San / Phra Athit, across the bridge",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "river",
+   "temple",
+   "photography",
+   "quiet",
+   "sunset"
+  ],
+  "blurb": "The Rama VIII Bridge hangs from a single 160-metre pylon shaped like an upside-down Y, with 84 golden cables fanning out from it; it is the bridge on the back of the 20-baht note. The pylon stands on the Thonburi bank, in a neighbourhood of low wooden houses, and right beside it is Wat Kharuehabodi, a quiet riverside monastery whose old timber monks' quarters sit directly below the mast and cables.",
+  "why": "A giant modern mast over wooden monastery houses, a short walk from where you are staying, and nobody goes to that side.",
+  "photo_tip": "Go into Wat Kharuehabodi, 250 m north of the pylon, and stand in the yard by the two-storey wooden monks' quarters, looking south: the pylon and its cables rise in the gap between the timber building and a gilded gable (24-35 mm, vertical works well). Early morning gives side light; at dusk the cables are lit gold against the blue sky. The park at the foot of the pylon gives the plain view straight up the cables.",
+  "photo_coords": [
+   13.77172,
+   100.4962
+  ],
+  "touristiness": 1,
+  "time_needed": "45 min-1 h",
+  "getting_there": "Walk over the bridge on its footpath from Wisut Kasat Road (15-20 min from Khao San), take the stairs or lift down on the Thonburi side, and follow the riverside lanes north to the temple (Soi Charan Sanit Wong 42). A taxi from the Old Town is about 60-80 THB.",
+  "cost": "Free",
+  "best_time": "Temple grounds open in daylight (about 06:00-18:00, unconfirmed). 07:00-08:30 or from 17:15 into dusk. Fine on all the traveler's dates; it is a working monastery, so keep quiet and dress modestly.",
+  "coords": [
+   13.76918,
+   100.49675
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Rama_VIII_Bridge",
+   "https://www.youtube.com/watch?v=NxygkqBCmgE"
+  ],
+  "video": {
+   "id": "NxygkqBCmgE",
+   "title": "EP.106 [4K] walking tour at Rama 8 Bridge in Bangkok, Thailand",
+   "channel": "Just Around Trip",
+   "shows": "A walk across the bridge and under the pylon.",
+   "start": 0
+  },
+  "image": "images/bkk-d-rama-viii-bridge-wat-kharuehabodi.jpg",
+  "image_credit": "Ninara from Helsinki, Finland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chao_Phraya_River,_Bangkok,_Thailand_2.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-rama-viii-bridge-wat-kharuehabodi-2.jpg",
+    "image_credit": "Dominic Nelson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bangkok_-_Rama_VIII_Bridge_at_sunrise_Jan_2024.jpg"
+   },
+   {
+    "image": "images/bkk-d-rama-viii-bridge-wat-kharuehabodi-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rama_VIII_Bridge,Bangkok_(24).jpg"
+   },
+   {
+    "image": "images/bkk-d-rama-viii-bridge-wat-kharuehabodi-4.jpg",
+    "image_credit": "Jorge Láscar from Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lascar_Rama_VIII_Bridge_(4509749672).jpg"
+   }
+  ],
+  "km": 3.6,
+  "near": true
+ },
+ {
+  "id": "bkk-d-chang-chui-plane",
+  "region": "Bangkok",
+  "name": "Chang Chui, the airliner in a night market",
+  "area": "Sirindhorn Road, Bang Phlat (Pinklao side)",
+  "distance": "20-25 min by taxi from the Old Town",
+  "category": "Night",
+  "tags": [
+   "unusual",
+   "market",
+   "night",
+   "art",
+   "photography",
+   "food"
+  ],
+  "blurb": "A retired wide-body airliner, a Lockheed TriStar, sits on stilts in the middle of a market of sheds made from scrap timber, old windows and corrugated iron. Stalls, bars and sculptures spread out under its wings and belly, and after dark the fuselage is lit up. The site was opened in 2017 by a Thai fashion designer as a home for young makers.",
+  "why": "A full-size jet looming over food stalls, lit at night, with no ticket on normal days.",
+  "photo_tip": "Enter by the main gate and stand in the open gravel yard in front of the nose, slightly to one side, so that the stalls and people are small in the foreground and the whole fuselage runs across the frame; 16-24 mm. Then go under the wing and shoot upwards with the engine and the red slide for scale. The 20 minutes after sunset (about 18:00-18:25 in late December) balance the sky with the lights.",
+  "touristiness": 2,
+  "time_needed": "1-1.5 h",
+  "getting_there": "Taxi or Grab from Khao San / the Old Town, 20-25 min, about 100-150 THB. SRT Light Red Line to Bang Bamru is the nearest station, about 1 km away.",
+  "cost": "Free on normal days. 'ChangChui Fest: Countdown 2027' runs 31 Dec-2 Jan: 200 THB on 31 Dec.",
+  "best_time": "Hours differ by source (daily 11:00-23:00, or 16:00-23:00; older listings say closed Wednesday, unconfirmed). Go at about 17:30 on 27-30 Dec; on 31 Dec it is a ticketed countdown festival.",
+  "coords": [
+   13.78918,
+   100.47021
+  ],
+  "links": [
+   "https://www.timeout.com/bangkok/attractions/changchui",
+   "https://www.phuket101.net/bangkok/chang-chui-plane-market-bangkok"
+  ],
+  "video": {
+   "id": "xMRLDToNY8Q",
+   "title": "Chang Chui Bangkok Plane Market [4K]",
+   "channel": "Paul G Eats",
+   "shows": "A walk through the market and around the plane.",
+   "start": 0
+  },
+  "image": "images/bkk-d-chang-chui-plane.jpg",
+  "image_credit": "Erwin's photo's, CC BY-NC-SA 2.0, https://www.flickr.com/photos/136548402@N04/49099083076",
+  "photos": [
+   {
+    "image": "images/bkk-d-chang-chui-plane-2.jpg",
+    "image_credit": "Erwin's photo's, CC BY-NC-SA 2.0, https://www.flickr.com/photos/136548402@N04/49099084071"
+   },
+   {
+    "image": "images/bkk-d-chang-chui-plane-3.jpg",
+    "image_credit": "Erwin's photo's, CC BY-NC-SA 2.0, https://www.flickr.com/photos/136548402@N04/49099085751"
+   }
+  ],
+  "km": 7.2,
+  "near": true
+ },
+ {
+  "id": "bkk-d-parliament-from-the-river",
+  "region": "Bangkok",
+  "name": "The Parliament (Sappaya-Sapasathan) seen from the river",
+  "area": "Kiak Kai, Dusit, on the Chao Phraya",
+  "distance": "About 15-20 min by Chao Phraya Express boat north of Phra Athit pier",
+  "category": "Architecture",
+  "tags": [
+   "modern-architecture",
+   "grand",
+   "river",
+   "boat",
+   "photography",
+   "unusual"
+  ],
+  "blurb": "Thailand's parliament is called the largest parliament building in the world, with about 424,000 square metres of floor: a stepped mountain of glass and timber along the river, with a golden pagoda standing on its roof. The design follows a medieval Thai Buddhist text and was meant to look like a temple. It opened years late in 2019-2021 after the budget grew from about 14 to 23 billion baht. From the water it dwarfs the express boats and the old temple roofs beside it.",
+  "why": "A temple-mountain the size of a town block, best seen from an ordinary 16-baht commuter boat.",
+  "photo_tip": "Take the orange-flag Chao Phraya Express boat north and sit at the back on the right-hand side: from mid-river, just before Kiak Kai pier, the whole terraced front and the golden pagoda fill a 24-50 mm frame, with boats and floating water plants in front. From the Kiak Kai pier pontoon, looking south, you get the terraces and pagoda at an angle across the water. The river front faces west, so go between 15:30 and sunset.",
+  "photo_coords": [
+   13.79869,
+   100.51685
+  ],
+  "touristiness": 1,
+  "time_needed": "1 h including the boat",
+  "getting_there": "Orange-flag express boat from Phra Athit (N13) or Thewet (N15) to Kiak Kai (N21), about 16 THB (if your boat does not stop there, stay on to Bang Pho and shoot in passing). By rail: MRT Blue Line to Bang Pho, then a 15-minute walk south.",
+  "cost": "Free from the river or pier (boat about 16 THB)",
+  "best_time": "Late afternoon, 15:30-17:45. Boats run daily in daylight; timetable on 31 Dec unconfirmed. Unconfirmed: the latest street imagery found is from 2021-2023, and a new road bridge at Kiak Kai was planned beside the building, so the pier view may now include building works.",
+  "coords": [
+   13.79597,
+   100.51733
+  ],
+  "links": [
+   "https://en.wikipedia.org/wiki/Sappaya-Sapasathan",
+   "https://www.chaophrayaexpressboat.com/en/home"
+  ],
+  "video": null,
+  "image": "images/bkk-d-parliament-from-the-river.jpg",
+  "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%9B%E0%B8%B2%E0%B8%A2%E0%B8%B0%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99_(%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%AA%E0%B8%A0%E0%B8%B2)_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%94%E0%B8%B8%E0%B8%AA%E0%B8%B4%E0%B8%95_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(10).jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-parliament-from-the-river-2.jpg",
+    "image_credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sappaya-Sapasathan_(I).jpg"
+   },
+   {
+    "image": "images/bkk-d-parliament-from-the-river-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%9B%E0%B8%B2%E0%B8%A2%E0%B8%B0%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99_(%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%AA%E0%B8%A0%E0%B8%B2)_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%94%E0%B8%B8%E0%B8%AA%E0%B8%B4%E0%B8%95_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(3).jpg"
+   },
+   {
+    "image": "images/bkk-d-parliament-from-the-river-4.jpg",
+    "image_credit": "IIIIXXIIXI, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chantra_Hall.jpg"
+   }
+  ],
+  "km": 5.6,
+  "near": true
+ },
+ {
+  "id": "bkk-d-khlong-khuean-ganesha",
+  "region": "Bangkok",
+  "name": "The standing Ganesha of Khlong Khuean",
+  "area": "Khlong Khuean, Chachoengsao, on the Bang Pakong River",
+  "distance": "About 1 h 30 by car east of Bangkok; 20 min beyond Wat Saman Rattanaram",
+  "category": "History & temples",
+  "tags": [
+   "unusual",
+   "grand",
+   "river",
+   "village",
+   "photography",
+   "sacred"
+  ],
+  "blurb": "A bronze Ganesha 39 metres high, cast in 854 pieces between 2008 and 2012, stands upright on the bank of the Bang Pakong River, said to be the tallest standing Ganesha in the world. The land around it is flat farmland: rice paddies, coconut palms, fish ponds and a few farmhouses. From the lanes outside the park the dark figure rises alone over the fields; its hands hold fruit and sugar cane, signs of plenty.",
+  "why": "You saved the pink Ganesha 20 minutes away; this is the bigger one, and it stands over open rice fields where you can frame it from the road.",
+  "photo_tip": "Before going in, stop on the small country road about 300 m south-west of the statue: an irrigation ditch and a green paddy run towards it, with coconut palms left and right and the Ganesha on the horizon; 70-135 mm pulls it up over the palms. The afternoon sun is behind you there. Inside the park (free), shoot from the back of the forecourt with the shrine tents and people at its feet for scale.",
+  "photo_coords": [
+   13.73445,
+   101.1732
+  ],
+  "touristiness": 2,
+  "time_needed": "45 min-1 h",
+  "getting_there": "By hired car with Wat Saman Rattanaram in one trip: about 1 h 30 from Bangkok (85-90 km), a day's car and driver about 2,500-3,500 THB; a one-way Grab is about 1,100-1,500 THB and return cars are scarce.",
+  "cost": "Free (no fee listed on the park's own site)",
+  "best_time": "Daily 08:00-17:00. Afternoon, 14:30-16:30, for the road view. Weekdays (28-30 Dec) are quieter than the weekend and the holiday.",
+  "coords": [
+   13.73604,
+   101.17483
+  ],
+  "links": [
+   "https://ganeshthailand.com/en/home-eng",
+   "https://www.lovethailand.org/travel/en/56-Chachoengsao/1362-Ganesha-Park.html"
+  ],
+  "video": {
+   "id": "9OZUCAMnfOU",
+   "title": "[4K] Khlong Khuean Ganesh International Park, Chachoengsao, Thailand",
+   "channel": "Exploring Thailand",
+   "shows": "A walk round the park and the statue.",
+   "start": 0
+  },
+  "image": "images/bkk-d-khlong-khuean-ganesha.jpg",
+  "image_credit": "Thaweesak Churasri, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bronze_Ganesh,_the_largest_in_the_world._-_panoramio.jpg",
+  "photos": [
+   {
+    "image": "images/bkk-d-khlong-khuean-ganesha-2.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ganesha_Park,Chachoengsao_(1).jpg"
+   },
+   {
+    "image": "images/bkk-d-khlong-khuean-ganesha-3.jpg",
+    "image_credit": "กสิณธร ราชโอรส, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ganesha_Park,Chachoengsao_(2).jpg"
+   }
+  ],
+  "km": 70.7,
+  "near": false
+ },
+ {
+  "id": "cm-d-wat-rajamontean",
+  "region": "Chiang Mai",
+  "name": "Wat Rajamontean's big Buddha over the moat road (Wat Ratcha Monthian)",
+  "area": "Old city, north side, on Sri Phum Road inside the north moat (opposite Wat Lok Molee)",
+  "distance": "20–25 min walk (1.7 km) or 8 min by bicycle from the south-west corner of the old city",
+  "category": "History & temples",
+  "tags": [
+   "temple",
+   "street-life",
+   "photography",
+   "sacred",
+   "local"
+  ],
+  "blurb": "An 11 m white-and-gold seated Buddha (lap 5.5 m wide) sits on a raised terrace right behind the temple wall, so its head and shoulders rise over the red songthaews and scooters on the inner moat road. Next to it a two-storey hall is covered in gold lacquer patterns under a three-tier roof, with naga stairs leading up to the terrace. The temple's name means 'royal residence': King Tilokarat founded it in 1441, the year he took the Lanna throne. The statue is recent (about 2010 according to one travel blog) and is a 'Than Jai' Buddha, the kind said to be finished in a single day and to grant wishes fast.",
+  "why": "The only giant inside the old city that looms straight over a street, a 20-minute walk from where you are staying.",
+  "photo_tip": "Stand on the moat-side pavement of Sri Phum Road opposite the temple, a little east of the Buddha, and look south-west: the wall and passing traffic fill the foreground, the Buddha rises above the wall and the tiered roof sits beside it (35–50 mm; a slow shutter blurs a passing songthaew). The Buddha faces north, so in January the midday sun is behind it: go in the first hour after sunrise or the last hour before sunset for side light. For a second frame, climb the naga stairs to the terrace and shoot the Buddha against the gold roof gables with a wide lens.",
+  "photo_coords": [
+   18.79552,
+   98.983
+  ],
+  "touristiness": 2,
+  "time_needed": "20–30 min",
+  "getting_there": "Walk or cycle north through the old city to the north moat, then follow Sri Phum Road (the inner moat road); the temple is on the city side, directly across the moat from Wat Lok Molee. Red songthaew or Grab about 40–70 THB, 8 min.",
+  "cost": "Free",
+  "best_time": "About 06:00–18:00 daily (third-party listing, unconfirmed); the street view works at any hour. Best light early morning or late afternoon. Open on all of 1–4 Jan.",
+  "coords": [
+   18.79523,
+   98.98275
+  ],
+  "links": [
+   "https://www.thailex.info/THAILEX/THAILEXENG/LEXICON/VIDEO%20DESCRIPTION%20-%20Wat%20Ratchamonthien.htm",
+   "https://www.topchiangmai.com/trip/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A1%E0%B8%93%E0%B9%80%E0%B8%91%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/",
+   "https://www.nomads-travel-guide.com/places/wat-ratcha-monthian/"
+  ],
+  "video": {
+   "id": "_HlUL6rX-wY",
+   "title": "Phra Chao Luang Tanjai, Wat Rajamontean, Chiang Mai",
+   "channel": "Freedom Walking",
+   "shows": "Walk around the big Buddha, the terrace and the gold hall (2026)",
+   "start": 0
+  },
+  "image": "images/cm-d-wat-rajamontean.jpg",
+  "image_credit": "::::=UT=::::, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wat_Montien_-_panoramio.jpg",
+  "photos": [
+   {
+    "image": "images/cm-d-wat-rajamontean-2.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Ratcha_Monthian.jpg"
+   },
+   {
+    "image": "images/cm-d-wat-rajamontean-3.jpg",
+    "image_credit": "MikSed, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%A5%D1%80%D0%B0%D0%BC_%D0%A0%D0%B0%D1%87%D0%B0%D0%BC%D0%BE%D0%BD%D1%82%D1%85%D0%B8%D0%B0%D0%BD_(20260424130927).jpg"
+   },
+   {
+    "image": "images/cm-d-wat-rajamontean-4.jpg",
+    "image_credit": "Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wat_Ratcha_Monthian_2.jpg"
+   }
+  ],
+  "km": 0.8,
   "near": true
  }
 ]
